@@ -183,6 +183,7 @@ const data: KnowArticleData = {
     { href: "/sentei-towa/", label: "剪定とは", desc: "枝抜き・切り詰め・切り返しの違い" },
     { href: "/ume-sentei/", label: "梅（ウメ）の剪定", desc: "名前の似たバラ科の木" },
     { href: "/sanshuyu-sentei/", label: "サンシュユの剪定", desc: "同じく赤い実をつける庭木" },
+    { href: "/komurasaki-sodatekata/", label: "コムラサキ（コムラサキシキブ）の育て方", desc: "同じく秋の実を楽しむ落葉低木" },
   ],
 };
 
