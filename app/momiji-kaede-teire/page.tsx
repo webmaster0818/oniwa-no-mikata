@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/kohauchiwakaede-sodatekata/", label: "コハウチワカエデの育て方", desc: "剪定11〜2月・湿りぎみの日なた" },
     {
       href: "/nanakamado-niwaki/",
       label: "ナナカマドを庭木にする",

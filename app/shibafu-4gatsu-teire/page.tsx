@@ -180,6 +180,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shibafu-5gatsu-teire/", label: "芝生の5月の手入れ", desc: "芝刈りの回数と水やり" },
     { href: "/shibafu-teire/", label: "芝生の手入れの基本", desc: "1年の流れ" },
     { href: "/shibakari-jiki/", label: "芝刈りの時期", desc: "月ごとの回数" },
     { href: "/shibafu-hiryo/", label: "芝生の肥料", desc: "量と時期の目安" },

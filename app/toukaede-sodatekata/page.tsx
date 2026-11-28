@@ -178,6 +178,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/kohauchiwakaede-sodatekata/", label: "コハウチワカエデの育て方", desc: "同じカエデの仲間" },
     { href: "/momiji-kaede-teire/", label: "モミジ・カエデの手入れ", desc: "強剪定を避ける理由" },
     { href: "/katsura-sentei/", label: "カツラの剪定", desc: "同じく紅葉・黄葉を楽しむ落葉高木" },
     { href: "/kemushi-chui/", label: "毛虫に触れたときの注意と予防", desc: "アメリカシロヒトリなどの毛虫" },

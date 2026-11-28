@@ -175,6 +175,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/ogatamanoki-sodatekata/", label: "オガタマノキの育て方", desc: "同じモクレン科の常緑高木" },
     { href: "/mokuren-sentei/", label: "木蓮の剪定", desc: "同じモクレン科の花木" },
     { href: "/kobushi-sentei/", label: "コブシの剪定", desc: "同じモクレン科の花木" },
     { href: "/karatane-ogatama-sentei/", label: "カラタネオガタマの剪定", desc: "同じモクレン科の常緑樹" },

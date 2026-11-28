@@ -191,6 +191,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/taranoki-sentei/", label: "タラノキの剪定", desc: "芽を摘んだ後に地際から切り戻す木" },
     {
       href: "/kaju-niwaki-teire/",
       label: "庭の果樹の手入れの基本",

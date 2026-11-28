@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/taranoki-sentei/", label: "タラノキの剪定", desc: "新芽を収穫する木の切り戻し" },
     {
       href: "/sentei-jiki/",
       label: "庭木の剪定時期の基本",

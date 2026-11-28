@@ -182,6 +182,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shibafu-5gatsu-teire/", label: "芝生の5月の手入れ", desc: "芝刈り・水やり・肥料" },
     { href: "/josozai-sanpu-jiki/", label: "除草剤の散布時期", desc: "雑草が生える前と小さいうち" },
     { href: "/shibafu-zasso/", label: "芝生に雑草が増える", desc: "増える理由と対処" },
     { href: "/clover-zasso-taisaku/", label: "クローバー（シロツメクサ）の雑草対策", desc: "ほふく茎で広がる多年草" },

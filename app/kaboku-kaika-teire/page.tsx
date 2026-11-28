@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/hitotsubatago-sodatekata/", label: "ヒトツバタゴ（なんじゃもんじゃ）の育て方", desc: "花芽は7月ごろ枝先にできる" },
     { href: "/mokuren-sentei/", label: "木蓮の剪定", desc: "花芽が枝先につく花木" },
     { href: "/karatane-ogatama-sentei/", label: "カラタネオガタマの剪定", desc: "4月に香りのある花" },
     { href: "/enishida-sentei/", label: "エニシダの剪定", desc: "花は前年枝につく" },

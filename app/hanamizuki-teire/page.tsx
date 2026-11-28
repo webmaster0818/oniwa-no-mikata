@@ -158,6 +158,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/hitotsubatago-sodatekata/", label: "ヒトツバタゴ（なんじゃもんじゃ）の育て方", desc: "同じ表に載る花木" },
     {
       href: "/kaboku-kaika-teire/",
       label: "花木の開花を良くする手入れ",
