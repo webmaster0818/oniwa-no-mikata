@@ -199,6 +199,7 @@ const data: KnowArticleData = {
       label: "庭にナメクジが出る",
       desc: "出やすい場所・季節と減らし方",
     },
+    { href: "/shibafu-madani/", label: "芝生のマダニ対策", desc: "春から秋の庭作業の注意" },
   ],
 };
 

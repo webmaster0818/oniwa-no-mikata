@@ -228,6 +228,7 @@ const data: KnowArticleData = {
       label: "草刈り110番の草刈り料金",
       desc: "公式の料金表の見方",
     },
+    { href: "/shibafu-madani/", label: "芝生のマダニ対策", desc: "草刈りのときの服装と作業後の確認" },
   ],
 };
 

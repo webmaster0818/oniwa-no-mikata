@@ -179,6 +179,7 @@ const data: KnowArticleData = {
     { href: "/symboltree-teire/", label: "シンボルツリーの手入れ", desc: "大きくなる木の育て方" },
     { href: "/keyaki-sentei/", label: "ケヤキの剪定", desc: "同じく大木になる落葉樹" },
     { href: "/takagi-sentei-kiken/", label: "高い木の剪定を自分で行う危険性", desc: "脚立と高所作業の注意" },
+    { href: "/toukaede-sodatekata/", label: "トウカエデの育て方", desc: "同じく紅葉を楽しむ落葉高木" },
   ],
 };
 

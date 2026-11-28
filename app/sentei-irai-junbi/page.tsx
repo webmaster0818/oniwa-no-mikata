@@ -179,6 +179,7 @@ const data: KnowArticleData = {
       label: "くらしのマーケットと伐採110番の違い",
       desc: "申し込み方・料金の決まり方・補償の比較",
     },
+    { href: "/silver-jinzai-sentei/", label: "シルバー人材センターに剪定を頼む", desc: "受けられる高さ・伐採・処分の扱い" },
   ],
 };
 

@@ -239,6 +239,7 @@ const data: KnowArticleData = {
       label: "雑草対策",
       desc: "刈った後に生やさない工夫",
     },
+    { href: "/silver-jinzai-sentei/", label: "シルバー人材センターに剪定を頼む", desc: "同じ5センターの植木の剪定の料金" },
   ],
 };
 

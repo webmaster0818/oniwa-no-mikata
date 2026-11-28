@@ -225,6 +225,7 @@ const data: KnowArticleData = {
     },
     { href: "/shibafu-kiwagari/", label: "芝生のキワ刈り", desc: "芝刈機が届かない際の処理" },
     { href: "/noshiba-teire/", label: "野芝（ノシバ）の手入れ", desc: "すり減ると回復が遅い日本の芝" },
+    { href: "/shibafu-madani/", label: "芝生のマダニ対策", desc: "芝刈りのときの服装" },
   ],
 };
 

@@ -194,6 +194,7 @@ const data: KnowArticleData = {
       label: "高い木の剪定を自分で行う危険性",
       desc: "事故のリスクと安全な依頼方法",
     },
+    { href: "/toukaede-sodatekata/", label: "トウカエデの育て方", desc: "成長が早く徒長枝が出やすいカエデ" },
   ],
 };
 

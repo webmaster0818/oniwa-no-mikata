@@ -184,6 +184,7 @@ const data: KnowArticleData = {
     { href: "/seitakaawadachiso-kujo/", label: "セイタカアワダチソウの駆除", desc: "背が高くなるキク科の外来種" },
     { href: "/zasso-taisaku/", label: "雑草対策", desc: "庭の雑草対策の基本" },
     { href: "/akichi-zasso-taisaku/", label: "空き地の雑草対策", desc: "広い場所の草の管理" },
+    { href: "/gishigishi-kujo/", label: "ギシギシの駆除", desc: "同じ環境省の資料で整理した外来の雑草" },
   ],
 };
 

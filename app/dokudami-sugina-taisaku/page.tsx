@@ -199,6 +199,7 @@ const data: KnowArticleData = {
       label: "敷地境界と塀の基礎知識",
       desc: "境界標の見方と庭仕事で注意したいこと",
     },
+    { href: "/gishigishi-kujo/", label: "ギシギシの駆除", desc: "根茎で再生する外来のギシギシ類" },
   ],
 };
 
