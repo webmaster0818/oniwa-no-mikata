@@ -178,6 +178,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/negundo-kaede-sodatekata/", label: "ネグンドカエデの育て方", desc: "街路樹にも使われる北米原産のカエデ" },
     { href: "/kohauchiwakaede-sodatekata/", label: "コハウチワカエデの育て方", desc: "同じカエデの仲間" },
     { href: "/momiji-kaede-teire/", label: "モミジ・カエデの手入れ", desc: "強剪定を避ける理由" },
     { href: "/katsura-sentei/", label: "カツラの剪定", desc: "同じく紅葉・黄葉を楽しむ落葉高木" },

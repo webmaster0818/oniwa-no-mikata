@@ -183,6 +183,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/angel-trumpet-sodatekata/", label: "エンジェルストランペットの育て方", desc: "全草に強い毒をもつ観賞用の木" },
     {
       href: "/kodomo-niwa-anzen/",
       label: "子どもと庭遊びの安全対策",

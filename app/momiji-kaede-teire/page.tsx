@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/negundo-kaede-sodatekata/", label: "ネグンドカエデの育て方", desc: "羽状の葉の北米原産のカエデ" },
     { href: "/kohauchiwakaede-sodatekata/", label: "コハウチワカエデの育て方", desc: "剪定11〜2月・湿りぎみの日なた" },
     {
       href: "/nanakamado-niwaki/",

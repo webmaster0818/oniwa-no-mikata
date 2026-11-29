@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/angel-trumpet-sodatekata/", label: "エンジェルストランペットの育て方", desc: "全草に毒をもつ観賞用の木" },
     {
       href: "/kyochikuto-doku/",
       label: "夾竹桃（キョウチクトウ）の毒",

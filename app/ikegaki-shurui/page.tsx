@@ -217,6 +217,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/kantsubaki-ikegaki/", label: "寒椿（カンツバキ）の生垣", desc: "冬に咲く花木の生垣の刈り込み" },
     {
       href: "/sangoju-sentei/",
       label: "サンゴジュの剪定",

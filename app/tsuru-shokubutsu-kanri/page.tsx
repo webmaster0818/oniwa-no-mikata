@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/teikakazura-green-curtain/", label: "テイカカズラのグリーンカーテン", desc: "常緑のつるで通年の緑をつくる" },
     {
       href: "/kuzu-kujo/",
       label: "葛（クズ）の駆除",

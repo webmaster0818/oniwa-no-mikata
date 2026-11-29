@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/kantsubaki-ikegaki/", label: "寒椿（カンツバキ）の生垣", desc: "刈り込みは花後〜5月の年1回" },
     {
       href: "/natsutsubaki-sentei/",
       label: "シャラの木（ナツツバキ）の剪定",

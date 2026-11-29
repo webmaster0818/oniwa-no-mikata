@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/teikakazura-green-curtain/", label: "テイカカズラのグリーンカーテン", desc: "支持材の間隔と手入れの時期" },
     {
       href: "/tsuru-shokubutsu-kanri/",
       label: "ツル植物の管理の基本",
