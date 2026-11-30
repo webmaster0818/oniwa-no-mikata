@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "area/nagoya/senteieda",
   published: "2026-11-02",
-  updatedLabel: "2026年11月2日",
+  updatedLabel: "2026年11月30日",
   parent: { href: "/area/nagoya/", label: "名古屋の庭業者" },
   badge: "名古屋市の地域情報",
   h1: "名古屋市のせん定枝の出し方｜草木類収集は事前申込制、枝は2m以下でひもで縛る",
@@ -54,6 +54,9 @@ const data: KnowArticleData = {
     <p>
       11月の草木類収集は、千種・西・南・緑区が11月15日、中村・昭和・熱田・中川・港・守山区が11月22日、東・北・中・瑞穂・名東・天白区が11月29日（いずれも日曜）です。
       申込締切日は順に11月9日・11月16日・11月23日（いずれも月曜）と案内されています。
+      名古屋市の公式の日程表では、令和8年度の収集は11月29日が最後の収集日でした（出典：
+      <a href={SRC_SOMOKU} className={A} target="_blank" rel="noopener noreferrer">草木類の分け方・出し方｜名古屋市公式ウェブサイト</a>
+      、確認日 2026-11-30）。
       <Hl>資源化できない場合は可燃ごみ</Hl>として出し、容量45リットルの指定袋に入らないものは粗大ごみです。
     </p>
   ),
