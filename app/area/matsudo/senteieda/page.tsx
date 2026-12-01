@@ -5,6 +5,7 @@ import KnowArticle, { Hl, SITE, type KnowArticleData } from "../../../components
 const PATH = "/area/matsudo/senteieda/";
 const A = "text-[#2D7F3E] underline";
 const SRC = "https://www.city.matsudo.chiba.jp/kurashi/gomi_shinyou/shuushuubi/sentei_kyouryoku.html";
+const SRC_HIGURASHI = "https://www.city.matsudo.chiba.jp/kurashi/gomi_shinyou/shisetsu_syoukai/higurasi-cc.html";
 const SRC_CAL = "https://www.city.matsudo.chiba.jp/kurashi/gomi_shinyou/shuushuubi/gomikalendar.html";
 
 export const metadata: Metadata = {
@@ -27,7 +28,7 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "area/matsudo/senteieda",
   published: "2026-11-01",
-  updatedLabel: "2026年11月1日",
+  updatedLabel: "2026年12月1日",
   parent: { href: "/area/matsudo/", label: "松戸の庭業者" },
   badge: "松戸市の地域情報",
   h1: "松戸市の剪定枝・落ち葉・草の出し方｜不燃ごみ・資源ごみの日に、可燃ごみの日は不可",
@@ -40,6 +41,9 @@ const data: KnowArticleData = {
     <>
       <p className="mb-4">
         松戸市では、家庭から出る剪定枝（切った枝）や落ち葉・草を、<Hl>当分の間「不燃ごみ」・「資源ごみ」の日に収集</Hl>しています。不燃ごみ・資源ごみを収集する車両とは別の専用車両で集める分別収集で、<Hl>可燃ごみの日には収集しません</Hl>（出典：<a href={SRC} className={A} target="_blank" rel="noopener noreferrer">松戸市「家庭から出る剪定枝（切った枝）や落ち葉・草等は、当分の間「不燃ごみ」・「資源ごみ」の日に収集します」</a>、2026年11月1日確認）。
+      </p>
+      <p className="mb-4">
+        自分で持ち込む場合の持ち込み先は<Hl>日暮クリーンセンター（松戸市五香西）で、電話予約が必要</Hl>です。市は剪定枝等を原則として所定の集積所に出すよう案内しており、持ち込みは市内で剪定した枝・落葉・草が対象で、枝は1本の長さ50cm未満・太さ10cm未満にします。持ち込みは有料（重さに応じた処理手数料・現金のみ）で、ごみの所有者本人が持ち込むときは身分証と臨時ごみ処分搬入申請書が必要です（出典：<a href={SRC_HIGURASHI} className={A} target="_blank" rel="noopener noreferrer">松戸市「日暮クリーンセンター」</a>、2026年12月1日確認）。
       </p>
       <p>
         この分別収集は、ごみの焼却灰（飛灰）に含まれる放射性セシウムの濃度を下げるため、平成23年8月22日から続いているものです。出典ページの更新日は2022年2月1日ですが、市の「ごみ出しカレンダー」のページ（2026年4月1日更新）からも案内されています（<a href={SRC_CAL} className={A} target="_blank" rel="noopener noreferrer">松戸市「ごみ出しカレンダー」</a>、2026年11月1日確認）。本記事では、枝と落ち葉・草それぞれの出し方を、市の公式ページの記載に沿って整理します。
