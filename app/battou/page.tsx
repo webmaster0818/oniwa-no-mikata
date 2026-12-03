@@ -5,6 +5,8 @@ import KnowArticle, { Hl, SITE, type KnowArticleData } from "../components/KnowA
 const PATH = "/battou/";
 const A = "text-[#2D7F3E] underline";
 const GL = "https://www.mhlw.go.jp/content/11300000/000599580.pdf";
+const KINKI = "https://www.rinya.maff.go.jp/kinki/kikaku/yougo_kaisetu6.html";
+const HIGASHI = "https://www.city.higashihiroshima.lg.jp/material/files/group/38/504042503.pdf";
 const EGOV = "https://laws.e-gov.go.jp/law/347M50002000032";
 
 export const metadata: Metadata = {
@@ -62,7 +64,7 @@ const table = (
 const data: KnowArticleData = {
   slug: "battou",
   published: "2026-11-22",
-  updatedLabel: "2026年11月22日",
+  updatedLabel: "2026年12月3日",
   h1: "伐倒とは｜受け口は伐根直径の4分の1以上、つるは10分の1程度。樹高の2倍の範囲に人を入れない",
   breadcrumbLabel: "伐倒とは",
   tagChips: ["伐倒", "伐採", "受け口", "追い口", "チェーンソー"],
@@ -72,7 +74,14 @@ const data: KnowArticleData = {
   lead: (
     <>
       <p className="mb-4">
-        伐倒は、立っている木を根元近くで切って倒す作業です。労働安全衛生規則は、伐木の作業で<Hl>胸高直径が20cm以上の立木を倒すときは、伐根直径の4分の1以上の深さの受け口を作り、適当な深さの追い口を作る</Hl>こと、<Hl>立木の高さの2倍の距離を半径とする円の内側に他の作業従事者を立ち入らせない</Hl>ことを定めています（出典：<a href={EGOV} className={A} target="_blank" rel="noopener noreferrer">e-Gov法令検索「労働安全衛生規則」第477条・第479条・第481条</a>、2026年11月22日確認）。
+        伐倒（ばっとう）とは、<Hl>立っている木を根元近くで切って倒す作業</Hl>です。
+        林野庁 近畿中国森林管理局の用語解説は「伐倒駆除（ばっとうくじょ）」を、森林病害虫を駆除するため<Hl>被害木を切り倒し</Hl>、薬剤をかけたり、くん蒸することと説明しています（出典：<a href={KINKI} className={A} target="_blank" rel="noopener noreferrer">近畿中国森林管理局「用語の解説（は行）」</a>、2026年12月3日確認）。
+      </p>
+      <p className="mb-4">
+        東広島市の用語解説では、伐倒する方向に「受口」を切り込み、反対側の「追口」を挽いて<Hl>受口の方向に倒す</Hl>と説明しています。倒した木の枝を幹から切り離す作業は「枝払い」、その次が「玉切り」です（出典：<a href={HIGASHI} className={A} target="_blank" rel="noopener noreferrer">東広島市「森林・林業用語の解説」（PDF）</a>、2026年12月3日確認）。
+      </p>
+      <p className="mb-4">
+        労働安全衛生規則は、伐木の作業で<Hl>胸高直径が20cm以上の立木を倒すときは、伐根直径の4分の1以上の深さの受け口を作り、適当な深さの追い口を作る</Hl>こと、<Hl>立木の高さの2倍の距離を半径とする円の内側に他の作業従事者を立ち入らせない</Hl>ことを定めています（出典：<a href={EGOV} className={A} target="_blank" rel="noopener noreferrer">e-Gov法令検索「労働安全衛生規則」第477条・第479条・第481条</a>、2026年12月3日確認）。
       </p>
       <p>
         本記事では、この規則と厚生労働省のガイドラインを照合し、伐倒の基本と、庭木を自分で倒すかどうかの判断材料を整理します。
