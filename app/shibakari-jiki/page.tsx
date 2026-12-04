@@ -68,7 +68,7 @@ const table = (
 const data: KnowArticleData = {
   slug: "shibakari-jiki",
   published: "2026-11-21",
-  updatedLabel: "2026年11月21日",
+  updatedLabel: "2026年12月4日",
   h1: "芝刈りの時期は4月〜10月｜月ごとの回数の目安と最後の芝刈り・刈る高さ",
   breadcrumbLabel: "芝刈りの時期と回数",
   tagChips: ["芝刈り", "芝生", "時期", "回数", "刈り高"],
@@ -78,10 +78,18 @@ const data: KnowArticleData = {
   lead: (
     <>
       <p className="mb-4">
-        日本の庭や園庭に多い夏芝の芝刈りは、<Hl>芝が緑を保つ4月から10月</Hl>が時期です。東京都教育委員会の芝生維持管理マニュアルは、夏芝（暖地型芝草）は<Hl>主に4月から10月にかけて緑色を保ち</Hl>、それ以外の季節は地上部が茶色くなって休眠するとしています（出典：<a href={TOKYO_KISO} className={A} target="_blank" rel="noopener noreferrer">東京都教育委員会「芝草の基礎知識」（PDF）</a>、2026年11月21日確認）。同じマニュアルの年間計画例では、夏芝のみの場合の芝刈り回数を<Hl>4月1回、5月2回、6月3回、7〜9月は各4回、10月2回</Hl>としています（出典：<a href={TOKYO_KEIKAKU} className={A} target="_blank" rel="noopener noreferrer">東京都教育委員会「年間の維持管理活動の計画例」（PDF）</a>、2026年11月21日確認）。
+        芝刈りをいつまで続けるかは、夏芝なら<Hl>概ね10月下旬まで</Hl>が目安です。
+        横浜市の校庭・園庭芝生管理マニュアル（ティフトン419の管理の目安）は、<Hl>概ね10月下旬にその年の最後の芝刈りを行い、気候によって前後する</Hl>とし、
+        最後の芝刈りから少し伸びたぐらいで冬を迎えるのが理想的としています（出典：<a href={YOKOHAMA_KISETSU} className={A} target="_blank" rel="noopener noreferrer">横浜市「校庭・園庭芝生管理マニュアル」季節ごとの管理の目安（PDF）</a>、2026年12月4日確認）。
+      </p>
+      <p className="mb-4">
+        東京都教育委員会のマニュアルの年間計画例（夏芝のみの場合）も、芝刈りの回数があるのは<Hl>4月から10月まで</Hl>です。
+        4月1回、5月2回、6月3回、7〜9月は各4回、10月2回で、11月〜3月は回数の記載がありません。
+        夏芝に冬芝を重ねた場合の計画例では、11月にも2回あります（出典：<a href={TOKYO_KEIKAKU} className={A} target="_blank" rel="noopener noreferrer">東京都教育委員会「年間の維持管理活動の計画例」（PDF）</a>、2026年12月4日確認）。
       </p>
       <p>
-        横浜市の校庭・園庭芝生管理マニュアルは、<Hl>概ね10月下旬にその年の最後の芝刈りを行う</Hl>とし、最後の芝刈りから少し伸びたぐらいで冬を迎えるのが理想的としています（出典：<a href={YOKOHAMA_KISETSU} className={A} target="_blank" rel="noopener noreferrer">横浜市「校庭・園庭芝生管理マニュアル」季節ごとの管理の目安（PDF）</a>、2026年11月21日確認）。本記事では、この2つのマニュアルを月ごとに照合して、芝刈りの時期と回数を整理します。
+        夏芝（暖地型芝草）は主に4月から10月にかけて緑色を保ち、それ以外の季節は地上部が茶色くなって休眠します（出典：<a href={TOKYO_KISO} className={A} target="_blank" rel="noopener noreferrer">東京都教育委員会「芝草の基礎知識」（PDF）</a>、2026年12月4日確認）。
+        本記事では、この2つのマニュアルを月ごとに照合して、芝刈りの時期と回数を整理します。
       </p>
     </>
   ),
