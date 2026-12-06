@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "kaboku-tsubomi-ochiru",
   published: "2026-10-22",
-  updatedLabel: "2026年11月14日",
+  updatedLabel: "2026年12月6日",
   h1: "花木のつぼみが落ちる・咲かずに落ちる｜原因の見分け方と翌年に向けた手入れをわかりやすく解説",
   breadcrumbLabel: "花木のつぼみが咲く前に落ちる",
   tagChips: ["つぼみ", "落蕾", "花木", "ツバキ"],
@@ -40,6 +40,9 @@ const data: KnowArticleData = {
       <p className="mb-4">
         もう1つは<Hl>ツバキ菌核病による落蕾</Hl>です。石川県の病害虫防除室は、この病気は花だけに発生し「花蕾や開花中の花弁に感染し、褐変して早期に落下します」と説明しています（<a href="https://www.pref.ishikawa.lg.jp/noken/noushi/boujositsu_dayori/documents/boujo15.pdf" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">石川県農林総合研究センター 病害虫防除室「ツバキ菌核病に注意！」</a>・2026年11月14日確認）。
         <Hl>つぼみや花びらが茶色く変色して落ち、株元に直径1cm前後の杯の形をした小さなキノコがある</Hl>場合はこの病気を疑い、落ちた花やつぼみを集めて処分してください。
+      </p>
+      <p className="mb-4">
+        つぼみではなく、<Hl>咲いた椿の花が形を保ったまま丸ごと落ちるのは、ツバキの散り方</Hl>です。東京都建設局が掲載する井の頭恩賜公園の花便りは、サザンカとツバキはよく似ているものの「花びらが一枚ずつ落ちるのがサザンカで、花が咲いたまま落ちるのがツバキです」と説明しています（<a href="https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/flower20251212-pdf" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">東京都建設局「井の頭恩賜公園花便り」令和7年12月12日号</a>・2026年12月6日確認）。花びらが茶色く変色してから落ちる場合は、上のツバキ菌核病を疑ってください。
       </p>
       <p className="mb-4">
         「つぼみはたくさん付いていたのに、咲く前にぽろぽろ落ちてしまった」「ツバキのつぼみが茶色くなって落ちる」「毎年つぼみは付くのに、半分も咲かない」といった悩みは、花を楽しみに待っていた分だけ落胆の大きい異変です。
