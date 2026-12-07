@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/mito/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月7日";
+const UPDATED_ISO = "2026-12-07";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -720,6 +720,19 @@ export default function AreaMitoPage() {
               <Link href="/area/mito/senteieda/" className="text-[#2D7F3E] underline">
                 水戸市の剪定枝の出し方を詳しく見る
               </Link>
+            </p>
+          </section>
+
+          {/* 地域固有の公式情報（2026-12-07 確認） */}
+          <section id="chiiki-akichi" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">水戸市の空き地の雑草・樹木の管理（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">水戸市は「水戸市空き地等の管理の適正化に関する条例」（昭和50年水戸市条例第5号）に基づき、雑草（枯草を含む）が繁茂し、または低木等が密集している空き地等の所有者に、文書による助言・指導を行っています。</li>
+              <li className="leading-loose">市は、定期的な除草や樹木の剪定などの適正な管理を土地所有者等の責務としています。あらかじめ近所の方や町内会に連絡先を伝えておくことも勧めています。</li>
+              <li className="leading-loose">近隣の空き地に困っていて所有者が分からない場合の相談先は、生活安全課 空家空地活用係（029-224-1113）です。農地・山林・資材置き場など使われている土地は、指導が難しい場合があるとされています。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.mito.lg.jp/page/2653.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">水戸市「空き地等の適正な管理をお願いします」</a>、<a href="https://www.city.mito.lg.jp/page/2646.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">水戸市「近隣の空き地等にお困りの皆さんへ」</a>（いずれも2026年12月7日確認）
             </p>
           </section>
 

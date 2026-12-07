@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/sasebo/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月7日";
+const UPDATED_ISO = "2026-12-07";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -218,7 +218,7 @@ const companies: AreaCompany[] = [
   },
 ];
 
-// 比較表は7社全部（お庭マスター・ダスキン含む）
+// 比較表は6社。ダスキンは公式の未対応地域に長崎が含まれるため外す（2026-12-07 確認）
 const compareRows: {
   slug: string;
   name: string;
@@ -267,13 +267,6 @@ const compareRows: {
     type: "マッチング型",
     price: "剪定1本550円〜・伐採1本3,300円〜",
     point: "経験10年以上の職人・施工後の保証あり",
-  },
-  {
-    slug: "duskin",
-    name: "ダスキン",
-    type: "直営型",
-    price: "剪定 1回16,500円（税込）〜（公式の標準料金・2026年11月4日確認）",
-    point: "全国約600拠点・年間管理プラン・資格を持つ専門スタッフ",
   },
 ];
 
@@ -702,6 +695,20 @@ export default function AreaSaseboPage() {
             見積もりのときは、<Hl>玄関から庭までを業者と一緒に歩いて確認する</Hl>ことをおすすめします。幅、曲がり角、段差で持ち込める道具が変わり、人数も変わります。鉢や置いてあるものを減らしておけば、当日の作業が円滑になります。鉢の整理は<Link href="/uekibachi-planter-shobun/" className="text-[#2D7F3E] underline">植木鉢・プランターの処分の解説記事</Link>、依頼前の準備は<Link href="/sentei-irai-junbi/" className="text-[#2D7F3E] underline">剪定を依頼する前の準備の解説記事</Link>を参考にしてください。
           </p>
 
+          {/* 地域固有の公式情報（2026-12-07 確認） */}
+          <section id="chiiki-koyu" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">佐世保市の剪定枝・草・落ち葉の出し方（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">家庭の庭木を自分で切った剪定枝は「燃やせるごみ」です。1本の太さ10cm以下・長さ80cm以下に切り、1束の太さ30cm以下にひもで縛ります。1回に出せるのは2束以内で、指定ごみ袋に入れる必要はありません。</li>
+              <li className="leading-loose">直径が10cmを超える枝は、長さ80cm以内にしたうえで太さ10cm以下になるよう縦に切ります。縦に切れない場合は、長さ15cmの輪切りにします。</li>
+              <li className="leading-loose">刈った草と落ち葉は泥を落とし、1回2袋以内で透明または半透明の袋に入れて出します（指定ごみ袋は不要）。</li>
+              <li className="leading-loose">量が多い場合は東部クリーンセンター（大塔町）・西部クリーンセンター（下本山町）へ持ち込めます。受付は8時30分〜17時で、毎週日曜日などは休みです。令和8年12月31日から令和9年1月3日までは持ち込みができません。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.sasebo.lg.jp/kankyo/recycl/moyaseru.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">佐世保市「ごみ分類【分類別検索】燃やせるごみ」</a>、<a href="https://www.city.sasebo.lg.jp/kankyo/sisetu/mochikomi.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">佐世保市「クリーンセンターにごみを持ち込むことができます」</a>（いずれも2026年12月7日確認）
+            </p>
+          </section>
+
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>
           <p className="leading-loose mb-6 text-[#4a5443]">
@@ -737,7 +744,7 @@ export default function AreaSaseboPage() {
           {/* 8｜まとめ */}
           <H2 id="matome" num="8">まとめ</H2>
           <p className="leading-loose mb-4 text-[#4a5443]">
-            佐世保で剪定・伐採・草刈りを依頼できる主要な庭業者を比較しました。高さの目安を伝えて1本から依頼する場合は剪定110番、建物のきわの草を場所を指定して片付ける場合は面積単価の草刈り110番、運び出しの段取りから相談する場合は処分まで一括で対応する伐採110番、一度整えた状態を定額で保つ場合はsmileガーデン、庭までの通り道を写真で見せてから相談したい場合はくらしのマーケットが適しており、目的によって向いているサービスは異なります。大手直営のサービスを希望する方は、ダスキンも選択肢となります。
+            佐世保で剪定・伐採・草刈りを依頼できる主要な庭業者を比較しました。高さの目安を伝えて1本から依頼する場合は剪定110番、建物のきわの草を場所を指定して片付ける場合は面積単価の草刈り110番、運び出しの段取りから相談する場合は処分まで一括で対応する伐採110番、一度整えた状態を定額で保つ場合はsmileガーデン、庭までの通り道を写真で見せてから相談したい場合はくらしのマーケットが適しており、目的によって向いているサービスは異なります。なお、ダスキンの庭木の剪定・草刈りのサービスは、公式サイトの未対応地域に長崎が含まれているため（2026年12月7日確認）、この比較の対象から外しています。
           </p>
           <p className="leading-loose mb-8 text-[#4a5443]">
             庭の依頼は、伝え方と運び出しの条件が整うことで円滑に進みます。軒下と基礎ぎわは雨が届かない場所として別に水をやること、高さは家の窓や雨どいを基準にすれば十分に伝わること、久しぶりの一回目は外へ出す作業に時間と費用がかかること、搬出が家の中を通る場合は養生の範囲を先に決めること、そして一回目の後の管理方法まで決めておくことが、業者選びにおける共通の注意点です。本記事の比較を参考に、庭の状況に合った業者をお選びください。

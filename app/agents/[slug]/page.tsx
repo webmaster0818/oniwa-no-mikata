@@ -7,13 +7,14 @@ const SITE = "https://oniwa-no-mikata.com";
 const PUBLISHED_ISO = "2026-06-10";
 // 本文（<main>）が最後に変わった日（deploy リポの履歴で確認・2026-10-31）。画面の更新日・time・構造化データ dateModified・sitemap lastmod をこの日にそろえる。
 // 2026-11-03：出典の確認できない口コミ要約を全社から削除・title/h1 から口コミ・評判を外した。
+// 2026-12-07：ダスキンに公式の未対応地域（13道県）を追記。
 // 2026-11-04：注意点のうち削除した口コミと同じ内容は公式で確かめたものだけ出典つきで残した（okina 判断12）。お庭マスターの対応エリアの記載を外した（判断2）。
 const UPDATED_ISO: Record<string, string> = {
   "sentei-110ban": "2026-11-04",
   "bassai-110ban": "2026-11-04",
   "kusakari-110ban": "2026-11-04",
   "kurashi-no-market": "2026-11-04",
-  "duskin": "2026-11-04",
+  "duskin": "2026-12-07",
   "oniwa-master": "2026-11-04",
   "smile-garden": "2026-11-04",
 };

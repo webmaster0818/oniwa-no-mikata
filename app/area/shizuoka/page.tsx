@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/shizuoka/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月7日";
+const UPDATED_ISO = "2026-12-07";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -711,6 +711,19 @@ export default function AreaShizuokaPage() {
               <Link href="/area/shizuoka/senteieda/" className="text-[#2D7F3E] underline">
                 静岡市の剪定枝の出し方を詳しく見る
               </Link>
+            </p>
+          </section>
+
+          {/* 地域固有の公式情報（2026-12-07 確認） */}
+          <section id="chiiki-akiya" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">静岡市の空き家の庭木・枝の相談先（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">静岡市には「空き家なんでも相談窓口」（都市局建築部住宅政策課 空き家対策係）があり、実家が空き家になりそうな場合の整理の仕方なども相談できます。電話は054-221-1192（平日8時30分〜17時15分）で、インターネットの入力フォームからは24時間相談できます。</li>
+              <li className="leading-loose">空き家の敷地から隣地へ越境した枝木は、まず所有者に切ってもらうよう依頼するよう市が案内しています。業者でないと対応できない場合に近隣の方が代金を立て替えるときは、所有者の支払いの同意（文書が望ましい）を先に得るよう案内されています。</li>
+              <li className="leading-loose">所有者の連絡先が分からない場合は、空き家対策係への相談が案内されています。道路へ張り出した枝木は土地所有者に所有権があるため、原則として市では剪定できません。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.shizuoka.lg.jp/s7345/s013023.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">静岡市「空き家なんでも相談窓口」</a>、<a href="https://www.city.shizuoka.lg.jp/s7345/s000892.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">静岡市「空き家の敷地から越境した枝木の対応」</a>（いずれも2026年12月7日確認）
             </p>
           </section>
 
