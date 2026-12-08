@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/suzuka/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月8日";
+const UPDATED_ISO = "2026-12-08";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -698,6 +698,19 @@ export default function AreaSuzukaPage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             ご自身で作業する場合は、<Hl>切る量をごみとして出せる量に合わせる</Hl>という考え方もあります。一度にすべてを切ると処分が追いつかないため、数回に分けて切り、その都度出します。業者に依頼する回にまとめて持ち帰ってもらう方法もあります。枝を細かくする道具は<Link href="/garden-shredder-katsuyo/" className="text-[#2D7F3E] underline">ガーデンシュレッダー活用の解説記事</Link>にまとめています。伐採110番は伐採後の木材処分まで一括で相談できます。
           </p>
+          {/* 地域固有の公式情報（2026-12-08 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">鈴鹿市で庭木の剪定ごみを出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">鈴鹿市では、庭木の剪定ごみはもやせるごみとして緑色の半透明の認定ごみ袋に入れて出します。認定ごみ袋に入らないものは粗大ごみになります。集積所には収集当日の朝8時までに出します。</li>
+              <li className="leading-loose">清掃センター（鈴鹿市御薗町3688番地、059-372-1646）へ自分で搬入する場合、直径5cm以上または長さ50cm以上の廃木材・樹木等は、長さ1.8m以内・直径20cm以下・幅1m以内にします（竹・笹は長さ50cm以下）。</li>
+              <li className="leading-loose">月に4日以上、または1日に500キログラムを超えて搬入する場合は事前の許可が必要で、環境施設課への相談が案内されています。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.suzuka.lg.jp/kurashi/gomi/1002171/1002174.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">鈴鹿市「家庭ごみの種類」</a>、<a href="https://www.city.suzuka.lg.jp/kurashi/gomi/1002171/1016247.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">鈴鹿市「ごみを直接処理施設へ搬入する場合」</a>（いずれも2026年12月8日確認）
+            </p>
+          </section>
+
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>
           <p className="leading-loose mb-6 text-[#4a5443]">

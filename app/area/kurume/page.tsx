@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/kurume/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月8日";
+const UPDATED_ISO = "2026-12-08";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -701,6 +701,19 @@ export default function AreaKurumePage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             業者に依頼する際は、<Hl>「日除けとして使いたい」という目的を先に伝える</Hl>ことが重要です。目的を伝えずに「きれいにしてください」と依頼すると、形を整える剪定になり、覆ってほしかった部分が空いてしまうことがあります。目的を伝えることで、切る枝の選び方が変わります。あわせて、<Hl>落ち葉がどこに落ちるか</Hl>もご確認ください。日除けとしては適していても、落ち葉が雨どいや隣家に入る場合は、別途対策が必要です。落ち葉対策は<Link href="/ochiba-taisaku/" className="text-[#2D7F3E] underline">落ち葉対策の解説記事</Link>、葉の少ない木は<Link href="/ochiba-sukunai-niwaki/" className="text-[#2D7F3E] underline">落ち葉の少ない庭木の解説記事</Link>にまとめています。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-08 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">久留米市で剪定した枝や葉を出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">久留米市（久留米・城島・三潴地域）では、草花・植木の剪定くずは燃やせるごみです。燃やせるごみは市の指定袋（黄色）で出し、週2回、小学校区ごとに収集されます。</li>
+              <li className="leading-loose">家庭で剪定した枝や葉は「緑のリサイクルセンター」に持ち込むこともできます（要処理費）。持ち込まれた枝や葉は堆肥等にリサイクルされます。</li>
+              <li className="leading-loose">燃やせるごみを自分で持ち込む場合の施設として、上津クリーンセンターと宮ノ陣クリーンセンターが案内されています。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.kurume.fukuoka.jp/1050kurashi/2030kankyougomi/3010dashikata/4010kyuukurume/01.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">久留米市「燃やせるごみ」</a>、<a href="https://www.city.kurume.fukuoka.jp/1050kurashi/2030kankyougomi/3010dashikata/2025-0828-0931-54.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">久留米市「剪定枝のリサイクル（緑のリサイクルセンター）」</a>（いずれも2026年12月8日確認）
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>

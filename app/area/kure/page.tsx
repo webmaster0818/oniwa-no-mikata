@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/kure/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月8日";
+const UPDATED_ISO = "2026-12-08";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -698,6 +698,19 @@ export default function AreaKurePage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             外したあとも、<Hl>再び伸びてくる前提</Hl>で様子を見ます。根が残っていると翌年また伸びるため、根元の場所を把握しておき、伸びてきたら小さいうちに切ります。フェンスや壁を覆わせたいつると、木に巻きついてほしくないつるは分けて考えてください。面をつくるつるの使い方は<Link href="/tsurusei-fence-katsuyo/" className="text-[#2D7F3E] underline">つる性フェンス活用の解説記事</Link>、庭に入り込む植物の抑え方は<Link href="/zasso-taisaku/" className="text-[#2D7F3E] underline">雑草対策の解説記事</Link>にまとめています。
           </p>
+          {/* 地域固有の公式情報（2026-12-08 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">呉市で庭木の剪定ごみを出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">呉市では、草・枯れ葉は燃えるごみです。ごみは決められた日の朝8時30分までに出します（地区により収集日が異なります）。板きれ・棒きれなどは長さ50cm以下にして出すよう案内されています。</li>
+              <li className="leading-loose">引っ越しや片付け、庭木の剪定などで一時的に多量に出るごみは、市の収集には出せません。自分でごみ処理施設に搬入するか、市の許可を受けた業者に依頼します（いずれも有料）。</li>
+              <li className="leading-loose">直径10cmまたは10cm角・長さ1.5mを超える木くず（伐採木など）は、市で処理できないごみとされています。伐採や大きな剪定を頼む場合は、枝や幹の処分を作業に含めるかを見積もりで確かめてください。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.kure.lg.jp/soshiki/19/gomidashinew-html.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">呉市「ごみ・資源物の出し方」</a>、<a href="https://www.city.kure.lg.jp/soshiki/19/bunbetu-html.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">呉市「ごみ出し・分別あいうえお表」</a>（いずれも2026年12月8日確認）
+            </p>
+          </section>
+
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>
           <p className="leading-loose mb-6 text-[#4a5443]">

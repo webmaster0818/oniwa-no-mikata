@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/suita/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月8日";
+const UPDATED_ISO = "2026-12-08";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -701,6 +701,19 @@ export default function AreaSuitaPage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             この方法が適しているのは、<Hl>同じ時期に建った住宅地で、同じくらいの大きさの木が並んでいる</Hl>ような場所です。境目の枝や生垣は両方の家が関わるため、同じ日に手を入れると仕上がりもそろいます。境界の枝の考え方は<Link href="/eda-ekkyo/" className="text-[#2D7F3E] underline">枝の越境の解説記事</Link>、生垣の刈り込みは<Link href="/ikegaki-karikomi/" className="text-[#2D7F3E] underline">生垣の刈り込みの解説記事</Link>を参考にしてください。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-08 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">吹田市で剪定した枝・落ち葉を出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">吹田市では、植木の枝・木切れ（太さ7cm以下・長さ50cm以下）は燃焼ごみ（週2回）の収集に出します。</li>
+              <li className="leading-loose">植木のせんてい枝は、太さ7センチメートル・長さ50センチメートル程度にし、ひもで束ねて出すよう案内されています。落ち葉も燃焼ごみです。</li>
+              <li className="leading-loose">吹田市は指定袋を導入していません。ごみは収集日当日の午前8時までに所定の場所へ出します。業者に剪定を頼む場合は、出た枝を業者が持ち帰るのか、自分で市の収集に出すのかを見積もりの段階で決めておくと迷いません。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.suita.osaka.jp/kurashi/1018418/1020112/1015188.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">吹田市「ごみのわけ方12種分別」</a>、<a href="https://www.city.suita.osaka.jp/kurashi/1018418/1020112/1015146.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">吹田市「ごみ分別の手引き（品目あいうえお順）」</a>、<a href="https://www.city.suita.osaka.jp/kurashi/1018418/1020112/1015183.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">吹田市「ごみの出し方」</a>（いずれも2026年12月8日確認）
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>
