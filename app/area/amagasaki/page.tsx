@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/amagasaki/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月9日";
+const UPDATED_ISO = "2026-12-09";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -701,6 +701,20 @@ export default function AreaAmagasakiPage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             動線にかかる木は、ハンドルやかごに枝が当たらない高さと、サドルに落ち葉や実、虫が落ちない樹種で考えます。落ち葉の少ない木への入れ替えは<Link href="/ochiba-sukunai-niwaki/" className="text-[#2D7F3E] underline">落ち葉の少ない庭木の選び方</Link>、毛虫が付きやすい木の注意は<Link href="/kemushi-chui/" className="text-[#2D7F3E] underline">庭木の毛虫の注意点</Link>、置き場のそばにできた蜂の巣の扱いは<Link href="/niwaki-hachinosu/" className="text-[#2D7F3E] underline">庭木の蜂の巣への対処</Link>にまとめています。自転車を家の裏手に置いている場合は、裏手の通路の幅を保つことが手入れの目的になり、動線にかかる木を1本単位で小さく整える場合は、剪定110番が向いています。毎年同じ時期に動線を整える場合は、smileガーデンの定額制の年間管理プランで回数と時期を決めて任せる方法もあります。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-09 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">尼崎市で剪定した枝・落ち葉を出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">尼崎市のごみ分別辞典では、枝葉類（落ち葉・剪定枝を含む）は燃やすごみです。1回に出せるのは指定袋大2袋までで、一度に多量に出す場合は「臨時ごみ」として出すよう案内されています。</li>
+              <li className="leading-loose">臨時ごみは有料・申込制で、家庭ごみ案内センター（06-6374-9999）への電話かインターネットで事前に収集日を予約します。土曜・日曜は収集しません。</li>
+              <li className="leading-loose">自分でごみを持ち込む場合、自宅の庭木を剪定した木は長さ50センチメートル以下・太さ10センチメートル以下に切り、剪定した木くずや草は透明か半透明の袋に入れて持ち込みます。</li>
+              <li className="leading-loose">請負などの事業活動に伴って生じるごみは市の臨時ごみでは収集しません。業者に剪定を頼む場合は、出た枝を業者が持ち帰るのかを見積もりの段階で確かめておくと迷いません。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.amagasaki.hyogo.jp/kurashi/gomi/manner/dasikata/1037516.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">尼崎市「ごみ分別辞典」</a>、<a href="https://www.city.amagasaki.hyogo.jp/kurashi/gomi/manner/bunbetu/036_rinji.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">尼崎市「臨時ごみ（有料・申込制）」</a>、<a href="https://www.city.amagasaki.hyogo.jp/kurashi/gomi/seido/1040112/index.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">尼崎市「家庭から出たごみを持ち込む場合」</a>（いずれも2026年12月9日確認）
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>

@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/yao/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月9日";
+const UPDATED_ISO = "2026-12-09";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -701,6 +701,20 @@ export default function AreaYaoPage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             注意が必要なのは、<Hl>依頼できる範囲を事前に決めておくこと</Hl>です。ついでに枝の剪定も依頼すると、相手に技術や装備がない場合に事故につながります。<Hl>高いところの作業と、木そのものの判断は、専門の業者に回す</Hl>という線を引いておいてください。両方が必要な庭では、<Hl>草と掃除は日常的に、木は年に一度専門の業者に</Hl>という分け方が継続しやすい形です。ご自身で行うか業者に依頼するかの線引きは<Link href="/sentei-diy-gyosha/" className="text-[#2D7F3E] underline">剪定のDIYと業者依頼の比較記事</Link>、高い木の危険は<Link href="/takagi-sentei-kiken/" className="text-[#2D7F3E] underline">高木剪定の危険性の解説記事</Link>を参考にしてください。剪定110番は庭木1本から相談でき、現地調査・見積もりは無料です。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-09 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">八尾市で庭の草木を出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">八尾市では庭の草木は可燃（燃やす）ごみで、収集は週2回です。収集日の朝8時30分までに出します。</li>
+              <li className="leading-loose">可燃ごみは市から配付される黄緑の文字・乳白色の指定袋で、1回1袋・口を結んで出します。指定袋以外の袋で出されたごみは収集されません。指定袋に入らないものは粗大ごみです。</li>
+              <li className="leading-loose">事業所から出るごみは家庭用指定袋で出せません。業者に剪定を頼む場合は、出た枝葉を業者が持ち帰るのか、見積もりの段階で確かめておくと迷いません。</li>
+              <li className="leading-loose">自分で持ち込む場合は、市内で出たごみを区分に応じて市の処理施設に持ち込めます（有料）。収集もれの問い合わせ先は環境事業課（072-991-6254）です。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.yao.osaka.jp/kurashi_tetsuzuki/gomi_recycle/1003102/1003109/1003113.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">八尾市「可燃（燃やす）ごみの出し方」</a>、<a href="https://www.city.yao.osaka.jp/kurashi_tetsuzuki/gomi_recycle/1003102/1003109/1003110.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">八尾市「ごみの出し方について」</a>（いずれも2026年12月9日確認）
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>

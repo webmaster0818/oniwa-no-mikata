@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/akashi/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月9日";
+const UPDATED_ISO = "2026-12-09";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -701,6 +701,19 @@ export default function AreaAkashiPage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             自分で出せるものもあります。<Hl>植木鉢や支柱は、材質ごとに分ければ家庭ごみとして出せることがあります</Hl>。ただし、土そのものはごみとして受け付けない自治体が多く、量が多ければ引き取り先を探すことになります。お住まいの地域のルールを先に確認し、<Hl>自分で出す分と業者に依頼する分を分けてから見積もりを取る</Hl>と、総額の見通しが立ちます。庭の土づくりに再利用できるものもあるため、処分する前に一度ご相談ください。土の扱いは<Link href="/kadan-tsuchizukuri/" className="text-[#2D7F3E] underline">花壇の土づくりの解説記事</Link>にまとめています。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-09 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">明石市で剪定した枝・草を出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">明石市では、草や木の枝はもやすごみです。束ねるか袋に入れて、少量ずつ（2〜3袋）出すよう案内されています。</li>
+              <li className="leading-loose">竹串やトゲのある草木は、折って新聞紙に包むなどして「危険」と書いてから出します。</li>
+              <li className="leading-loose">明石クリーンセンターに自分で持ち込む場合、家庭の剪定くず（枝・葉・根）は長さ100cm×太さ10cm以内にし、広がった枝葉は払い、根の土を取り除きます。幹は別に処理するため混ぜずに分けて搬入します。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.akashi.lg.jp/kankyou/shuushuu_jigyou_ka/kurashi/gomi/kanen.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">明石市「もやすごみの出し方」</a>、<a href="https://www.city.akashi.lg.jp/kankyou/clean_cen/kurashi/gomi/dashikata/acc_mochikomi.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">明石市「明石クリーンセンターへの直接持ち込みについて」</a>（いずれも2026年12月9日確認）
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>

@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/tottori/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月9日";
+const UPDATED_ISO = "2026-12-09";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -687,6 +687,19 @@ export default function AreaTottoriPage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             相談先は、作業の内容によって変わります。木を減らして日当たりや風通しを変えたい場合は剪定110番、大きくなりすぎた木を根元から処理したい場合は伐採110番（伐採後の木材処分まで一括対応を掲げています）、草を刈って地面を覆う対策までまとめたい場合は草刈り110番が候補です。年間を通して庭全体を見てもらいたい場合は、smileガーデンの定額制の年間管理プランのような形もあります。作業単位で近隣の事業者を比較したい場合は、くらしのマーケットで口コミと料金を見比べる方法もあります。工事の区分については<Link href="/niwa-reform-gaiko-chigai/" className="text-[#2D7F3E] underline">庭のリフォームと外構工事の違い</Link>も参考にしてください。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-09 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">鳥取市で剪定した枝・落ち葉を出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">鳥取市では、剪定した木の枝は直径3cm以内かつ長さ50cm未満ならひもで束ねて、指定袋に入れずに可燃ごみに出せます。一度に出せるのは片手で持てる程度の量を2束までで、束ねるときは紙や袋で包みません。</li>
+              <li className="leading-loose">直径3cm以上の枝や幹（厚さ25cm未満のもの）、落ち葉、草は有料の指定袋に入れて出します。厚さ25cm以上の丸太・角材はごみステーションに出せず、25cm未満に切るか大型ごみ受付センターに収集を申し込みます。</li>
+              <li className="leading-loose">複数の家庭から剪定枝が同時に出て多量になると、一度に収集できず次回以降の収集になる場合があると案内されています。業者に剪定を頼む場合は、出た枝を業者が持ち帰るのかを見積もりの段階で確かめておくと迷いません。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.tottori.lg.jp/page/4089.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">鳥取市「可燃ごみ」</a>（2026年12月9日確認）
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>

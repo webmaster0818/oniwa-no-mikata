@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/kakogawa/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月9日";
+const UPDATED_ISO = "2026-12-09";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -701,6 +701,20 @@ export default function AreaKakogawaPage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             相談先は内容によって異なります。<Hl>芝の刈り込みや目土は庭業者</Hl>が対応し、庭に来る生き物が関わる場合は別の専門会社が相談先になることがあります。庭側でできる対策は、生き物が寄りつく要因を減らすことです。生き物への対応は<Link href="/niwa-gaiju-higai/" className="text-[#2D7F3E] underline">庭の獣害の解説記事</Link>、芝をやめる選択肢は<Link href="/jinkoshiba-tennenshiba/" className="text-[#2D7F3E] underline">人工芝と天然芝の比較記事</Link>にまとめています。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-09 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">加古川市で剪定した枝・草を出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">加古川市では「剪定枝・草」を燃やすごみとは別の区分で、月2回収集しています（日曜は収集なし・祝日は収集）。</li>
+              <li className="leading-loose">枝は1本あたり太さ10cm以内・長さ1m以内にそろえて束ね（束の直径30cm以内・片手で持てる重さ）、草・小枝・落ち葉は砂や土をよく落として45リットルまでの透明か半透明の袋に入れます。</li>
+              <li className="leading-loose">竹・笹・つる性の植物・毒性のある植物と、1辺20cm以内に切った木材・切株・根株は、剪定枝・草ではなく燃やすごみとして出します。</li>
+              <li className="leading-loose">量が多いときは、加古川市リサイクルセンター（平荘町磐1146番地・079-428-2391）へ自分で持ち込めます（有料・廃棄物搬入届と本人確認あり）。根株・切り株、竹・笹、つる性植物、土や砂が大量についたものは搬入できません。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.kakogawa.lg.jp/soshikikarasagasu/kankyobu/kankyodaiichika/1413372170805.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">加古川市「ごみの収集日程表」</a>、<a href="https://www.city.kakogawa.lg.jp/material/files/group/146/R9gabhow2_JP.pdf" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">加古川市「ごみの分け方・出し方（令和9年版）」</a>、<a href="https://www.city.kakogawa.lg.jp/soshikikarasagasu/kankyobu/kan_shisetsu/risaikurusenta/44336.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">加古川市「剪定枝・草の搬入について」</a>（いずれも2026年12月9日確認）
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>
