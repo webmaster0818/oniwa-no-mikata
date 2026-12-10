@@ -16,6 +16,8 @@ const d: IntroData = {
   badges: ["伐採 1本1,980円〜（税の表記なし）", "出張費・見積もり無料", "朝6時〜20時・毎日営業", "北海道・沖縄・四国を除く"],
   officialUrl: "https://okwave-solution.com/flmat/niwaki/",
   ctaLabel: "伐採の匠の公式ページを見る",
+  // felmat 12262 原稿のまま（2026-12-10 tomomi-2 1580457876936196127）
+  affTextHtml: "<a href=\"https://t.felmat.net/fmcl?ak=T12262L.1.Y169413J.Y1440494\" target=\"_blank\" rel=\"nofollow noopener\">庭木の伐採・剪定・高木伐採のご相談なら【伐採の匠】</a><img src=\"https://t.felmat.net/fmimp/T12262L.Y169413J.Y1440494\" width=\"1\" height=\"1\" alt=\"\" style=\"border:none;\" />",
   toc: [["about", "伐採の匠とは"], ["info", "基本情報（公式で確認できた内容）"], ["price", "料金"], ["flow", "依頼の流れ"], ["fit", "向いている人・依頼前の確認"], ["reviews", "口コミ・評判を調べるときは"], ["faq", "よくある質問"], ["summary", "まとめ"]],
   about: [
     "「庭木の造園屋・伐採の匠」は、カイヅカイブキ・キンモクセイ・欅・松・杉・梅・桜・樫・月桂樹などの庭木の伐採や剪定を受け付けるサービスです。公式ページは「電線に枝が引っかかっている」「木が高くなりすぎて倒れそう」「道路にはみ出てる」などの悩みに対応するとし、高木伐採・特殊伐採・伐採・剪定を扱うとしています（2026年12月10日確認）。",

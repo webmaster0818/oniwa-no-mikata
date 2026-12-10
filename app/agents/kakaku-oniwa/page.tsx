@@ -15,6 +15,9 @@ const d: IntroData = {
   badges: ["剪定 3,300円〜（税込）", "伐採 6,600円〜（税込）", "出張見積もり無料", "加盟店を1社紹介"],
   officialUrl: "https://kurashi.kakaku.com/oniwa-kusakari/",
   ctaLabel: "価格.com お庭のお手入れの公式ページを見る",
+  // at 1149847 原稿のまま（2026-12-10 tomomi-2 1580457876936196127）
+  affTextHtml: "<a href=\"https://h.accesstrade.net/sp/cc?rk=0100q3me00p4b2\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\">価格.com くらしサポート　植木のお手入れ<img src=\"https://h.accesstrade.net/sp/rr?rk=0100q3me00p4b2\" width=\"1\" height=\"1\" border=\"0\" alt=\"\"></a>",
+  affBannerHtml: "<a href=\"https://h.accesstrade.net/sp/cc?rk=0100q3mg00p4b2\" rel=\"nofollow\" referrerpolicy=\"no-referrer-when-downgrade\"><img src=\"https://h.accesstrade.net/sp/rr?rk=0100q3mg00p4b2\" alt=\"価格.com くらしサポート　植木のお手入れ\" border=\"0\" width=\"300\" height=\"250\"></a>",
   toc: [["about", "価格.com お庭のお手入れとは"], ["info", "基本情報（公式で確認できた内容）"], ["price", "料金"], ["flow", "依頼の流れ"], ["fit", "向いている人・依頼前の確認"], ["reviews", "口コミ・評判を調べるときは"], ["faq", "よくある質問"], ["summary", "まとめ"]],
   about: [
     "価格.com お庭のお手入れは、価格.com くらしサポートのサービスのひとつで、庭木の剪定・伐採・草刈り・植え替え・伐根・造園などの依頼を受け付けます。価格.com が自分で作業するのではなく、依頼内容と地域から加盟店1社とマッチングし、その加盟店から電話またはショートメールで連絡が来る仕組みです（2026年12月10日確認）。",

@@ -15,6 +15,9 @@ const d: IntroData = {
   badges: ["竹伐採 税込1,980円〜/㎡", "竹林整備 税込1,100円〜/㎡", "相談・見積もり無料", "問い合わせはメールフォーム"],
   officialUrl: "https://chikurin-rescue.com/",
   ctaLabel: "竹林レスキュー隊の公式サイトを見る",
+  // a8 s00000015892036 原稿のまま（2026-12-10 tomomi-2 1580457876936196127）
+  affTextHtml: "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIH3G+BWP6WY+3EMG+5YC9HU\" rel=\"nofollow\">竹林伐採・竹林整備なら【竹林レスキュー隊】へお任せください</a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www15.a8.net/0.gif?a8mat=4BIH3G+BWP6WY+3EMG+5YC9HU\" alt=\"\">",
+  affBannerHtml: "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIH3G+BWP6WY+3EMG+5YD4CX\" rel=\"nofollow\"> <img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www23.a8.net/svt/bgt?aid=261202444720&wid=051&eno=01&mid=s00000015892036005000&mc=1\"></a> <img border=\"0\" width=\"1\" height=\"1\" src=\"https://www13.a8.net/0.gif?a8mat=4BIH3G+BWP6WY+3EMG+5YD4CX\" alt=\"\">",
   toc: [["about", "竹林レスキュー隊とは"], ["info", "基本情報（公式で確認できた内容）"], ["price", "料金"], ["flow", "依頼の流れ"], ["fit", "向いている人・依頼前の確認"], ["reviews", "口コミ・評判を調べるときは"], ["faq", "よくある質問"], ["summary", "まとめ"]],
   about: [
     "竹林レスキュー隊は、竹の伐採・竹林整備・間伐・除草・処分・下刈り・枝落とし・植栽・地下茎の遮断などを扱うサービスです。公式サイトは、真竹・孟宗竹・淡竹などの竹に対応し、斜面やお庭、山の竹も相談できるとしています。個人のほか、法人・敷地管理者・お寺や神社の管理者も対象です（2026年12月10日確認）。",
