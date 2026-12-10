@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/hirakata/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月10日";
+const UPDATED_ISO = "2026-12-10";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -704,6 +704,20 @@ export default function AreaHirakataPage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             次からのために、<Hl>今回の作業内容を一枚に残しておく</Hl>と、業者が変わっても引き継げます。作業日、依頼した内容、実際の仕上がり、次に相談したいことの四つを一行ずつ書いておけば十分です。写真付きの作業報告書を受け取れるサービスであれば、それをそのまま記録として保管できます。出た枝の始末は<Link href="/senteieda-shobun/" className="text-[#2D7F3E] underline">剪定枝の処分方法</Link>、切ったあとの手入れは<Link href="/niwaki-hiryo/" className="text-[#2D7F3E] underline">庭木の肥料の基本</Link>にまとめています。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-10 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">枚方市で剪定枝や落ち葉を出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">枚方市では、剪定枝は粗ごみ（無料・申し込みが必要）で、長さ1メートル未満・直径10センチ未満のものに限られます。長さ1.5メートルのひもでくくって出します。</li>
+              <li className="leading-loose">直径3cm以下で45リットル袋に収まる剪定枝は、週の後半の一般ごみに一世帯1袋のみ、名前を書いて出せます。落ち葉や草花も週の後半に1袋までで、2袋以上は粗ごみ（6点まで）か臨時ごみ（有料）として申し込みます。</li>
+              <li className="leading-loose">粗ごみは月1回6点までで、収集日は申し込んだ週の翌週の水曜日です。申し込みは粗大ごみ予約センター（0120-66-8153・月曜〜金曜（祝日含む）午前9時〜午後7時）で受け付けています。</li>
+              <li className="leading-loose">事業に伴って出るごみは、市が収集・処理しないごみとされています。業者に剪定を頼む場合は、出た枝を業者が持ち帰るのか、見積もりの段階で確かめておくと迷いません。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.hirakata.osaka.jp/0000002820.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">枚方市「家庭から出るごみ・粗大ごみ」</a>、<a href="https://www.city.hirakata.osaka.jp/0000024179.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">枚方市「【50音順で探せる】ごみの分別一覧表」</a>（いずれも2026年12月10日確認）
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>

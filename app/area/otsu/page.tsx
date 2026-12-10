@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/otsu/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月10日";
+const UPDATED_ISO = "2026-12-10";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -698,6 +698,20 @@ export default function AreaOtsuPage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             池に給水や排水の配管がつながっている場合、その処理は<Hl>庭業者ではなく指定工事事業者の範囲</Hl>です。循環用のポンプや照明の電源に関わる工事は電気工事士の範囲で、庭業者に依頼できる作業とは分けて考える必要があります。埋め戻した後に石や灯篭を残すか撤去するかは<Link href="/niwaishi-toro-tekkyo/" className="text-[#2D7F3E] underline">庭石・灯篭の撤去の基礎知識</Link>を参考に決めてください。池まわりの木を毎年整え、落ち葉と日陰を減らす形で続ける場合は、smileガーデンの定額制の年間管理プランのように回数を決めて任せる方法があります。周囲の大きな木を根元から整理する場合は、伐採110番のように伐採後の木材処分まで一括で依頼できる選択肢もあります。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-10 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">大津市で枝や草を出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">大津市では、枝や木くずは燃やせるごみで、長さ40cm未満・太さ5cm未満に切って指定袋に入れます。草は土を落として長さ40cm未満に切り、よく乾かしてから指定袋に入れます。</li>
+              <li className="leading-loose">家庭ごみは、収集日当日の朝、午前5時から午前8時30分までに出します。</li>
+              <li className="leading-loose">燃やせるごみで長さ40センチメートル以上または重さ5キログラム以上のものは大型ごみで、戸別有料収集かごみ処理施設への持ち込み（自己搬入）を事前に申し込みます（ごみコールセンター 077-528-2761）。</li>
+              <li className="leading-loose">ごみ処理施設に家庭ごみを持ち込めるのは本人や同居家族などに限られ、事業者に委託して家庭ごみを搬入することはできません。事業活動に伴って出たごみは事業者の責任で処理するよう市は案内しています。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.otsu.lg.jp/soshiki/030/1703/g/genryo/1510128093633.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">大津市「おおつごみ分別・減量ガイドブック」（燃やせるごみ・燃やせないごみ）</a>、<a href="https://www.city.otsu.lg.jp/soshiki/030/1703/g/bumbetsu/1389254206668.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">大津市「ごみの分け方・出し方について」</a>、<a href="https://www.city.otsu.lg.jp/soshiki/030/1703/g/bumbetsu/28743.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">大津市「大型ごみの出し方について」</a>（いずれも2026年12月10日確認）
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>

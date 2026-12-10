@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/shimonoseki/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月10日";
+const UPDATED_ISO = "2026-12-10";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -701,6 +701,20 @@ export default function AreaShimonosekiPage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             作業を依頼する際は、<Hl>触れたくない植物がある</Hl>ことを伝えておくと、それに合わせた段取りを組んでもらえます。刈った草をどこに置くか、切った枝を敷地のどこにまとめるか、風の向きをどう見るかまで含めて相談できます。子どもやペットが過ごす庭については<Link href="/kodomo-niwa-anzen/" className="text-[#2D7F3E] underline">子どもと庭の安全の解説記事</Link>、<Link href="/pet-to-niwa/" className="text-[#2D7F3E] underline">ペットと庭の解説記事</Link>を参考にしてください。薬剤を使う作業の考え方は<Link href="/niwaki-shodoku/" className="text-[#2D7F3E] underline">庭木の消毒の解説記事</Link>にまとめています。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-10 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">下関市で剪定した枝や草を出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">下関市では、ごみ処理施設へ有料で自分でごみを持ち込む自己搬入ができます。家庭ごみは自分で持ち込み、難しい場合は戸別収集か一般廃棄物収集運搬許可業者に依頼するよう市は案内しています（自分のごみ以外を運搬することは法律上できません）。</li>
+              <li className="leading-loose">搬入は月曜〜金曜の午前8時15分〜午後4時（祝日も搬入可、土・日曜と年末年始は休業）で、一般廃棄物の処理手数料は100kgまでごとに520円です。</li>
+              <li className="leading-loose">奥山工場（可燃ごみ）の受入基準では、植木くずは長さ150cm×直径20cm以内（直径20cmを超える場合は長さ20cmで輪切り、幹径20cm以上の大きな根は取り除く）、草・つる・落ち葉は45リットル袋入りか袋程度に縛って土を取り除く、竹・笹は長さ50cm以内で根を取り除くこととされています。</li>
+              <li className="leading-loose">庭先などでの野外焼却は、一部の例外を除き法律で禁止されています。家庭から出るごみは、決められた曜日に決められたごみステーションに出すよう市は呼びかけています。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.shimonoseki.lg.jp/site/gomi/131342.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">下関市「ごみの直接自己搬入について」</a>、<a href="https://www.city.shimonoseki.lg.jp/uploaded/attachment/85601.pdf" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">下関市「奥山工場（可燃ごみ）受入基準」</a>、<a href="https://www.city.shimonoseki.lg.jp/site/gomi/80133.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">下関市「野外焼却の禁止について」</a>（いずれも2026年12月10日確認）
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>

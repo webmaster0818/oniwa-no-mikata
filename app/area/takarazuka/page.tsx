@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/takarazuka/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月10日";
+const UPDATED_ISO = "2026-12-10";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -698,6 +698,20 @@ export default function AreaTakarazukaPage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             進め方は、<Hl>一度に形を変えない</Hl>ことです。数年かけて、出ている枝の中から残すものを選び、太いふくらみの手前で切り替えていきます。業者には「毎年ここで切ってきた」と<Hl>過去の切り位置を伝える</Hl>と、次の手入れの方針を決めやすくなります。これまでの仕立てを引き継ぐ依頼方法は<Link href="/sentei-jiki/" className="text-[#2D7F3E] underline">剪定時期の解説記事</Link>、樹形を軽くしていく考え方は<Link href="/teire-raku-niwaki/" className="text-[#2D7F3E] underline">手入れが楽な庭木の解説記事</Link>にまとめています。
           </p>
+          {/* 地域固有の公式情報（2026-12-10 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">宝塚市で剪定枝・植木ごみを出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">宝塚市は、家庭の庭木を剪定した植木ごみ（剪定枝）の戸別収集を無料で行っています。対象は直径5センチ以下・長さ50センチ以下で、ひもで縛って一束5キログラム以下にします。</li>
+              <li className="leading-loose">申し込みは電話で、予約・受付センター（0797-87-3363・9時〜17時、年末年始を除く）へ収集希望日の前日正午までに行います。土・日曜、祝日の収集はありません。</li>
+              <li className="leading-loose">竹・笹、解体材、市外で発生した剪定枝、事業活動から出たもの、造園業者などの事業者が剪定したものは戸別収集の対象外です。業者が剪定した枝の処理は、剪定をした業者に依頼するよう市は案内しています。</li>
+              <li className="leading-loose">多量の植木や剪定した枝葉・草は、緑のリサイクルセンター（切畑字長尾山）へ予約なしで持ち込めます。受付は祝日を除く月曜〜土曜の午前8時〜11時45分・午後1時〜4時45分（6月〜9月末は午後5時30分まで）で、長さおおむね2メートル以下・太さおおむね直径20センチ以下が受け入れの目安です。家庭系の手数料は、直径5cm以上の枝を含む場合は10キログラムあたり90円、直径5cm以下の葉刈り等だけなら無料です。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1000659.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">宝塚市「植木（剪定枝）ごみの戸別収集を実施しています」</a>、<a href="https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1000309.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">宝塚市「植木ごみの持ち込み」</a>（いずれも2026年12月10日確認）
+            </p>
+          </section>
+
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>
           <p className="leading-loose mb-6 text-[#4a5443]">

@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/kochi/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月10日";
+const UPDATED_ISO = "2026-12-10";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -703,6 +703,20 @@ export default function AreaKochiPage() {
             <Link href="/niwa-mitsumori-mikata/" className="text-[#2D7F3E] underline">庭の見積もりの見方の解説記事</Link>
             が参考になります。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-10 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">高知市で庭木の枝や草を出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">高知市では、庭のごみは可燃ごみとして可燃ごみステーションに出します（収集は地域により月・木曜または火・金曜）。</li>
+              <li className="leading-loose">市の家庭ごみ辞典では、少量の庭木や枝は80cm程度に切って束にするか袋に詰めて可燃ごみ、草は土をのけて袋に入れるか束にして可燃ごみ、落ち葉も可燃ごみとされています。</li>
+              <li className="leading-loose">袋に入らない大きさや量の剪定ごみ、大きい木・丸太（直径10cm以下にして80cm程度に切る）は可燃粗大ごみで、資源物・不燃ごみステーションへ出す区分です。多量の場合は何回かに分けて出すよう案内されています。</li>
+              <li className="leading-loose">自分で持ち込む場合、可燃ごみ・可燃粗大ごみは高知市清掃工場（高知市長浜6459）が月曜〜金曜（祝日を除く）の8時〜11時30分・13時〜15時30分に受け付けています（処分手数料は10kgあたり130円）。事業活動を伴うごみはごみステーションに出せないため、業者に剪定を頼む場合は出た枝の扱いを見積もりの段階で確かめておくと迷いません。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.kochi.kochi.jp/soshiki/64/gomitop1.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">高知市「家庭ごみ 分別について」</a>、<a href="https://www.city.kochi.kochi.jp/soshiki/64/gomijiten.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">高知市「家庭ごみの50音順分別一覧（高知市家庭ごみ辞典）」</a>、<a href="https://www.city.kochi.kochi.jp/soshiki/64/gomi1-motikomi01.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">高知市「家庭ごみを自分で各施設に持ち込む場合」</a>（いずれも2026年12月10日確認）
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>
