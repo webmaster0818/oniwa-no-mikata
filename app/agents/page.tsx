@@ -33,6 +33,11 @@ export default function AgentsIndexPage() {
               <p className="text-xs text-[#9aa394]">料金・対応を見る →</p>
             </Link>
           ))}
+          {/* 2026-12-10 felmat 提携申請中の紹介ページ（agentsData とは別の個別ページ） */}
+          <Link href="/agents/machikado-oniwa/" className="block rounded-2xl border border-[#d6e4d0] p-5 hover:shadow-md hover:border-[#FF8C00] transition">
+            <p className="font-bold text-[#33402f] mb-1">街角お庭相談所 <span className="text-xs font-normal text-[#6b7563]">【PR】</span></p>
+            <p className="text-xs text-[#9aa394]">料金・対応を見る →</p>
+          </Link>
         </div>
       </div>
     </article>
