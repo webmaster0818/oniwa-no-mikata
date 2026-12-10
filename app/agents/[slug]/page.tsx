@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { agents, getAgent } from "../agentsData";
+import { getAff } from "../affiliateCodes";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PUBLISHED_ISO = "2026-06-10";
@@ -51,6 +52,7 @@ export default async function AgentPage({ params }: Props) {
   if (!a) {
     return <div className="max-w-4xl mx-auto px-4 py-20 text-center">該当する業者の情報はありません。</div>;
   }
+  const aff = getAff(slug);
 
   const toc: [string, string][] = [
     ["about", `${a.name}のサービス概要`],
@@ -116,6 +118,14 @@ export default async function AgentPage({ params }: Props) {
                 <span key={b} className="inline-block rounded-full bg-white/15 px-4 py-1.5 text-sm font-medium">{b}</span>
               ))}
             </div>
+            {aff && (
+              // ASP の原稿をそのまま出す（改変しない）。PR 表記つき
+              <div className="mt-8 rounded-2xl bg-white text-[#33402f] p-5 flex flex-col items-center sm:items-start gap-3">
+                <p className="text-xs font-bold text-[#6b7563]">【PR】本ページは{a.name}の広告を含みます</p>
+                {aff.bannerHtml && <div className="aff-banner" dangerouslySetInnerHTML={{ __html: aff.bannerHtml }} />}
+                <p className="text-sm">公式サイト：<span className="aff-text font-bold underline" dangerouslySetInnerHTML={{ __html: aff.textHtml }} /></p>
+              </div>
+            )}
             <div className="mt-8 overflow-hidden rounded-2xl shadow-2xl ring-1 ring-white/10">
               <Image src={a.image} alt={`${a.name}の剪定・庭木サービス`} width={1024} height={1024} className="w-full h-56 md:h-72 object-cover" priority />
             </div>
@@ -232,6 +242,9 @@ export default async function AgentPage({ params }: Props) {
               <p className="font-bold text-lg mb-2">お庭のお手入れでお困りの方へ</p>
               <p className="text-green-50 text-sm mb-4">地域や庭の状況に合った業者を比較し、無料見積もりを取ることをおすすめします。</p>
               <Link href="/agents/" className="inline-block rounded-lg bg-[#FF8C00] hover:bg-[#e67e00] px-6 py-3 font-bold text-white">業者を比較して探す</Link>
+              {aff && (
+                <p className="text-sm mt-4">【PR】{a.name}の公式サイト：<span className="aff-text font-bold underline" dangerouslySetInnerHTML={{ __html: aff.textHtml }} /></p>
+              )}
             </div>
           </section>
         </div>
