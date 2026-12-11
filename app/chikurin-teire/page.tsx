@@ -194,6 +194,7 @@ const data: KnowArticleData = {
     { href: "/take-taisaku/", label: "竹・笹の対策の基礎知識", desc: "地下茎で広がる仕組みと止め方" },
     { href: "/take-seicho-sokudo/", label: "竹の成長速度", desc: "1日の伸びと地下茎が伸びる時期" },
     { href: "/bassai-bakkon-chigai/", label: "伐採と抜根の違い", desc: "根まで処理するかどうか" },
+    { href: "/agents/chikurin-rescue/", label: "竹林レスキュー隊の料金・対応", desc: "竹林の整備を業者に依頼する場合" },
     { href: "/chainsaw-tsukaikata/", label: "チェーンソーの使い方と安全", desc: "伐る作業の注意" },
   ],
 };

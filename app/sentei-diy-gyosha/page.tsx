@@ -170,6 +170,16 @@ const data: KnowArticleData = {
       desc: "庭木1本から依頼できる剪定専門サービス",
     },
     {
+      href: "/agents/kakaku-oniwa/",
+      label: "価格.com お庭のお手入れの料金・対応",
+      desc: "加盟店とのマッチングで依頼する場合",
+    },
+    {
+      href: "/agents/machikado-oniwa/",
+      label: "街角お庭相談所の料金・対応エリア",
+      desc: "1都3県で剪定・草刈りを依頼する場合",
+    },
+    {
       href: "/area/tokyo/",
       label: "東京の庭業者おすすめ5選",
       desc: "東京都内で剪定を依頼できる業者の比較",
