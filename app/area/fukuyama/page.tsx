@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/fukuyama/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月11日";
+const UPDATED_ISO = "2026-12-11";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -704,6 +704,20 @@ export default function AreaFukuyamaPage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             作業後に食い違いを残さないためには、<Hl>作業後の状態を写真で共有する</Hl>ことが最も確実です。smileガーデンは作業後に写真付きの作業報告書を受け取れるため、立ち会えなかった家族にもそのまま渡せます。切った枝や刈った草の量は仕上がりの印象を左右するため、業者に持ち帰ってもらう分もあわせて確認してください。出た枝の始末は<Link href="/senteieda-shobun/" className="text-[#2D7F3E] underline">剪定枝の処分方法</Link>を参考にしてください。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-11 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">福山市で剪定した枝や草を出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">福山市のごみ分別辞典では、木くずは燃やせるごみで、直径10cm・長さ50cm以下に切って束ねて出します。</li>
+              <li className="leading-loose">草も燃やせるごみで、一度に大量に出さず2〜3袋程度までとされています。</li>
+              <li className="leading-loose">年末の大掃除や片付けで一度に大量に出たごみ（一時多量ごみ）は、ごみステーションに出しても収集されません。自分でごみ処理施設へ持ち込むか、一般廃棄物収集運搬業の許可業者に依頼します。</li>
+              <li className="leading-loose">家庭用の草刈機はごみとして収集されず、ごみ処理施設への持ち込みになります。業者に剪定を頼む場合は、出た枝を業者が持ち帰るのか、見積もりの段階で確かめておくと迷いません。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.fukuyama.hiroshima.jp/site/kankyo/314133.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">福山市「ごみ分別辞典」</a>、<a href="https://www.city.fukuyama.hiroshima.jp/koho-detail02/koho-202612/415368.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">福山市ホームページ（年末の大掃除・片付けで出たごみの出し方の案内）</a>（いずれも2026年12月11日確認）
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>

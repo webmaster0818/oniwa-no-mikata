@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/wakayama/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月11日";
+const UPDATED_ISO = "2026-12-11";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -710,6 +710,20 @@ export default function AreaWakayamaPage() {
             <Link href="/niwajimai/" className="text-[#2D7F3E] underline">庭じまいの解説記事</Link>
             を参考にしてください。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-11 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">和歌山市で剪定した枝や草を出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">和歌山市では、草と木の枝は一般ごみ（週2回の収集）です。和歌山市指定家庭用ごみ袋のほか、10〜15リットルの容量表示がある透明・半透明のレジ袋も使えます。</li>
+              <li className="leading-loose">木の枝は太さ8cm・長さ50cm以下にします。紐でくくってもかまいません。</li>
+              <li className="leading-loose">木や草は大量に出さず、収集日1回につき3袋程度ずつ出すよう市は案内しています。</li>
+              <li className="leading-loose">木の根は市で収集・処理できないものとされ、購入した販売店などへの相談か、専門の処理業者への依頼になります。抜根を業者に頼む場合は、根の処分まで見積もりに含まれているか確かめておくと迷いません。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://rerecle.net/wakekata/wakekata-1.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">和歌山市 廃棄物対策課 リリクルネット「ごみの分け方（ごみと資源の種類別）」</a>、<a href="https://rerecle.net/wakekata/dekinai.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">同「市で収集・処理できないもの」</a>（いずれも2026年12月11日確認）
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>

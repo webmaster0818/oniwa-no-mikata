@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/tsu/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月11日";
+const UPDATED_ISO = "2026-12-11";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -698,6 +698,20 @@ export default function AreaTsuPage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             植え直しについては、<Hl>元どおりに戻すことだけが選択肢ではありません</Hl>。同じ場所に同じ木を植えれば、次の風でも同じことが起きる可能性があります。風を受けにくい位置に変える、低く保てる木に替える、あえて植えずに砂利や舗装で仕上げるといった選択肢があります。木を動かせる条件は<Link href="/niwaki-ishoku/" className="text-[#2D7F3E] underline">庭木の植え替え・移植の基礎知識</Link>に、庭全体を手のかからない作りに変える考え方は<Link href="/niwajimai/" className="text-[#2D7F3E] underline">庭じまいとローメンテナンス化の進め方</Link>にまとめています。復旧の依頼が集中する時期は日程を急がず、危険がない部分は落ち着いてから依頼すると、業者を比較する余裕も生まれます。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-11 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">津市で剪定した枝や草を出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">津市のごみ分別ガイドブックでは、枝・木は燃やせるごみで、長さ1m未満かつ太さ5cm未満にして束ねて出します。</li>
+              <li className="leading-loose">植木の枝や幹・根を1m以内にできない場合は、津市リサイクルセンターへの自己搬入になります。</li>
+              <li className="leading-loose">大量に出る場合（目安として45リットルの袋が5袋以上）は、一度にごみ一時集積所に出さず数回に分けるか、燃やせるごみは西部クリーンセンターまたはクリーンセンターおおたかへ直接持ち込むよう市は案内しています。</li>
+              <li className="leading-loose">事業活動から出るごみは、量や種類に関わらず市では収集しません。業者に剪定を頼む場合は、出た枝を業者が持ち帰るのか、見積もりの段階で確かめておくと迷いません。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.info.city.tsu.mie.jp/kurashi/gomi_kankyo/1001596/1001597/1001598.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">津市「ごみ分別ガイドブック」</a>（いずれも2026年12月11日確認）
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>

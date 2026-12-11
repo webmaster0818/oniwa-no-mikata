@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/yokkaichi/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月11日";
+const UPDATED_ISO = "2026-12-11";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -701,6 +701,20 @@ export default function AreaYokkaichiPage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             注意が必要なのは、<Hl>パネルや架台そのものに触れる作業は庭業者の範囲外</Hl>だということです。屋根に上がって葉を払う、パネルを拭くといった作業は、設置した会社や屋根の業者に相談する内容になります。庭業者に依頼できるのは、影と落ち葉のもとになっている木を切ることまでです。高い木の作業は危険を伴うため、自分で登らずに相談してください。詳しくは<Link href="/takagi-sentei-kiken/" className="text-[#2D7F3E] underline">高木剪定の危険性の解説記事</Link>にまとめています。伐採110番は伐採・抜根から木材の処分まで一括で相談でき、見積もりは無料・24時間受付です。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-11 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">四日市市で剪定した枝や草を出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">四日市市の品目別一覧表では、枝・葉類と草・花は可燃ごみで、週の後半の収集日に出します。</li>
+              <li className="leading-loose">四日市市クリーンセンターでは家庭ごみの直接持ち込みを受け付けています（月曜〜土曜・祝日も可、午前8時30分〜12時・午後1時〜4時30分）。本人または家族による持ち込みに限られ、1日の搬入量の合計が150kgを超えると手数料がかかります。</li>
+              <li className="leading-loose">業者に依頼した剪定・草刈りなどで出た草木は事業活動に伴うものにあたるため、個人では持ち込めません。処分は作業を行った業者に依頼するよう市は案内しています。</li>
+              <li className="leading-loose">業者に剪定や草刈りを頼む場合は、出た枝や草の処分が見積もりに含まれているかを先に確かめておくと迷いません。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.yokkaichi.lg.jp/www/contents/1001000001550/simple/hinnmokubetuichirann.pdf" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">四日市市「品目別一覧表」</a>、<a href="https://www.city.yokkaichi.lg.jp/www/contents/1720753569484/index.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">四日市市「家庭ごみの直接持ち込みについて」</a>（いずれも2026年12月11日確認）
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>

@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/yamaguchi/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月11日";
+const UPDATED_ISO = "2026-12-11";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -701,6 +701,20 @@ export default function AreaYamaguchiPage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             庭の側の作業についても、依頼先は目的によって異なります。木を減らして見通しをよくする場合は剪定110番、茂みや定着した竹を根元から片付ける場合は伐採110番、山際や畑跡の草を面積単位で依頼する場合は草刈り110番が候補です。年間を通して庭全体を見てもらいたい場合は、smileガーデンの定額制の年間管理プランのような形もあります。造園工事と庭の手入れのどちらに当たるのか迷う作業は、<Link href="/zoen-uekiya-chigai/" className="text-[#2D7F3E] underline">造園業者と植木屋の違い</Link>と<Link href="/niwa-reform-gaiko-chigai/" className="text-[#2D7F3E] underline">庭のリフォームと外構工事の違い</Link>を参考に整理してください。離れて暮らす実家の庭で、これらの困りごとをまとめて把握したい場合は<Link href="/akiya-niwa-kanri/" className="text-[#2D7F3E] underline">空き家・遠方の実家の庭管理</Link>もあわせてご覧ください。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-11 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">山口市で剪定した枝や草を出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">山口市では、木切れ・草は燃やせるごみで、長さ50cm・太さ5cm以下に切って指定袋に入れ、1回につき2〜3袋までです。</li>
+              <li className="leading-loose">例外として、長さ50cm・太さ5cm以下の庭木を太さ30cm以下に束ね、「大」の指定袋を巻き付けて出すこともできます。「大」以外の指定袋を巻き付けたものは収集されません。</li>
+              <li className="leading-loose">太さ（厚さ）が5cmもしくは長さが2mを超える木材・枝木等は市の施設で処理できないため、木くずの処分許可業者に相談します。庭木等は粗大ごみの戸別収集の対象外です。</li>
+              <li className="leading-loose">業者に剪定や伐採を頼む場合は、太い幹や枝の処分まで見積もりに含まれているかを確かめておくと迷いません。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.yamaguchi.lg.jp/site/gomisigen/188479.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">山口市「令和8年度版ごみ収集カレンダー（ごみ分別の手引き）」</a>（いずれも2026年12月11日確認）
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>
