@@ -174,6 +174,13 @@ const data: KnowArticleData = {
     <p key="2">
       3社以外も含めた比較は<Link href="/agents/" className={A}>庭業者の一覧・比較</Link>、口コミで選べるくらしのマーケットの料金の出し方は<Link href="/kurashi-no-market-sentei/" className={A}>くらしのマーケットで庭木の剪定を頼む</Link>をご覧ください。見積もりの取り方は<Link href="/aimitsumori-torikata/" className={A}>相見積もりの取り方</Link>にまとめています。
     </p>,
+    <p key="3">
+      サービスごとの依頼の流れ・支払い・キャンセルの条件は、
+      <Link href="/agents/sentei-110ban/" className={A}>剪定110番</Link>・
+      <Link href="/agents/kusakari-110ban/" className={A}>草刈り110番</Link>・
+      <Link href="/agents/bassai-110ban/" className={A}>伐採110番</Link>
+      の各ページにまとめています。
+    </p>,
   ],
   ctaHeading: "作業内容が決まったら、面積・本数・高さを伝えて見積もりを取る",
   ctaText:

@@ -8,15 +8,16 @@ const SITE = "https://oniwa-no-mikata.com";
 const PUBLISHED_ISO = "2026-06-10";
 // 本文（<main>）が最後に変わった日（deploy リポの履歴で確認・2026-10-31）。画面の更新日・time・構造化データ dateModified・sitemap lastmod をこの日にそろえる。
 // 2026-11-03：出典の確認できない口コミ要約を全社から削除・title/h1 から口コミ・評判を外した。
+// 2026-12-11：A8 提携4社（剪定110番・草刈り110番・伐採110番・お庭マスター）に公式で確かめた依頼の流れ・支払い・キャンセル等と「口コミ・評判を見るときの確認点」を追加。
 // 2026-12-07：ダスキンに公式の未対応地域（13道県）を追記。
 // 2026-11-04：注意点のうち削除した口コミと同じ内容は公式で確かめたものだけ出典つきで残した（okina 判断12）。お庭マスターの対応エリアの記載を外した（判断2）。
 const UPDATED_ISO: Record<string, string> = {
-  "sentei-110ban": "2026-11-04",
-  "bassai-110ban": "2026-11-04",
-  "kusakari-110ban": "2026-11-04",
+  "sentei-110ban": "2026-12-11",
+  "bassai-110ban": "2026-12-11",
+  "kusakari-110ban": "2026-12-11",
   "kurashi-no-market": "2026-11-04",
   "duskin": "2026-12-07",
-  "oniwa-master": "2026-11-04",
+  "oniwa-master": "2026-12-11",
   "smile-garden": "2026-11-04",
 };
 function updatedIso(slug: string): string {
@@ -58,9 +59,11 @@ export default async function AgentPage({ params }: Props) {
     ["about", `${a.name}のサービス概要`],
     ["service", "対応している作業の種類"],
     ["price", `${a.name}の料金体系と相場`],
+    ...(a.officialFacts?.length ? [["flow", `${a.name}の依頼の流れ・支払い・キャンセル`] as [string, string]] : []),
     ["merit", "メリットと注意点"],
     ["recommend", `${a.name}をおすすめする方`],
     ["compare", "他社と比較する際の確認事項"],
+    ...(a.reviewChecks?.length ? [["review-check", `${a.name}の口コミ・評判を見るときの確認点`] as [string, string]] : []),
     ["faq", "よくある質問"],
     ["summary", "まとめ"],
   ];
@@ -187,6 +190,21 @@ export default async function AgentPage({ params }: Props) {
             <p className="text-sm text-[#6b7563] mt-3">{a.priceNote ?? "※ 料金は変動する場合があります。正確な金額は無料の見積もりでご確認ください。"}</p>
           </section>
 
+          {a.officialFacts && a.officialFacts.length > 0 && (
+            <section id="flow" className="scroll-mt-20 mb-14">
+              <h2 className="text-2xl md:text-3xl font-bold border-l-4 border-[#FF8C00] pl-4 mb-5">{a.name}の依頼の流れ・支払い・キャンセル</h2>
+              <p className="leading-loose mb-5 text-[#4a5443]">{a.name}の公式サイトで確かめた、依頼の流れ・支払い・キャンセルなどの条件です。各項目の出典と確認日を付けています。</p>
+              <dl className="divide-y divide-[#e3eede] rounded-2xl border border-[#d6e4d0]">
+                {a.officialFacts.map((m, i) => (
+                  <div key={i} className="grid md:grid-cols-[10rem_1fr] gap-1 md:gap-4 p-4">
+                    <dt className="font-bold text-[#33402f]">{m.k}</dt>
+                    <dd className="text-sm leading-relaxed text-[#4a5443]">{m.v}<span className="block text-xs text-[#6b7563] mt-1">出典：<a href={m.src.url} target="_blank" rel="noopener noreferrer" className="underline">{m.src.label}</a>（{m.src.checked}確認）</span></dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          )}
+
           <section id="merit" className="scroll-mt-20 mb-14">
             <h2 className="text-2xl md:text-3xl font-bold border-l-4 border-[#FF8C00] pl-4 mb-5">メリットと注意点</h2>
             <div className="grid md:grid-cols-2 gap-5">
@@ -222,6 +240,20 @@ export default async function AgentPage({ params }: Props) {
             </ol>
             <p className="leading-loose mt-4 text-[#4a5443]">料金や対応は地域・庭の状況で変わるため、{a.name}を含めて<Link href="/agents/" className="text-[#2D7F3E] underline">複数の業者を比較</Link>し、無料見積もりを取ったうえで選ぶことをおすすめします。</p>
           </section>
+
+          {a.reviewChecks && a.reviewChecks.length > 0 && (
+            <section id="review-check" className="scroll-mt-20 mb-14">
+              <h2 className="text-2xl md:text-3xl font-bold border-l-4 border-[#FF8C00] pl-4 mb-5">{a.name}の口コミ・評判を見るときの確認点</h2>
+              <p className="leading-loose mb-4 text-[#4a5443]">{a.name}の口コミや評判を読むときに、公式の仕組みと照らして確かめたい点です。</p>
+              <ul className="space-y-3 text-[#4a5443]">
+                {a.reviewChecks.map((m, i) => typeof m === "string" ? (
+                  <li key={i} className="flex gap-3"><span className="text-[#FF8C00] font-bold">●</span><span>{m}</span></li>
+                ) : (
+                  <li key={i} className="flex gap-3"><span className="text-[#FF8C00] font-bold">●</span><span>{m.text}<span className="block text-xs text-[#6b7563] mt-1">出典：<a href={m.src.url} target="_blank" rel="noopener noreferrer" className="underline">{m.src.label}</a>（{m.src.checked}確認）</span></span></li>
+                ))}
+              </ul>
+            </section>
+          )}
 
           <section id="faq" className="scroll-mt-20 mb-14">
             <h2 className="text-2xl md:text-3xl font-bold border-l-4 border-[#FF8C00] pl-4 mb-5">よくある質問</h2>
