@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/chadokuga-kujo/", label: "チャドクガの駆除", desc: "ツバキ・サザンカに付く毛虫の時期と取り方" },
     { href: "/kantsubaki-ikegaki/", label: "寒椿（カンツバキ）の生垣", desc: "刈り込みは花後〜5月の年1回" },
     {
       href: "/natsutsubaki-sentei/",

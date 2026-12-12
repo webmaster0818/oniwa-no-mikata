@@ -153,6 +153,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shirakinubyo/", label: "白絹病とは", desc: "庭木が次々に枯れるときに疑う土の病気" },
     {
       href: "/bara-kareru/",
       label: "バラが枯れる原因",

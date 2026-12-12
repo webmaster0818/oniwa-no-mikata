@@ -165,6 +165,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/iraga-yochu/", label: "イラガの幼虫", desc: "葉に穴をあける幼虫の時期と対処" },
     {
       href: "/kemushi-chui/",
       label: "毛虫に触れたときの注意と予防",

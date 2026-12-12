@@ -154,6 +154,8 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/chadokuga-kujo/", label: "チャドクガの駆除", desc: "幼虫の時期と、枝葉ごと取り除く手順" },
+    { href: "/iraga-yochu/", label: "イラガの幼虫", desc: "発生時期とマユの取り方" },
     {
       href: "/niwaki-byogaichu/",
       label: "庭木の病害虫対策の基本",

@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/hadani-kujo/", label: "ハダニの駆除", desc: "バラの葉裏に付くダニへの対処" },
     {
       href: "/bara-kareru/",
       label: "バラが枯れる原因",

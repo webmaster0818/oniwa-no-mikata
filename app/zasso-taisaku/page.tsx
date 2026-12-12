@@ -153,6 +153,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/himeiwadaresou/", label: "ヒメイワダレソウ", desc: "地面を覆う外来の植物の扱い" },
     {
       href: "/akichi-zasso-taisaku/",
       label: "空き地の雑草対策",

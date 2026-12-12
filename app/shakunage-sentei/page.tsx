@@ -188,6 +188,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shirakinubyo/", label: "白絹病とは", desc: "株元に白い糸が出て枯れる土の病気" },
     {
       href: "/asebi-sentei/",
       label: "アセビの剪定",

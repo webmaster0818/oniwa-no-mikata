@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/himeiwadaresou/", label: "ヒメイワダレソウ", desc: "外来種リストの区分と植える前の注意点" },
     {
       href: "/centipedegrass/",
       label: "センチピードグラスの特徴と植え方",

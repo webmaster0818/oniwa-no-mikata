@@ -155,6 +155,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/iraga-yochu/", label: "イラガの幼虫", desc: "サルスベリにも付く、とげのある幼虫" },
     {
       href: "/mukuge-sentei/",
       label: "ムクゲの剪定",
