@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/beppu/";
-const UPDATED = "2026年12月7日";
-const UPDATED_ISO = "2026-12-07";
+const UPDATED = "2026年12月12日";
+const UPDATED_ISO = "2026-12-12";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -691,6 +691,20 @@ export default function AreaBeppuPage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             手当ての選び方は、<Hl>表面を覆って触らせない</Hl>か、<Hl>その範囲の土を入れ替える</Hl>かです。覆う場合は砂利や防草シート、人工芝といった選択肢があります。土を入れ替える工事は庭業者の範囲を越えることがあるため、見積もりの段階で扱いを確かめてください。業者に依頼する際も、<Hl>「この場所からガラスが出た」と先に伝える</Hl>ことが安全につながります。覆う選び方は<Link href="/jarishiki/" className="text-[#2D7F3E] underline">砂利敷きの解説記事</Link>、人工芝との比較は<Link href="/jinkoshiba-tennenshiba/" className="text-[#2D7F3E] underline">人工芝と天然芝の比較記事</Link>にまとめています。
           </p>
+          {/* 地域固有の公式情報（2026-12-12 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">別府市で剪定した枝や草を出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">別府市は、剪定枝・木の葉・刈草は通常のごみ収集で扱えるとして、少量でも焼却せず、ごみ収集所に出すか藤ケ谷清掃センターへ直接搬入するよう案内しています。ごみ収集所に出すのは家庭からのもので、事業者は除かれます。</li>
+              <li className="leading-loose">ごみ収集所に出す場合は、長さ50cm・太さ5cmに切って袋に入れ、5袋までです。</li>
+              <li className="leading-loose">もやすごみは別府市指定ごみ袋（緑）に入れ、決められた日の朝8時30分までに出します。1回に出す量は1世帯あたり5袋まで、袋の口が結べない大きさのものは粗大ごみの扱いです。</li>
+              <li className="leading-loose">藤ケ谷清掃センターへのもやすごみの持ち込みは月〜土曜日の8時30分〜17時（祝日も搬入可）で、個人が持ち込む家庭系のごみは重さに応じた料金がかかります。業者に剪定を頼む場合は、出た枝を業者が持ち帰るのかを見積もりの段階で確かめておくと迷いません。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.beppu.oita.jp/seikatu/kankyou_gomi/kougai/yagaisyokyaku.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">別府市「廃棄物の野外焼却（野焼き）は原則禁止」</a>、<a href="https://www.city.beppu.oita.jp/seikatu/kankyou_gomi/g_siwake/moyasu.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">別府市「もやすごみ」</a>、<a href="https://www.city.beppu.oita.jp/seikatu/kankyou_gomi/g_siwake/seiso_senta.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">別府市「藤ケ谷清掃センターへごみを持ち込む」</a>（いずれも2026年12月12日確認）
+            </p>
+          </section>
+
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>
           <p className="leading-loose mb-6 text-[#4a5443]">

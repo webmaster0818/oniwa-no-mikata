@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/miyazaki/";
-const UPDATED = "2026年12月7日";
-const UPDATED_ISO = "2026-12-07";
+const UPDATED = "2026年12月12日";
+const UPDATED_ISO = "2026-12-12";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -680,6 +680,20 @@ export default function AreaMiyazakiPage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             別の仕上げを検討する場合は、<Link href="/jinkoshiba-tennenshiba/" className="text-[#2D7F3E] underline">人工芝と天然芝の比較</Link>で違いを確認し、<Link href="/jarishiki/" className="text-[#2D7F3E] underline">庭の砂利敷きの基礎知識</Link>や<Link href="/bousou-sheet/" className="text-[#2D7F3E] underline">防草シートの基礎知識</Link>で覆う方法を比較してください。手入れの量そのものを減らす考え方は<Link href="/niwajimai/" className="text-[#2D7F3E] underline">庭じまいとローメンテナンス化</Link>にまとめています。地面を作り替える前に木を減らす必要がある場合は、伐採110番のように伐採・抜根から木材処分まで一括で対応するサービスが候補になります。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-12 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">宮崎市で剪定した枝や草を出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">宮崎市のごみの分別検索では、剪定後の枝は燃やせるごみです。燃やせるごみの大袋に入らない場合は、長さ1m未満かつ太さ12cm以下に切って束ね、枝が散らばらないよう大袋を巻き付けてひもでしばって出します。</li>
+              <li className="leading-loose">庭草も燃やせるごみで、土を取り除き、乾燥させて出すよう案内されています。</li>
+              <li className="leading-loose">剪定業者が剪定した枝木は市が収集しないごみで、剪定した業者に引き取ってもらうよう市は案内しています。業者に頼む場合は、出た枝の持ち帰りが見積もりに含まれるかを確かめておくと迷いません。</li>
+              <li className="leading-loose">自分でエコクリーンプラザみやざきに持ち込む場合、一般家庭の剪定枝の受け入れ基準は「直径12cm以内、長さ4m以内」または「直径30cm以内、長さ2m以内」です（造園業者などの事業系は「直径12cm以内、長さ1m以内」）。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.miyazaki.miyazaki.jp/fs/8/7/6/4/9/6/_/________R8.4.1_.pdf" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">宮崎市「ごみの分別検索（2026年4月1日現在）」</a>、<a href="https://www.city.miyazaki.miyazaki.jp/life/trash/fractionation/645.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">宮崎市「市が収集しないごみ」</a>、<a href="https://www.city.miyazaki.miyazaki.jp/faq/doc/1138.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">宮崎市コールセンター FAQ</a>（いずれも2026年12月12日確認）
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>

@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/naha/";
-const UPDATED = "2026年12月7日";
-const UPDATED_ISO = "2026-12-07";
+const UPDATED = "2026年12月12日";
+const UPDATED_ISO = "2026-12-12";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -701,6 +701,19 @@ export default function AreaNahaPage() {
             <Link href="/tsuru-shokubutsu-kanri/" className="text-[#2D7F3E] underline">つる植物の管理の解説記事</Link>
             へ）。草刈り110番は1平米163円〜（税込）の草刈りに加えて防草シート施工にも対応しており、<Hl>定期メンテナンスプラン</Hl>で年間の管理として任せる方法もあります。暑い時期の草刈りは体への負担も大きいため、無理をせず業者への依頼もご検討ください。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-12 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">那覇市で剪定した枝や草を出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">那覇市では、草や木は燃やすごみではなく資源化物（草・木）に分けて出します。ペンキや防腐剤が塗られていることがある木材（ベニヤ板・角材など）は草・木に含めず、もやすごみかそ大ごみです。</li>
+              <li className="leading-loose">草は袋に入れて袋の口を必ずしばり、木（枝など）は1m以下に切ってひもでしばって出します。直径40cmを超える幹はそ大ごみです。</li>
+              <li className="leading-loose">草木が多量に出た場合はごみ処理施設へ直接持ち込めますが、事前の申し込みが必要です（申し込み先は市のクリーン推進課）。使った袋やひもは持ち帰るよう案内されています。業者に剪定を頼む場合は、出た枝を業者が持ち帰るのかを見積もりの段階で確かめておくと迷いません。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.naha.okinawa.jp/kurasitetuduki/gomi-recycling/1001934/1007525/1001940.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">那覇市「資源化物（缶・びん・ペットボトル、草・木、紙・布）」</a>（いずれも2026年12月12日確認）
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>

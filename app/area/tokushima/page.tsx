@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/tokushima/";
-const UPDATED = "2026年12月7日";
-const UPDATED_ISO = "2026-12-07";
+const UPDATED = "2026年12月12日";
+const UPDATED_ISO = "2026-12-12";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -723,6 +723,20 @@ export default function AreaTokushimaPage() {
             <Link href="/tobiishi-zasso/" className="text-[#2D7F3E] underline">飛び石まわりの雑草の解説記事</Link>
             でまとめています。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-12 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">徳島市で剪定した枝や草を出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">徳島市では、剪定枝や雑草は「分別頑張ったんやけど、燃やすしかないごみ」の日に出します。土を落とし、30cm以内に切って乾燥させ、透明または半透明のポリ袋（45リットル以下）に入れます。</li>
+              <li className="leading-loose">出せる量は、ほかの「燃やすしかないごみ」と合わせて5袋までです。木切れは太さ5cm以内・長さ30cm以内のものに限られます。</li>
+              <li className="leading-loose">この日に出せるのは家庭内で自分で剪定した草木に限られると市は明記しています。業者に剪定を頼む場合は、出た枝を業者が持ち帰るのかを見積もりの段階で確かめておくと迷いません。</li>
+              <li className="leading-loose">50音順分別早見表では、剪定した枝・木は直径5cm以内なら「燃やすしかないごみ」、直径5cm以上は粗大ごみです。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.tokushima.tokushima.jp/kurashi/recycle/gomi/kateigomi/dashi/wakedashi.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">徳島市「ごみの分け方、出し方」</a>、<a href="https://www.city.tokushima.tokushima.jp/kurashi/recycle/gomi/kateigomi/guide/gomiguide_se.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">徳島市「50音順分別早見表［せ］」</a>（いずれも2026年12月12日確認）
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>
