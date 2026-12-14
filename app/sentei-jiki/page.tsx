@@ -153,6 +153,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/kyou-sentei/", label: "強剪定とは", desc: "太い枝を短く切り詰める剪定の注意点" },
     { href: "/hagi-sentei/", label: "萩の剪定", desc: "冬に根際まで刈り込む低木" },
     { href: "/ichii-sentei/", label: "イチイ（オンコ）の剪定", desc: "骨格剪定は6〜7月上旬" },
     { href: "/imieda/", label: "忌み枝とは", desc: "剪定で取り除く不要枝" },

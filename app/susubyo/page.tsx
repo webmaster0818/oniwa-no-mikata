@@ -152,6 +152,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/ruby-rou-kaigaramushi/", label: "ルビーロウカイガラムシ", desc: "すす病を併発するカイガラムシ" },
     {
       href: "/kuroganemochi-sentei/",
       label: "クロガネモチの剪定",

@@ -163,6 +163,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/sashiki-yarikata/", label: "挿し木のやり方", desc: "時期・用土・挿し穂の作り方" },
     {
       href: "/hibiscus-sentei/",
       label: "ハイビスカスの剪定",

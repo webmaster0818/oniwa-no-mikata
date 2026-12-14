@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/tsutsuji-gunbai/", label: "ツツジグンバイ", desc: "ツツジ・サツキの葉が白くかすれる" },
     { href: "/hadani-kujo/", label: "ハダニの駆除", desc: "葉裏に付くダニの種類と減らし方" },
     {
       href: "/kaigaramushi-aburamushi/",

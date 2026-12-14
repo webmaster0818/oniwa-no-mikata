@@ -146,6 +146,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/sashiki-yarikata/", label: "挿し木のやり方", desc: "庭木を挿し木で増やす手順" },
     {
       href: "/lilac-sentei/",
       label: "ライラックの剪定",

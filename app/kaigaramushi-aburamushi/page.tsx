@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/ruby-rou-kaigaramushi/", label: "ルビーロウカイガラムシ", desc: "赤褐色のかいがらの虫の時期と取り方" },
     {
       href: "/kinmokusei-gaichu/",
       label: "キンモクセイの害虫",

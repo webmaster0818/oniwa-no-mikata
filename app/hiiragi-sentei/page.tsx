@@ -174,6 +174,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/kyou-sentei/", label: "強剪定とは", desc: "木への負担と切った後3年の管理" },
     {
       href: "/inutsuge-sentei/",
       label: "イヌツゲの剪定",
