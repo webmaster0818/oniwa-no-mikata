@@ -200,6 +200,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/taiwan-kidokuga/", label: "タイワンキドクガ", desc: "沖縄などに分布する毛虫" },
     { href: "/kemushi-chui/", label: "毛虫に触れたときの注意と予防", desc: "初期対応と医療機関に相談する目安" },
     { href: "/iraga-yochu/", label: "イラガの幼虫", desc: "緑色のとげのある幼虫とマユの取り方" },
     { href: "/tsubaki-sazanka-teire/", label: "ツバキ・サザンカの手入れ", desc: "剪定の時期と花芽の残し方" },

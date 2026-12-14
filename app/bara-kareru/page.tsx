@@ -202,6 +202,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/bara-kokuseibyo/", label: "バラの黒星病", desc: "葉が黄色くなって落ちる病気" },
     {
       href: "/bara-teire-kihon/",
       label: "庭のバラの手入れの基本",

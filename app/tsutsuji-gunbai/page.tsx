@@ -172,6 +172,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/tsutsuji-gaichu/", label: "ツツジ・サツキの害虫", desc: "症状から4種類を見分ける" },
     { href: "/tsutsuji-satsuki-teire/", label: "ツツジ・サツキの剪定時期", desc: "花が終わった直後に切る" },
     { href: "/niwaki-ha-shiroi/", label: "庭木の葉が白い", desc: "葉が白くなる原因の見分け方" },
     { href: "/shakunage-sentei/", label: "シャクナゲの剪定", desc: "グンバイムシが付く花木の手入れ" },

@@ -191,6 +191,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/hamakimushi-kujo/", label: "ハマキムシの駆除", desc: "第1回の防除は5月下旬〜6月上旬" },
     {
       href: "/wafu-niwa-teire/",
       label: "和風の庭の手入れの基本",

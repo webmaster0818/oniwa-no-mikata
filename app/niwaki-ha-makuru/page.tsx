@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/hamakimushi-kujo/", label: "ハマキムシの駆除", desc: "綴じた葉の上から潰す" },
     {
       href: "/kaigaramushi-aburamushi/",
       label: "カイガラムシ・アブラムシ等の見分け方",

@@ -149,6 +149,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/yamabuki-sentei/", label: "ヤマブキの剪定", desc: "古い茎を根元から切る" },
     {
       href: "/rengyo-sentei/",
       label: "レンギョウの剪定",

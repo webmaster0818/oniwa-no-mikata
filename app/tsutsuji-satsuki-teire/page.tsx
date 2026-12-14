@@ -157,6 +157,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/tsutsuji-gaichu/", label: "ツツジ・サツキの害虫", desc: "葉やつぼみを食べる虫" },
     { href: "/tsutsuji-gunbai/", label: "ツツジグンバイ", desc: "葉が白くなる虫の時期と防除" },
     { href: "/churenji-habachi/", label: "チュウレンジハバチ", desc: "ツツジのルリチュウレンジの時期" },
     {
