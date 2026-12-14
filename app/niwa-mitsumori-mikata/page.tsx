@@ -164,6 +164,11 @@ const data: KnowArticleData = {
       desc: "依頼する範囲を決めるための判断材料",
     },
     {
+      href: "/agents/senbatsu/",
+      label: "SENBATSU（センバツ）の仕組み",
+      desc: "剪定・伐採の見積もりを最大3社から集める場合",
+    },
+    {
       href: "/agents/",
       label: "庭・剪定業者の一覧・比較",
       desc: "見積もり無料の業者を含む7社の比較",

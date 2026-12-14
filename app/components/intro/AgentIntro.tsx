@@ -31,6 +31,8 @@ export interface IntroData {
   faqs: { q: string; a: string }[];
   sources: { label: string; url: string }[];
   summary: string;
+  // 構造化データの公開日（未指定は 2026-12-10。2026-12-14 以降の新設ページで指定）
+  publishedIso?: string;
 }
 
 export function Cta({ d, label, variant = "button" }: { d: IntroData; label: string; variant?: "button" | "inline" }) {
@@ -48,7 +50,7 @@ export function Cta({ d, label, variant = "button" }: { d: IntroData; label: str
 }
 
 export default function AgentIntro({ d, site, path }: { d: IntroData; site: string; path: string }) {
-  const iso = "2026-12-10T00:00:00+09:00";
+  const iso = d.publishedIso ?? "2026-12-10T00:00:00+09:00";
   const ld = [
     { "@context": "https://schema.org", "@type": "Article", headline: `${d.name}の料金・対応`, image: `${site}/images/kv-top.jpg`, datePublished: iso, dateModified: iso,
       author: { "@type": "Organization", name: "お庭のミカタ編集部", url: site }, publisher: { "@type": "Organization", name: "お庭のミカタ", url: site }, mainEntityOfPage: { "@type": "WebPage", "@id": `${site}${path}` } },

@@ -226,6 +226,11 @@ const data: KnowArticleData = {
       desc: "木を切る・根を抜くの判断基準",
     },
     {
+      href: "/agents/oniwa-110ban/",
+      label: "お庭110番の料金・対応",
+      desc: "同じ運営会社の庭の作業全般の窓口（3社とは別サービス）",
+    },
+    {
       href: "/agents/",
       label: "庭業者の一覧・比較",
       desc: "掲載業者の特徴をまとめて比較",

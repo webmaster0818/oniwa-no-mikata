@@ -180,6 +180,11 @@ const data: KnowArticleData = {
       desc: "庭木の伐採を依頼する場合",
     },
     {
+      href: "/agents/bassai-group/",
+      label: "伐採グループの料金・対応",
+      desc: "木の高さ別の料金表を見てから相談する場合",
+    },
+    {
       href: "/agents/",
       label: "庭・剪定業者の一覧・比較",
       desc: "伐採・抜根に対応する業者を比較",

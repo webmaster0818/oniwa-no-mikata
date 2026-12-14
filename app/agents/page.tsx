@@ -50,6 +50,19 @@ export default function AgentsIndexPage() {
             <p className="font-bold text-[#33402f] mb-1">街角お庭相談所 <span className="text-xs font-normal text-[#6b7563]">【PR】</span></p>
             <p className="text-xs text-[#9aa394]">料金・対応を見る →</p>
           </Link>
+          {/* 2026-12-14 提携済み・紹介ページ新設 */}
+          <Link href="/agents/oniwa-110ban/" className="block rounded-2xl border border-[#d6e4d0] p-5 hover:shadow-md hover:border-[#FF8C00] transition">
+            <p className="font-bold text-[#33402f] mb-1">お庭110番 <span className="text-xs font-normal text-[#6b7563]">【PR】</span></p>
+            <p className="text-xs text-[#9aa394]">料金・対応を見る →</p>
+          </Link>
+          <Link href="/agents/senbatsu/" className="block rounded-2xl border border-[#d6e4d0] p-5 hover:shadow-md hover:border-[#FF8C00] transition">
+            <p className="font-bold text-[#33402f] mb-1">SENBATSU（センバツ） <span className="text-xs font-normal text-[#6b7563]">【PR】</span></p>
+            <p className="text-xs text-[#9aa394]">料金・対応を見る →</p>
+          </Link>
+          <Link href="/agents/bassai-group/" className="block rounded-2xl border border-[#d6e4d0] p-5 hover:shadow-md hover:border-[#FF8C00] transition">
+            <p className="font-bold text-[#33402f] mb-1">伐採グループ <span className="text-xs font-normal text-[#6b7563]">【PR】</span></p>
+            <p className="text-xs text-[#9aa394]">料金・対応を見る →</p>
+          </Link>
         </div>
       </div>
     </article>

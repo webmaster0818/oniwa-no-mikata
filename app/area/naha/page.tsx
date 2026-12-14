@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/naha/";
-const UPDATED = "2026年12月12日";
-const UPDATED_ISO = "2026-12-12";
+const UPDATED = "2026年12月14日";
+const UPDATED_ISO = "2026-12-14";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -15,6 +15,10 @@ const AFF: Record<string, string | null> = {
   "smile-garden": null,
   "kurashi-no-market": null,
 };
+
+// もしも p_id=5039 庭匠（原稿のまま。href・計測画像の先頭に https: を付け、<a> の中身だけブランド名に）
+const NIWASHO_AFF =
+  '<a href="https://af.moshimo.com/af/c/click?a_id=5939258&p_id=5039&pc_id=13573&pl_id=66282" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>庭匠（ニワショウ）の公式サイトを見る</a><img src="https://i.moshimo.com/af/i/impression?a_id=5939258&p_id=5039&pc_id=13573&pl_id=66282" width="1" height="1" style="border:none;" loading="lazy">';
 
 export const metadata: Metadata = {
   title: {
@@ -391,6 +395,7 @@ export default function AreaNahaPage() {
       sub: [
         { href: "#hikaku", label: "那覇の庭業者の比較一覧" },
         ...companies.map((c) => ({ href: `#${c.slug}`, label: `${c.num}｜【${c.catch}】${c.name}` })),
+        { href: "#niwasho", label: "沖縄全域が対象の紹介サイト：庭匠（ニワショウ）" },
       ],
     },
     { href: "#taifu-sonae", label: "2｜台風への備えとして、枝抜き・支柱・飛散対策の3点を毎年決まった時期に行う" },
@@ -647,6 +652,26 @@ export default function AreaNahaPage() {
               </div>
             </section>
           ))}
+
+          {/* 2026-12-14 もしも p_id=5039 庭匠（沖縄全域の草刈り・伐採の紹介サイト）。公式で確かめた事実のみ（niwa-niwasho.com・2026-12-14 確認） */}
+          <section id="niwasho" className="scroll-mt-20 mb-16 rounded-2xl border-2 border-[#FFB347] bg-[#fff8ee] p-5 md:p-6">
+            <p className="text-xs font-bold text-[#6b7563] mb-2">【PR】</p>
+            <h3 className="text-lg md:text-xl font-bold text-[#33402f] mb-3 leading-snug">沖縄全域が対象の紹介サイト：庭匠（ニワショウ）</h3>
+            <p className="leading-loose mb-3 text-[#4a5443]">
+              庭匠（ニワショウ）は、沖縄全域を対象に、草刈り・木の伐採・剪定・草木処分を行う登録店を紹介する情報サイトです。公式サイトには「実際の作業、見積り、契約、料金のお支払い等は、エリアごとの登録店が直接対応」と書かれており、会社概要の加盟店数は3社です。北部・離島は別途交通費がかかる可能性があると注記されています。
+            </p>
+            <div className="overflow-x-auto mb-3">
+              <table className="w-full text-sm border border-[#d6e4d0] bg-white"><tbody>
+                <tr className="border-b border-[#d6e4d0]"><th className="bg-[#f6faf3] text-left whitespace-nowrap px-4 py-2">料金（税込）</th><td className="px-4 py-2 text-[#4a5443]">基本料金3,850円＋草刈り187円〜/㎡・木の伐採550円〜/本・剪定220円〜/㎡。草木処分は軽トラ1台6,600円〜</td></tr>
+                <tr className="border-b border-[#d6e4d0]"><th className="bg-[#f6faf3] text-left whitespace-nowrap px-4 py-2">見積もり</th><td className="px-4 py-2 text-[#4a5443]">現地見積もり0円・キャンセル料0円と記載。見積もり時と違う作業が出た場合は再見積もりの可能性あり</td></tr>
+                <tr className="border-b border-[#d6e4d0]"><th className="bg-[#f6faf3] text-left whitespace-nowrap px-4 py-2">受付</th><td className="px-4 py-2 text-[#4a5443]">電話 0120-547-252（9〜18時・定休日 年末年始）。Web・LINEは24時間受付</td></tr>
+                <tr><th className="bg-[#f6faf3] text-left whitespace-nowrap px-4 py-2">支払い</th><td className="px-4 py-2 text-[#4a5443]">手渡しまたは振込・基本は後払い。10万円を超える場合は着手前に半額の場合あり</td></tr>
+              </tbody></table>
+            </div>
+            <p className="text-sm text-[#6b7563] mb-3">運営者の会社名・所在地は公式サイトに記載がありません。作業する登録店の名前と、総額（基本料金を含む）を見積もりで確認してください。</p>
+            <p className="text-sm text-[#6b7563] mb-4">出典：<a href="https://niwa-niwasho.com/fee/" target="_blank" rel="noopener nofollow" className="underline">庭匠 料金</a>・<a href="https://niwa-niwasho.com/company/" target="_blank" rel="noopener nofollow" className="underline">会社概要</a>・<a href="https://niwa-niwasho.com/flow/" target="_blank" rel="noopener nofollow" className="underline">ご利用の流れ</a>・<a href="https://niwa-niwasho.com/faq/" target="_blank" rel="noopener nofollow" className="underline">よくある質問</a>（2026年12月14日確認）</p>
+            <p className="text-sm font-bold">【PR】<span className="aff-text underline" dangerouslySetInnerHTML={{ __html: NIWASHO_AFF }} /></p>
+          </section>
 
           {/* 2｜台風への備え */}
           <H2 id="taifu-sonae" num="2">台風への備えとして、枝抜き・支柱・飛散対策の3点を毎年決まった時期に行う</H2>
