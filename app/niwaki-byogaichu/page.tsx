@@ -153,6 +153,8 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/mushikobu/", label: "虫こぶ（虫えい）", desc: "葉や芽にできるこぶ" },
+    { href: "/koganemushi-yochu-kujo/", label: "コガネムシの幼虫の駆除", desc: "根を食べる幼虫の取り方と予防" },
     { href: "/nezumimochi-sentei/", label: "ネズミモチの剪定", desc: "イボタガなどの害虫" },
     { href: "/enishida-sentei/", label: "エニシダの剪定", desc: "イセリアカイガラムシ" },
     {

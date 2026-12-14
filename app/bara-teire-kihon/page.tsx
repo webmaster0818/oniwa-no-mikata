@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/churenji-habachi/", label: "チュウレンジハバチ", desc: "群れで葉を食べるバラの害虫" },
     { href: "/hadani-kujo/", label: "ハダニの駆除", desc: "バラの葉裏に付くダニへの対処" },
     {
       href: "/bara-kareru/",

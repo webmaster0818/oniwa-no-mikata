@@ -187,6 +187,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/mushikobu/", label: "虫こぶ（虫えい）", desc: "葉にできるこぶの原因と取り方" },
     {
       href: "/kusunoki-sentei/",
       label: "クスノキの剪定",

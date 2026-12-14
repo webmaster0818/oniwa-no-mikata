@@ -199,6 +199,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/monkuro-shachihoko/", label: "モンクロシャチホコ", desc: "ウメなどバラ科に付く毛虫" },
     {
       href: "/kinmokusei-gaichu/",
       label: "キンモクセイの害虫",

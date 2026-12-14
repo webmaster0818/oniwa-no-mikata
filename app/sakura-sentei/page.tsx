@@ -150,6 +150,8 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/monkuro-shachihoko/", label: "モンクロシャチホコ", desc: "8〜9月にサクラの葉を食べる毛虫" },
+    { href: "/maimaiga-yochu/", label: "マイマイガの幼虫", desc: "春にサクラなどの葉を食べる毛虫" },
     {
       href: "/sakura-byoki/",
       label: "桜の病気",

@@ -158,6 +158,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/koganemushi-yochu-kujo/", label: "コガネムシの幼虫の駆除", desc: "根を食べる幼虫の取り方と予防" },
     { href: "/hitotsubatago-sodatekata/", label: "ヒトツバタゴ（なんじゃもんじゃ）の育て方", desc: "同じ表に載る花木" },
     {
       href: "/kaboku-kaika-teire/",

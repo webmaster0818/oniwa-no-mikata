@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/maimaiga-yochu/", label: "マイマイガの幼虫", desc: "糸でぶら下がる毛虫と卵塊の取り方" },
     { href: "/chadokuga-kujo/", label: "チャドクガの駆除", desc: "幼虫の時期と、枝葉ごと取り除く手順" },
     { href: "/iraga-yochu/", label: "イラガの幼虫", desc: "発生時期とマユの取り方" },
     {

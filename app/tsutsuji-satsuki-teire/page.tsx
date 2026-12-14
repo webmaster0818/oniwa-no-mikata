@@ -157,6 +157,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/churenji-habachi/", label: "チュウレンジハバチ", desc: "ツツジのルリチュウレンジの時期" },
     {
       href: "/dodantsutsuji-ikegaki/",
       label: "ドウダンツツジの生垣",
