@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/neyagawa/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月15日";
+const UPDATED_ISO = "2026-12-15";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -698,6 +698,20 @@ export default function AreaNeyagawaPage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             気になる点は、<Hl>その場で写真を撮って業者に渡す</Hl>ことをおすすめします。「上のほうが重い」と言葉で伝えるよりも、2階から撮った1枚があれば、どの枝かが正確に伝わります。次の依頼の際に同じ角度で撮影しておくと、前回からどれだけ伸びたかも分かります。屋根に近い枝は<Link href="/ochiba-taisaku/" className="text-[#2D7F3E] underline">落ち葉対策の解説記事</Link>もあわせて参考にしてください。剪定110番は24時間365日受け付けています。
           </p>
+          {/* 地域固有の公式情報（2026-12-15 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">寝屋川市で剪定した枝や草を出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">寝屋川市では、植木くず・剪定枝は「可燃ごみ」です。直径5センチメートル以内、長さ1メートル以内のものに限られ、それを超えるものは市で処理できないため専門業者に相談するよう市は案内しています。</li>
+              <li className="leading-loose">ごみは収集日当日の午前9時までに、45リットルまでの透明・半透明袋に入れて出します。</li>
+              <li className="leading-loose">45リットルのごみ袋が3袋を超える場合は「臨時ごみ」（有料・引き取りは要予約、持ち込みは予約不要）の扱いになります。臨時ごみ受付センターは072-868-5374です。</li>
+              <li className="leading-loose">持ち込みの場合も、直径5センチメートル・長さ1メートル以上の木材は市では処理できないものとされています。無許可の業者がごみを回収・運搬することは違法なため、利用しないよう市は呼びかけています。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.neyagawa.osaka.jp/kurashi/gomi_recycle/kuri_karenda_gominobunnbetutodasikata/14326.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">寝屋川市「クリーンカレンダー・ごみの分別と出しかた」（令和8年度クリーンカレンダー）</a>、<a href="https://www.city.neyagawa.osaka.jp/kurashi/gomi_recycle/moti/15134.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">寝屋川市「収集を希望する場合」</a>、<a href="https://www.city.neyagawa.osaka.jp/kurashi/gomi_recycle/moti/15046.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">寝屋川市「持込む場合」</a>（いずれも2026年12月15日確認）
+            </p>
+          </section>
+
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>
           <p className="leading-loose mb-6 text-[#4a5443]">

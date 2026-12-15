@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/matsue/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月15日";
+const UPDATED_ISO = "2026-12-15";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -701,6 +701,20 @@ export default function AreaMatsuePage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             毎年の落ち葉が負担になっている場合は、<Hl>落ちる葉そのものを減らす</Hl>方法もあります。水面に張り出した枝は、落ちた葉がすべて水に入ってしまうため、その部分のみでも枝を短くする剪定を相談することをおすすめします。庭木を植え替える機会がある場合は、<Link href="/ochiba-sukunai-niwaki/" className="text-[#2D7F3E] underline">落ち葉が少ない庭木の選び方</Link>も参考になります。あわせて、庭の雨水の排水口が落ち葉でふさがっていないかもご確認ください。ご自身で点検できる範囲は<Link href="/haisuimasu-tenken/" className="text-[#2D7F3E] underline">庭の排水桝の点検の基本</Link>にまとめています。足元の草が水際まで伸びている場合は、草刈り110番のように1平米163円〜（税込）の掲載料金で面積から費用の見当がつくサービスに、刈り取りから防草シート施工までまとめて相談する方法もあります。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-15 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">松江市で剪定した枝や草を出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">松江市の家庭ごみの出し方検索では、枝木（剪定枝）は「もやせるごみ」です。1本の直径は約15センチメートル、縛った枝木の直径は50センチメートル以内、長さは袋の長さまでとし、袋を巻き付けて出します。</li>
+              <li className="leading-loose">草も「もやせるごみ」で、泥を除いて出します。草刈り機は粗大ごみ、草刈り機の刃は紙等に包み、指定袋に「注意」と明記して金属ごみとして出します。</li>
+              <li className="leading-loose">量が多いときは、エコクリーン松江（鹿島町上講武）へ予約のうえ自己搬入できます。搬入できる大きさは250センチメートル×100センチメートル×100センチメートル以下で、枝木や木材は直径または厚さ15センチメートル以下です（予約の問い合わせは環境施設課 0852-55-5272）。</li>
+              <li className="leading-loose">庭で枝や草を燃やす野焼き（野外焼却）は、法令の基準を満たした焼却炉で適正に焼却する場合などの例外を除いて法律で禁止されています。落ち葉たきやたき火など例外にあたる焼却でも、条例に基づき消防署への届出が必要と市は案内しています。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.matsue.lg.jp/gomidashi/kateigomi/4358.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">松江市「家庭ごみの出し方検索」</a>、<a href="https://www.city.matsue.lg.jp/kurashi_tetsuzuki/gomi_kankyo_pet/6/22145.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">松江市「エコクリーン松江への家庭ごみの自己搬入について」</a>、<a href="https://www.city.matsue.lg.jp/kurashi_tetsuzuki/gomi_kankyo_pet/9/6091.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">松江市「野焼き」</a>（いずれも2026年12月15日確認）
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>

@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/saga/";
-const UPDATED = "2026年12月7日";
-const UPDATED_ISO = "2026-12-07";
+const UPDATED = "2026年12月15日";
+const UPDATED_ISO = "2026-12-15";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -703,6 +703,20 @@ export default function AreaSagaPage() {
             <Link href="/niwajimai/" className="text-[#2D7F3E] underline">庭じまいの解説記事</Link>
             を参考にしてください。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-15 確認） */}
+          <section id="chiiki-sentei" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">佐賀市で剪定した枝や草を出すとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">佐賀市では、植木のせん定くずは「燃えるごみ」です。</li>
+              <li className="leading-loose">植木などのせん定くずだけは特例として、指定袋【大】を巻きつけて出すこともできます。市の図解では、枝を長さ40センチメートル・高さ30センチメートル以内に束ね、指定袋【大】を巻いて紐で2か所縛る出し方が示されています。</li>
+              <li className="leading-loose">バラやユズなどトゲのある樹木の剪定枝は、短めに切り詰める、袋から突き出ないようにする、「トゲ注意」などの張り紙を貼るといった工夫をして「燃えるごみ」の日に出すよう市は案内しています（収集作業員のけがを防ぐため）。</li>
+              <li className="leading-loose">分別の問い合わせ先は、佐賀市清掃工場内の環境部 循環型社会推進課（0952-30-2430）です。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.saga.lg.jp/kurashi/seikatsukankyo/1/1/3/106.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">佐賀市「ごみの分別収集と出し方」</a>、<a href="https://www.city.saga.lg.jp/kurashi/seikatsukankyo/1/1/3/353.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">佐賀市「竹串やトゲのある剪定枝など先がとがっているごみの出し方」</a>（いずれも2026年12月15日確認）
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>
