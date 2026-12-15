@@ -158,6 +158,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/mokusakueki-tsukaikata/", label: "木酢液の使い方", desc: "薄め方の考え方と農薬との違い" },
     {
       href: "/tsuyu-niwa-teire/",
       label: "梅雨時の庭の手入れの基本",

@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/haiiro-kabibyo/", label: "灰色かび病", desc: "花びらや茎に出るカビの病気" },
     { href: "/tsutsuji-gunbai/", label: "ツツジグンバイ", desc: "ツツジ・サツキの葉が白くかすれる" },
     { href: "/hadani-kujo/", label: "ハダニの駆除", desc: "葉裏に付くダニの種類と減らし方" },
     {

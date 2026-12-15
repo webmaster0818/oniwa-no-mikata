@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/tamaryu-uekata/", label: "タマリュウの植え方", desc: "時期・1㎡当たりの本数・手順" },
     { href: "/himeiwadaresou/", label: "ヒメイワダレソウ", desc: "外来種リストの区分と植える前の注意点" },
     {
       href: "/centipedegrass/",

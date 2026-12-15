@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/tansobyo/", label: "炭疽病", desc: "黒褐色の斑点が雨で広がる病気" },
     {
       href: "/niwaki-kareta/",
       label: "庭木が枯れたかどうかの見分け方",

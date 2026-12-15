@@ -209,6 +209,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/tansobyo/", label: "炭疽病", desc: "黒褐色の斑点が雨で広がる病気" },
     {
       href: "/kinmokusei-teire/",
       label: "キンモクセイの手入れ",

@@ -153,6 +153,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/tansobyo/", label: "炭疽病", desc: "黒褐色の斑点が雨で広がる病気" },
     { href: "/sabibyo-taisaku/", label: "さび病の対策", desc: "葉の裏の黄色い斑点と中間寄主" },
     { href: "/mushikobu/", label: "虫こぶ（虫えい）", desc: "葉や芽にできるこぶ" },
     { href: "/koganemushi-yochu-kujo/", label: "コガネムシの幼虫の駆除", desc: "根を食べる幼虫の取り方と予防" },

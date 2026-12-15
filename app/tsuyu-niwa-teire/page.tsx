@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/haiiro-kabibyo/", label: "灰色かび病", desc: "花びらや茎に出るカビの病気" },
     {
       href: "/zasso-taisaku/",
       label: "雑草対策の方法比較",

@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/negusare/", label: "根腐れの原因と対処", desc: "鉢の植え替えと庭木の水はけ" },
     {
       href: "/niwaki-mizuyari/",
       label: "庭木の水やりの基本",

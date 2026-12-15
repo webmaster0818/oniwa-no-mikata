@@ -181,6 +181,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/tansobyo/", label: "炭疽病", desc: "黒褐色の斑点が雨で広がる病気" },
     { href: "/bara-kareru/", label: "バラが枯れる原因", desc: "枝枯れ・株元のこぶの見分け方" },
     { href: "/bara-teire-kihon/", label: "庭のバラの手入れの基本", desc: "剪定と冬の作業" },
     { href: "/churenji-habachi/", label: "チュウレンジハバチ", desc: "バラの葉を食べる幼虫" },

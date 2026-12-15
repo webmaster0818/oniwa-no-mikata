@@ -187,6 +187,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/haiiro-kabibyo/", label: "灰色かび病", desc: "花びらや茎に出るカビの病気" },
     {
       href: "/ajisai-sentei-kanri/",
       label: "アジサイの剪定と管理",
