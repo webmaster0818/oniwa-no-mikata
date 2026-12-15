@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/lemon-sodatekata/", label: "レモンの木の育て方", desc: "植え付け・寒さ対策・剪定" },
     { href: "/ume-mi-naranai/", label: "梅の実がならない原因", desc: "自家不和合性と受粉樹" },
     {
       href: "/sansho-sentei/",

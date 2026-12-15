@@ -150,6 +150,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/sakura-fuyashikata/", label: "桜の増やし方", desc: "種類ごとの接ぎ木とタネまき" },
     { href: "/monkuro-shachihoko/", label: "モンクロシャチホコ", desc: "8〜9月にサクラの葉を食べる毛虫" },
     { href: "/maimaiga-yochu/", label: "マイマイガの幼虫", desc: "春にサクラなどの葉を食べる毛虫" },
     {

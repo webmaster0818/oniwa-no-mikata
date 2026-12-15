@@ -183,6 +183,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/tekishin/", label: "摘心とは", desc: "枝先を摘む時期と残す長さ" },
     {
       href: "/tsuru-shokubutsu-kanri/",
       label: "ツル植物の管理の基本",

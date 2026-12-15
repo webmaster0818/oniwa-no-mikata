@@ -183,6 +183,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/lantana-sodatekata/", label: "ランタナの育て方", desc: "冬越しと種子の毒の注意" },
     { href: "/angel-trumpet-sodatekata/", label: "エンジェルストランペットの育て方", desc: "全草に強い毒をもつ観賞用の木" },
     {
       href: "/kodomo-niwa-anzen/",

@@ -149,6 +149,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/lantana-sodatekata/", label: "ランタナの育て方", desc: "冬越しと種子の毒の注意" },
     {
       href: "/mukuge-sentei/",
       label: "ムクゲの剪定",

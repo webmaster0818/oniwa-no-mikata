@@ -163,6 +163,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/ajisai-uekae/", label: "アジサイの植え替え", desc: "時期・頻度・土の配合" },
     { href: "/sashiki-yarikata/", label: "挿し木のやり方", desc: "時期・用土・挿し穂の作り方" },
     {
       href: "/hibiscus-sentei/",

@@ -191,6 +191,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/tekishin/", label: "摘心とは", desc: "枝先を摘む時期と残す長さ" },
     { href: "/taranoki-sentei/", label: "タラノキの剪定", desc: "芽を摘んだ後に地際から切り戻す木" },
     {
       href: "/kaju-niwaki-teire/",
