@@ -191,6 +191,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/sakaki-sodatekata/", label: "サカキの育て方", desc: "日陰で育つ常緑樹の管理" },
     { href: "/hamakimushi-kujo/", label: "ハマキムシの駆除", desc: "第1回の防除は5月下旬〜6月上旬" },
     {
       href: "/wafu-niwa-teire/",

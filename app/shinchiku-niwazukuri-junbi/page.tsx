@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/kinenju-osusume/", label: "記念樹のおすすめ10種", desc: "新築の記念に植える木の選び方" },
     {
       href: "/teire-raku-niwaki/",
       label: "手入れが楽な庭木の選び方",

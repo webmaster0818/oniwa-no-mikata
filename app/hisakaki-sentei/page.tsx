@@ -177,6 +177,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/sakaki-sodatekata/", label: "サカキの育て方", desc: "植え場所・剪定・挿し木の時期" },
     { href: "/sentei-jiki/", label: "庭木の剪定時期の基本", desc: "常緑樹と落葉樹の時期の違い" },
     { href: "/mokkoku-sentei/", label: "モッコクの剪定", desc: "同じツバキ科の常緑樹" },
     { href: "/ikegaki-karikomi/", label: "生垣の刈り込み", desc: "刈り込みの手順と時期" },

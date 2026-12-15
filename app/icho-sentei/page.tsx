@@ -193,6 +193,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/yurinoki-sentei/", label: "ユリノキの剪定", desc: "冬の枝抜きと夏の枝透かし" },
     {
       href: "/keyaki-sentei/",
       label: "ケヤキの剪定",

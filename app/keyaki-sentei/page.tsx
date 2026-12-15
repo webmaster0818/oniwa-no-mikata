@@ -187,6 +187,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/yurinoki-sentei/", label: "ユリノキの剪定", desc: "早く大きくなる木の縮め方" },
     { href: "/mushikobu/", label: "虫こぶ（虫えい）", desc: "葉にできるこぶの原因と取り方" },
     {
       href: "/kusunoki-sentei/",

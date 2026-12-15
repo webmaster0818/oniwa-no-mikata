@@ -153,6 +153,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/yanagi-sentei/", label: "柳の剪定", desc: "夏の枝透かしと冬の剪定" },
     {
       href: "/toboku-shori/",
       label: "倒木の処理",

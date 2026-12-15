@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/yanagi-sentei/", label: "柳の剪定", desc: "枝垂れを残す切り方とカミキリムシ" },
     {
       href: "/niwaki-byogaichu/",
       label: "庭木の病害虫対策の基本",

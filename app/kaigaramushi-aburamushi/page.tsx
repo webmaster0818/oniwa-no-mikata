@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/sotetsu-sodatekata/", label: "ソテツの育て方", desc: "葉を枯らす外来のカイガラムシと葉の管理" },
     { href: "/ruby-rou-kaigaramushi/", label: "ルビーロウカイガラムシ", desc: "赤褐色のかいがらの虫の時期と取り方" },
     {
       href: "/kinmokusei-gaichu/",

@@ -161,6 +161,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/sotetsu-sodatekata/", label: "ソテツの育て方", desc: "葉の残し方と子株の植え付け" },
     {
       href: "/nanakamado-niwaki/",
       label: "ナナカマドを庭木にする",
