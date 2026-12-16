@@ -220,6 +220,9 @@ const data: KnowArticleData = {
     { href: "/sanzashi-sodatekata/", label: "サンザシの育て方", desc: "鉢植えが咲かない原因と植え替え" },
     { href: "/kuwa-sentei/", label: "クワ（桑）の剪定", desc: "秋の深切りを避ける理由" },
     { href: "/himeringo-sentei/", label: "姫リンゴの剪定", desc: "実つきを保つ枝の残し方" },
+    { href: "/raspberry-sodatekata/", label: "ラズベリーの育て方", desc: "収穫期で変わる冬の切り方" },
+    { href: "/plum-sodatekata/", label: "プラム（スモモ）の育て方", desc: "受粉の相手と剪定時期" },
+    { href: "/sarunashi-sodatekata/", label: "サルナシ（コクワ）の育て方", desc: "実がつくまでの年数と雌株の選び方" },
   ],
 };
 

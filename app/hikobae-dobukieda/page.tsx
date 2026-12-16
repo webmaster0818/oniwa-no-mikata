@@ -184,6 +184,7 @@ const data: KnowArticleData = {
       desc: "休眠との違いと枯れ木の扱い",
     },
     { href: "/tochoushi-sentei/", label: "徒長枝の剪定", desc: "長く伸びた枝は付け根から" },
+    { href: "/raspberry-sodatekata/", label: "ラズベリーの育て方", desc: "収穫期で変わる冬の切り方" },
   ],
 };
 

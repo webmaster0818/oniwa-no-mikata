@@ -175,6 +175,7 @@ const data: KnowArticleData = {
       label: "ウッドフェンスの劣化と交換判断",
       desc: "木製フェンスの傷みのサインと修理・交換",
     },
+    { href: "/sarunashi-sodatekata/", label: "サルナシ（コクワ）の育て方", desc: "実がつくまでの年数と雌株の選び方" },
   ],
 };
 

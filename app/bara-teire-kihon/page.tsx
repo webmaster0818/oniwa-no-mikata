@@ -198,6 +198,7 @@ const data: KnowArticleData = {
       label: "庭じまいとは？",
       desc: "庭のローメンテナンス化の進め方",
     },
+    { href: "/hamanasu-sodatekata/", label: "ハマナスの育て方", desc: "植え付け時期とさび病の見分け方" },
   ],
 };
 

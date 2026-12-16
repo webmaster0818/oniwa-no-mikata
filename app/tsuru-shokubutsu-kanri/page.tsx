@@ -185,6 +185,7 @@ const data: KnowArticleData = {
       label: "草刈り110番の料金・対応",
       desc: "つる性雑草の繁茂にも対応する除草専門サービス",
     },
+    { href: "/sarunashi-sodatekata/", label: "サルナシ（コクワ）の育て方", desc: "実がつくまでの年数と雌株の選び方" },
   ],
 };
 

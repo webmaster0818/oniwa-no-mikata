@@ -181,6 +181,7 @@ const data: KnowArticleData = {
       label: "縁石・飛び石まわりの雑草対策",
       desc: "舗装や石材の隙間から生える雑草の対処",
     },
+    { href: "/tsuwabuki-sodatekata/", label: "ツワブキの育て方", desc: "花が咲かない原因と植える場所" },
   ],
 };
 

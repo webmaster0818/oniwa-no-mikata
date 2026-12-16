@@ -192,6 +192,7 @@ const data: KnowArticleData = {
       desc: "定番樹種の管理の手間と育て方の注意",
     },
     { href: "/aoki-sentei/", label: "アオキの剪定", desc: "日陰を好む常緑低木" },
+    { href: "/tsuwabuki-sodatekata/", label: "ツワブキの育て方", desc: "花が咲かない原因と植える場所" },
   ],
 };
 

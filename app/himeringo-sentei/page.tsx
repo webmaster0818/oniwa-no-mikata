@@ -109,6 +109,7 @@ const data: KnowArticleData = {
     { href: "/sanzashi-sodatekata/", label: "サンザシの育て方", desc: "花が咲かない鉢の植え替え" },
     { href: "/kinenju-osusume/", label: "記念樹のおすすめ10種", desc: "花と実を楽しむ木" },
     { href: "/sentei-jiki/", label: "庭木の剪定時期の基本", desc: "樹種による違い" },
+    { href: "/plum-sodatekata/", label: "プラム（スモモ）の育て方", desc: "受粉の相手と剪定時期" },
   ],
 };
 

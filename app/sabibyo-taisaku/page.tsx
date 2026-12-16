@@ -176,6 +176,7 @@ const data: KnowArticleData = {
     { href: "/boke-sodatekata/", label: "ボケの育て方", desc: "赤星病が出やすい花木" },
     { href: "/kaido-sentei/", label: "カイドウの剪定", desc: "赤星病が出やすい花木の手入れ" },
     { href: "/kinmokusei-gaichu/", label: "キンモクセイの害虫", desc: "モクセイ類に付く虫" },
+    { href: "/hamanasu-sodatekata/", label: "ハマナスの育て方", desc: "植え付け時期とさび病の見分け方" },
   ],
 };
 

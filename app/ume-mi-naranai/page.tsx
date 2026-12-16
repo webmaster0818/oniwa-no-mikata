@@ -180,6 +180,7 @@ const data: KnowArticleData = {
     { href: "/ume-byoki/", label: "梅の病気", desc: "黒星病・灰星病などの症状" },
     { href: "/kaju-niwaki-teire/", label: "庭の果樹の手入れの基本", desc: "実がならないときの見方" },
     { href: "/kaboku-kaika-teire/", label: "花木の開花と手入れ", desc: "花芽と剪定時期の関係" },
+    { href: "/plum-sodatekata/", label: "プラム（スモモ）の育て方", desc: "受粉の相手と剪定時期" },
   ],
 };
 
