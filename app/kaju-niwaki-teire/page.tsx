@@ -217,6 +217,9 @@ const data: KnowArticleData = {
       desc: "法律の注意と物理的な対策",
     },
     { href: "/biwa-kiru/", label: "びわの木を切る", desc: "大きくなったビワの切り方" },
+    { href: "/sanzashi-sodatekata/", label: "サンザシの育て方", desc: "鉢植えが咲かない原因と植え替え" },
+    { href: "/kuwa-sentei/", label: "クワ（桑）の剪定", desc: "秋の深切りを避ける理由" },
+    { href: "/himeringo-sentei/", label: "姫リンゴの剪定", desc: "実つきを保つ枝の残し方" },
   ],
 };
 

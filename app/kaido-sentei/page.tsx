@@ -186,6 +186,8 @@ const data: KnowArticleData = {
     { href: "/boke-sodatekata/", label: "ボケの育て方", desc: "同じバラ科の花木と赤星病" },
     { href: "/kaigaramushi-aburamushi/", label: "カイガラムシ・アブラムシ等の見分け方", desc: "枝や新芽につく虫のサイン" },
     { href: "/kemushi-chui/", label: "毛虫に触れたときの注意と予防", desc: "春から夏の毛虫" },
+    { href: "/himeringo-sentei/", label: "姫リンゴの剪定", desc: "実つきを保つ枝の残し方" },
+    { href: "/sanzashi-sodatekata/", label: "サンザシの育て方", desc: "鉢植えが咲かない原因と植え替え" },
   ],
 };
 

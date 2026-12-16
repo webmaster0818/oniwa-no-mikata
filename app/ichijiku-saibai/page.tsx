@@ -170,6 +170,7 @@ const data: KnowArticleData = {
       label: "冬囲い・雪囲い",
       desc: "寒さと雪から庭木を守る",
     },
+    { href: "/kuwa-sentei/", label: "クワ（桑）の剪定", desc: "秋の深切りを避ける理由" },
   ],
 };
 

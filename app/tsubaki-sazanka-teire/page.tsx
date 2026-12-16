@@ -202,6 +202,7 @@ const data: KnowArticleData = {
       desc: "虫・ナメクジ・病気の見分け方",
     },
     { href: "/hisakaki-sentei/", label: "ヒサカキの剪定", desc: "同じツバキ科の常緑樹" },
+    { href: "/ochanoki-sentei/", label: "お茶の木の剪定", desc: "深さ別の切り方と時期" },
   ],
 };
 

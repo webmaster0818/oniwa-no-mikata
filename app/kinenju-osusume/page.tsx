@@ -205,6 +205,7 @@ const data: KnowArticleData = {
     { href: "/niwaki-shichu/", label: "庭木の支柱", desc: "植え付け後に支える方法" },
     { href: "/hanamizuki-teire/", label: "ハナミズキの手入れ", desc: "花後の剪定と病気" },
     { href: "/yamaboushi-teire/", label: "ヤマボウシの手入れ", desc: "自然な樹形の保ち方" },
+    { href: "/sanzashi-sodatekata/", label: "サンザシの育て方", desc: "鉢植えが咲かない原因と植え替え" },
   ],
 };
 

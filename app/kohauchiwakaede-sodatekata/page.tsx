@@ -181,6 +181,7 @@ const data: KnowArticleData = {
     { href: "/toukaede-sodatekata/", label: "トウカエデの育て方", desc: "同じカエデの仲間" },
     { href: "/sentei-jiki/", label: "庭木の剪定時期の基本", desc: "樹種によって適期が違う理由" },
     { href: "/sentei-towa/", label: "剪定とは", desc: "枝抜き・切り詰め・切り返しの違い" },
+    { href: "/momiji-uekae/", label: "モミジの植え替え", desc: "落葉期に行う時期と順番" },
   ],
 };
 

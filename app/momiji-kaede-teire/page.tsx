@@ -197,6 +197,7 @@ const data: KnowArticleData = {
       desc: "事故のリスクと安全な依頼方法",
     },
     { href: "/toukaede-sodatekata/", label: "トウカエデの育て方", desc: "成長が早く徒長枝が出やすいカエデ" },
+    { href: "/momiji-uekae/", label: "モミジの植え替え", desc: "落葉期に行う時期と順番" },
   ],
 };
 

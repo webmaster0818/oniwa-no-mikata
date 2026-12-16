@@ -180,6 +180,7 @@ const data: KnowArticleData = {
     { href: "/ikegaki-karikomi/", label: "生垣の刈り込みの基礎知識", desc: "時期・頻度・道具と手順" },
     { href: "/ikegaki-shitaeda-kare/", label: "生垣の下枝が枯れる", desc: "すき間があくときの原因と再生" },
     { href: "/kemushi-chui/", label: "毛虫に触れたときの注意と予防", desc: "チャドクガなどの毛虫" },
+    { href: "/ochanoki-sentei/", label: "お茶の木の剪定", desc: "深さ別の切り方と時期" },
   ],
 };
 

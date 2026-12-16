@@ -178,6 +178,7 @@ const data: KnowArticleData = {
       label: "庭木の葉がしおれる・垂れ下がる",
       desc: "水切れと根の傷みの見分け方",
     },
+    { href: "/momiji-uekae/", label: "モミジの植え替え", desc: "落葉期に行う時期と順番" },
   ],
 };
 
