@@ -217,6 +217,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/takegaki-tsukurikata/", label: "竹垣の作り方", desc: "苗木の支えにもなる四つ目垣" },
     { href: "/kantsubaki-ikegaki/", label: "寒椿（カンツバキ）の生垣", desc: "冬に咲く花木の生垣の刈り込み" },
     {
       href: "/sangoju-sentei/",

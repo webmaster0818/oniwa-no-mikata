@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/takegaki-tsukurikata/", label: "竹垣の作り方", desc: "四つ目垣の寸法・材料・手順" },
     { href: "/tamaryu-uekata/", label: "タマリュウの植え方", desc: "時期・1㎡当たりの本数・手順" },
     {
       href: "/mokkoku-sentei/",

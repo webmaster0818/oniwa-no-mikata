@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/hakiribachi/", label: "ハキリバチ", desc: "バラの葉を丸く切り取るハチ" },
     { href: "/bara-kokuseibyo/", label: "バラの黒星病", desc: "雨の多い時期に増える病気の対策" },
     { href: "/churenji-habachi/", label: "チュウレンジハバチ", desc: "群れで葉を食べるバラの害虫" },
     { href: "/hadani-kujo/", label: "ハダニの駆除", desc: "バラの葉裏に付くダニへの対処" },

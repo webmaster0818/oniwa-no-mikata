@@ -163,6 +163,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/azalea-sodatekata/", label: "アザレアの育て方", desc: "鉢植えの植え替えと用土" },
     { href: "/negusare/", label: "根腐れの原因と対処", desc: "鉢の植え替えと庭木の水はけ" },
     { href: "/ajisai-uekae/", label: "アジサイの植え替え", desc: "時期・頻度・土の配合" },
     { href: "/sashiki-yarikata/", label: "挿し木のやり方", desc: "時期・用土・挿し穂の作り方" },

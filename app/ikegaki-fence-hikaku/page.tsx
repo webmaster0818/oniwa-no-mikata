@@ -153,6 +153,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/takegaki-tsukurikata/", label: "竹垣の作り方", desc: "格子に組む四つ目垣の手順" },
     {
       href: "/ikegaki-shurui/",
       label: "生垣に向く木の種類",

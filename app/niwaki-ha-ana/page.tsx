@@ -165,6 +165,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/hakiribachi/", label: "ハキリバチ", desc: "葉の縁が丸く切れる原因" },
     { href: "/iraga-yochu/", label: "イラガの幼虫", desc: "葉に穴をあける幼虫の時期と対処" },
     {
       href: "/kemushi-chui/",

@@ -184,6 +184,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/hakiribachi/", label: "ハキリバチ", desc: "幼虫がいないのに葉が丸く切れる場合" },
     { href: "/bara-teire-kihon/", label: "庭のバラの手入れの基本", desc: "剪定と病害虫の予防" },
     { href: "/tsutsuji-satsuki-teire/", label: "ツツジ・サツキの剪定と手入れ", desc: "花後の剪定時期" },
     { href: "/niwaki-ha-ana/", label: "庭木の葉に穴があく", desc: "食べ跡から原因の虫を見分ける" },

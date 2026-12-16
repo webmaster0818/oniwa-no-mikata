@@ -153,6 +153,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/mimosa-sodatekata/", label: "ミモザの育て方", desc: "根が浅く風で倒れやすい花木" },
     {
       href: "/taifu-niwaki-taisaku/",
       label: "台風前後の庭木対策",
