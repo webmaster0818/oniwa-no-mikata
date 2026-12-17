@@ -109,6 +109,7 @@ const data: KnowArticleData = {
     { href: "/sashiki-yarikata/", label: "挿し木のやり方", desc: "時期と用土" },
     { href: "/niwaki-ishoku/", label: "庭木の植え替え・移植の基礎知識", desc: "できる条件と根回し" },
     { href: "/tsuwabuki-sodatekata/", label: "ツワブキの育て方", desc: "花が咲かない原因" },
+    { href: "/haskap-sodatekata/", label: "ハスカップの育て方", desc: "北海道に自生する果樹" },
   ],
 };
 

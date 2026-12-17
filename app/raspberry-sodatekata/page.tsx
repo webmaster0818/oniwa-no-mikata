@@ -107,6 +107,7 @@ const data: KnowArticleData = {
     { href: "/kaju-niwaki-teire/", label: "庭の果樹の手入れの基本", desc: "実がならないときの見方" },
     { href: "/plum-sodatekata/", label: "プラム（スモモ）の育て方", desc: "受粉の相手と剪定時期" },
     { href: "/sarunashi-sodatekata/", label: "サルナシの育て方", desc: "実がつくまでの年数" },
+    { href: "/haskap-sodatekata/", label: "ハスカップの育て方", desc: "受粉の相手と植える間隔" },
     { href: "/hikobae-dobukieda/", label: "胴吹き枝・ひこばえとは", desc: "根元から出る枝の切り方" },
     { href: "/fuyugakoi-yukigakoi/", label: "冬囲い・雪囲い", desc: "雪の重みから枝を守る" },
   ],

@@ -193,6 +193,7 @@ const data: KnowArticleData = {
   related: [
     { href: "/tekishin/", label: "摘心とは", desc: "枝先を摘む時期と残す長さ" },
     { href: "/taranoki-sentei/", label: "タラノキの剪定", desc: "芽を摘んだ後に地際から切り戻す木" },
+    { href: "/koshiabura-sodatekata/", label: "コシアブラの育て方", desc: "若芽を採る山菜の木" },
     {
       href: "/kaju-niwaki-teire/",
       label: "庭の果樹の手入れの基本",

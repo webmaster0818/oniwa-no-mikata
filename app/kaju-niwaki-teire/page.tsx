@@ -223,6 +223,7 @@ const data: KnowArticleData = {
     { href: "/raspberry-sodatekata/", label: "ラズベリーの育て方", desc: "収穫期で変わる冬の切り方" },
     { href: "/plum-sodatekata/", label: "プラム（スモモ）の育て方", desc: "受粉の相手と剪定時期" },
     { href: "/sarunashi-sodatekata/", label: "サルナシ（コクワ）の育て方", desc: "実がつくまでの年数と雌株の選び方" },
+    { href: "/haskap-sodatekata/", label: "ハスカップの育て方", desc: "受粉の相手と植える間隔" },
   ],
 };
 

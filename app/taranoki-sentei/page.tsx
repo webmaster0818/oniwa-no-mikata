@@ -176,6 +176,7 @@ const data: KnowArticleData = {
   related: [
     { href: "/kateisaien-niwaki/", label: "家庭菜園スペースと庭木の両立", desc: "日当たり・根の干渉の考え方" },
     { href: "/sansho-sentei/", label: "山椒（サンショウ）の剪定", desc: "同じく芽や葉を味わう木" },
+    { href: "/koshiabura-sodatekata/", label: "コシアブラの育て方", desc: "同じウコギ科の山菜の木" },
     { href: "/sentei-towa/", label: "剪定とは", desc: "枝抜き・切り詰め・切り返しの違い" },
     { href: "/niwaki-byogaichu/", label: "庭木の病害虫対策の基本", desc: "病気と害虫の基本" },
   ],
