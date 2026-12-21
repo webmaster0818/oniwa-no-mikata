@@ -197,6 +197,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/manryo-sentei/", label: "万両（マンリョウ）の剪定", desc: "4〜5月に葉のない部分で切り戻す" },
     {
       href: "/nanten-sentei/",
       label: "南天の剪定",

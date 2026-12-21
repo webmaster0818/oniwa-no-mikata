@@ -197,6 +197,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/egonoki-sentei/", label: "エゴノキの剪定", desc: "落葉期に枝のつけ根で切る" },
     {
       href: "/niwaki-juhi-hagare/",
       label: "庭木の樹皮がはがれる",

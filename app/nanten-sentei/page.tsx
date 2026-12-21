@@ -153,6 +153,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/manryo-sentei/", label: "万両（マンリョウ）の剪定", desc: "同じく赤い実を楽しむ低木" },
     {
       href: "/senryo-sentei/",
       label: "千両（センリョウ）の剪定",

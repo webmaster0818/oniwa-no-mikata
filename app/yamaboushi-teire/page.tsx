@@ -158,6 +158,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/egonoki-sentei/", label: "エゴノキの剪定", desc: "同じ初夏の花木" },
     {
       href: "/nanakamado-niwaki/",
       label: "ナナカマドを庭木にする",

@@ -150,6 +150,7 @@ const data: KnowArticleData = {
   ],
   related: [
     { href: "/yamabuki-sentei/", label: "ヤマブキの剪定", desc: "古い茎を根元から切る" },
+    { href: "/kodemari-sentei/", label: "コデマリの剪定", desc: "花後の5〜6月に古い枝を抜く" },
     {
       href: "/rengyo-sentei/",
       label: "レンギョウの剪定",
