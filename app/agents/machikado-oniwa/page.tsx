@@ -8,8 +8,11 @@ const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/agents/machikado-oniwa/";
 const NAME = "街角お庭相談所";
 const OFFICIAL_URL = "https://lp.machikado-sodan.com/ab/HilfvQYxIdQfYtqtTgw";
-const UPDATED = "2026年12月10日";
-const UPDATED_ISO = "2026-12-10T00:00:00+09:00";
+const UPDATED = "2026年12月22日";
+const PUBLISHED_ISO = "2026-12-10T00:00:00+09:00";
+const UPDATED_ISO = "2026-12-22T00:00:00+09:00";
+const TERMS_URL = "https://kujo.machikado-sodan.com/ab/buOxbw-HIxfKqAzHCQ";
+const OPERATOR_URL = "https://kujo.machikado-sodan.com/ab/UOdflLeNhdFFhGcHgA";
 
 const TITLE = "街角お庭相談所の料金・対応エリア｜剪定1本3,000円〜・草刈り355円/㎡〜と1都3県を公式で確認｜お庭のミカタ";
 const DESC =
@@ -24,7 +27,7 @@ export const metadata: Metadata = {
 
 const info: { k: string; v: string }[] = [
   { k: "サービス名", v: "街角お庭相談所（剪定・伐採・草刈り・芝生などのお庭のお手入れ）" },
-  { k: "運営会社・所在地", v: "公式ページに記載がなく、確認できませんでした（下記「運営会社について」参照）" },
+  { k: "運営会社・所在地", v: "トラベルブック株式会社（代表取締役 長田 龍、東京都中央区東日本橋2-24-9 LIT 5階）。公式ページの申込フォームにある「利用規約」と、その運営者情報のページの記載（下記「運営会社について」参照）" },
   { k: "受付", v: "電話 0120-62-9603（無料相談 8:00〜21:00）。Web相談は24時間365日受付" },
   { k: "対応エリア", v: "東京都・神奈川県・千葉県・埼玉県（公式ページの対応エリア欄。見出しには「関東全域に拡大!!」とあります）" },
   { k: "相談できる作業", v: "剪定・伐採・草刈り・芝刈り・消毒・植栽・芝張り、防草シート、砂利敷き、人工芝敷きなど" },
@@ -51,7 +54,7 @@ const prices: [string, string, string][] = [
 const faqs = [
   {
     q: "街角お庭相談所の料金はいくらですか？",
-    a: "公式ページでは、剪定が1本3,000円〜（税の表記なし）、草刈り・草むしり・除草が税抜355円/㎡〜です。防草シートは税抜1,000〜3,000円/㎡〜、砂利敷きは普通砂利で税抜3,000円/㎡〜など、作業ごとの単価が載っています。料金は出張費・作業費・諸経費の全部込みと表示されています。総額は無料の現地調査・見積もりで確認してください（2026年12月10日確認）。",
+    a: "公式ページでは、剪定が1本3,000円〜（税の表記なし）、草刈り・草むしり・除草が税抜355円/㎡〜です。防草シートは税抜1,000〜3,000円/㎡〜、砂利敷きは普通砂利で税抜3,000円/㎡〜など、作業ごとの単価が載っています。料金は出張費・作業費・諸経費の全部込みと表示されています。総額は無料の現地調査・見積もりで確認してください（2026年12月22日確認）。",
   },
   {
     q: "見積もりより高くなることはありますか？",
@@ -59,7 +62,7 @@ const faqs = [
   },
   {
     q: "どこまで来てくれますか？",
-    a: "公式ページの対応エリア欄には、東京都・神奈川県・千葉県・埼玉県の1都3県が載っています。対応エリア外の場合は出張費がかかることがあり、事前に知らせるとしています（2026年12月10日確認）。",
+    a: "公式ページの対応エリア欄には、東京都・神奈川県・千葉県・埼玉県の1都3県が載っています。対応エリア外の場合は出張費がかかることがあり、事前に知らせるとしています（2026年12月22日確認）。",
   },
   {
     q: "家にいなくても見積もりしてもらえますか？",
@@ -96,7 +99,7 @@ export default function MachikadoOniwaPage() {
     headline: "街角お庭相談所の料金・対応エリアと依頼の流れ",
     description: DESC,
     image: `${SITE}/images/kv-top.jpg`,
-    datePublished: UPDATED_ISO,
+    datePublished: PUBLISHED_ISO,
     dateModified: UPDATED_ISO,
     author: { "@type": "Organization", name: "お庭のミカタ編集部", url: SITE },
     publisher: { "@type": "Organization", name: "お庭のミカタ", url: SITE },
@@ -141,7 +144,7 @@ export default function MachikadoOniwaPage() {
           <div className="mx-auto max-w-4xl px-4 py-10 md:py-14">
             <p className="text-sm tracking-widest text-[#2D7F3E] font-bold mb-3">業者の料金・対応</p>
             <h1 className="font-bold text-2xl md:text-4xl leading-relaxed mb-4">
-              街角お庭相談所の料金・対応エリアは？
+              街角お庭相談所の料金・対応エリア・口コミは？
               <br className="hidden md:block" />
               剪定・草刈り・防草シートの単価を公式で確認
             </h1>
@@ -149,7 +152,7 @@ export default function MachikadoOniwaPage() {
               【PR】本ページは街角お庭相談所の紹介を含みます（広告・提携申請中）。
             </p>
             <p className="leading-relaxed text-[#4a5443] max-w-2xl">
-              街角お庭相談所は、剪定・伐採・草刈り・芝生などのお庭のお手入れを電話とWebで受け付けるサービスです。公式ページでは、剪定1本3,000円〜、草刈り・草むしり・除草が税抜355円/㎡〜、相談・現地調査・見積もり無料、対応エリアを東京都・神奈川県・千葉県・埼玉県と案内しています（公式ページ・{UPDATED}確認）。運営会社の表示は公式ページに見当たらないため、依頼の前に電話で確かめてください。
+              街角お庭相談所は、剪定・伐採・草刈り・芝生などのお庭のお手入れを電話とWebで受け付けるサービスです。公式ページでは、剪定1本3,000円〜、草刈り・草むしり・除草が税抜355円/㎡〜、相談・現地調査・見積もり無料、対応エリアを東京都・神奈川県・千葉県・埼玉県と案内しています（公式ページ・{UPDATED}確認）。運営会社は、申込フォームの「利用規約」のリンク先にトラベルブック株式会社と書かれています。
             </p>
             <div className="mt-6 flex flex-wrap gap-2">
               {["剪定 1本3,000円〜", "草刈り 税抜355円/㎡〜", "対応 東京・神奈川・千葉・埼玉", "相談・現地調査・見積もり無料"].map((b) => (
@@ -190,7 +193,7 @@ export default function MachikadoOniwaPage() {
             <div className="mt-6 rounded-2xl border-2 border-[#FFB347] bg-[#fff8ee] p-5" id="company">
               <p className="font-bold mb-2">運営会社について</p>
               <p className="leading-loose text-[#4a5443] text-sm">
-                お庭の公式ページ（lp.machikado-sodan.com）には、運営会社名・所在地・特定商取引法に基づく表記が見当たりませんでした。同じドメインの「街角相談所」総合サイト（machikado-sodan.com）はサービス一覧に害獣・水道・給湯器などを並べていますが、お庭のお手入れは一覧に載っていません。このため当サイトでは、街角お庭相談所の運営会社を確認できていません。依頼の前に、電話で運営会社名と作業する事業者名を確かめてください（{UPDATED}確認）。
+                お庭の公式ページ（lp.machikado-sodan.com）の本文と画像には、運営会社名が書かれていません。ただし、ページ下の申込フォームにある「利用規約」のリンク先（kujo.machikado-sodan.com）には、専門業者紹介サービス「街角相談所」を提供する会社として「トラベルブック株式会社」と書かれています（令和5年5月1日制定）。同じサイトの「運営者情報」には、トラベルブック株式会社・代表取締役 長田 龍・東京都中央区東日本橋2-24-9 LIT 5階が載っています（運営者情報の見出しは「街角害獣駆除相談所」で、同じ会社が複数の「街角」サービスを扱っている形です）。利用規約が「専門業者紹介サービス」としているとおり、実際に作業する事業者は別の場合があるため、作業する事業者名は依頼の前に電話で確かめてください（{UPDATED}確認）。
               </p>
             </div>
           </section>
@@ -255,7 +258,8 @@ export default function MachikadoOniwaPage() {
             <p className={p}>依頼前には、次の点を確かめてください。</p>
             <ul className="list-disc pl-5 space-y-2 text-[#4a5443] leading-relaxed">
               <li>見積もりに、伐採した木や刈った草の撤去・処分費が入っているか（公式は「撤去費用は事前に見積もり」としています）</li>
-              <li>運営会社名と、実際に作業する事業者名（公式ページに記載がありません）</li>
+              <li>実際に作業する事業者名（運営会社のトラベルブック株式会社は「専門業者紹介サービス」としており、公式ページに作業する事業者の名前はありません）</li>
+              <li>支払方法（公式ページに記載がありません）と、伐採の料金（単価が載っていません）</li>
               <li>剪定の「1本3,000円〜」が、木の高さ・種類によってどう変わるか</li>
             </ul>
             <p className={note}>ほかの業者の料金・対応は<Link href="/agents/" className="text-[#2D7F3E] underline">業者の料金・対応まとめ</Link>で比べられます。</p>
@@ -265,9 +269,38 @@ export default function MachikadoOniwaPage() {
             <h2 className={h2}>口コミ・評判を調べるときは</h2>
             <div className="rounded-2xl bg-[#f6faf3] border border-[#d6e4d0] p-6 mb-4">
               <p className="text-[#4a5443] text-sm leading-relaxed">
-                公式ページには「お客様の声」が3件掲載されていますが、業者自身が掲載しているものです。当サイトでは、件数や評点のまとまった第三者の口コミ評価を確認できていないため、口コミの要約は載せていません。公式ページの「他社との比較」も、ページ内に「自社調査し作成しています」と注記されています。
+                結論から言うと、件数や評点がまとまった第三者の口コミ評価は、当サイトでは見つけられていません（2026年12月15日の確認）。公式ページには「お客様の声」が3件掲載されていますが、業者自身が掲載しているものです。公式ページの「他社との比較」も、ページ内に「自社調査し作成しています」と注記されています。
               </p>
             </div>
+            <h3 className="text-lg font-bold mb-3">公式ページの「お客様の声」（業者の掲載・原文）</h3>
+            <ul className="list-disc pl-5 space-y-2 text-[#4a5443] leading-relaxed text-sm mb-3">
+              <li>庭の木の伐採：「とてもスピーディーに対応して頂き、希望通りにスッキリして頂きました！」</li>
+              <li>空き地の草刈り：「他の業者と比べて格安で迅速にご対応して頂きました。」</li>
+              <li>防草シートと砂利敷き：「親切で丁寧でお薦めできます。」</li>
+            </ul>
+            <p className={note}>※ 出典：街角お庭相談所 公式ページ「お客様の声」（{UPDATED}確認）。地域・日付・評点の記載はありません。</p>
+            <h3 className="text-lg font-bold mt-8 mb-3">公式ページの事実から見た良い点・気になる点</h3>
+            <div className="grid md:grid-cols-2 gap-4 text-sm">
+              <div className="rounded-xl border border-[#d6e4d0] p-5">
+                <p className="font-bold mb-2">良い点</p>
+                <ul className="list-disc pl-5 space-y-1.5 text-[#4a5443] leading-relaxed">
+                  <li>剪定・草刈り・防草シート・砂利敷き・人工芝の単価が公式に載っている</li>
+                  <li>相談・現地調査・見積もりが無料で、見積もり後のキャンセルも無料</li>
+                  <li>不在でも庭を見て見積もりできる（よくある質問）</li>
+                  <li>請負賠償責任保険に加入と表示</li>
+                </ul>
+              </div>
+              <div className="rounded-xl border border-[#d6e4d0] p-5">
+                <p className="font-bold mb-2">気になる点</p>
+                <ul className="list-disc pl-5 space-y-1.5 text-[#4a5443] leading-relaxed">
+                  <li>対応エリアは東京都・神奈川県・千葉県・埼玉県の1都3県だけ</li>
+                  <li>伐採の単価が載っておらず、剪定の「1本3,000円〜」は税の表記がない</li>
+                  <li>支払方法と、実際に作業する事業者の名前が公式ページにない</li>
+                  <li>口コミは業者の掲載3件だけで、第三者の評価がまとまっていない</li>
+                </ul>
+              </div>
+            </div>
+            <p className={note}>※ 出典：街角お庭相談所 公式ページ（{UPDATED}確認）。同じ庭の手入れでも、全国対応や伐採の単価を載せているサービスがあります。<Link href="/agents/bassai-110ban/" className="text-[#2D7F3E] underline">伐採110番</Link>・<Link href="/agents/chikurin-rescue/" className="text-[#2D7F3E] underline">竹林レスキュー隊</Link>（竹の伐採）・<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>・<Link href="/agents/oniwa-110ban/" className="text-[#2D7F3E] underline">お庭110番</Link>の料金・対応もあわせて見られます。</p>
           </section>
 
           <section id="faq" className="scroll-mt-20 mb-14">
@@ -286,14 +319,15 @@ export default function MachikadoOniwaPage() {
             <h2 className="text-xl font-bold mb-3">出典（{UPDATED}確認）</h2>
             <ul className="text-sm text-[#4a5443] space-y-1.5 list-disc pl-5">
               <li>街角お庭相談所 公式ページ（料金・対応エリア・ご利用の流れ・よくある質問）：<a href={OFFICIAL_URL} target="_blank" rel="noopener nofollow" className="underline break-all">{OFFICIAL_URL}</a></li>
-              <li>街角相談所 総合サイト（サービス一覧・運営者表示）：<a href="https://machikado-sodan.com/" target="_blank" rel="noopener nofollow" className="underline">https://machikado-sodan.com/</a></li>
+              <li>街角相談所 利用規約（申込フォームのリンク先・提供会社名）：<a href={TERMS_URL} target="_blank" rel="noopener nofollow" className="underline break-all">{TERMS_URL}</a></li>
+              <li>街角相談所 運営者情報（代表者・所在地）：<a href={OPERATOR_URL} target="_blank" rel="noopener nofollow" className="underline break-all">{OPERATOR_URL}</a></li>
             </ul>
           </section>
 
           <section id="summary" className="scroll-mt-20">
             <h2 className={h2}>まとめ</h2>
             <p className={p}>
-              街角お庭相談所は、剪定・伐採・草刈りから防草シート・砂利敷き・人工芝までを、東京都・神奈川県・千葉県・埼玉県で受け付けるサービスです。剪定1本3,000円〜、草刈りは税抜355円/㎡〜と単価が公式に載っており、相談・現地調査・見積もりは無料です。運営会社は公式ページで確認できないため、電話で確かめ、撤去・処分費を含めた総額の見積もりを見てから依頼してください。
+              街角お庭相談所は、剪定・伐採・草刈りから防草シート・砂利敷き・人工芝までを、東京都・神奈川県・千葉県・埼玉県で受け付けるサービスです。剪定1本3,000円〜、草刈りは税抜355円/㎡〜と単価が公式に載っており、相談・現地調査・見積もりは無料です。運営会社は、申込フォームの利用規約と運営者情報にあるトラベルブック株式会社です。作業する事業者名を電話で確かめ、撤去・処分費を含めた総額の見積もりを見てから依頼してください。
             </p>
             <div className="rounded-2xl bg-[#2D7F3E] text-white p-6 text-center mt-2">
               <p className="font-bold text-lg mb-2">街角お庭相談所の料金・対応エリアを確認する</p>
