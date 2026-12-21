@@ -183,6 +183,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/kinshibai-sentei/", label: "キンシバイの剪定", desc: "花後の7月に軽く整える" },
     {
       href: "/ikegaki-karikomi/",
       label: "生垣の刈り込みの基礎知識",

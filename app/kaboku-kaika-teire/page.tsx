@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/kinshibai-sentei/", label: "キンシバイの剪定", desc: "強剪定で花つきが悪くなる花木" },
     { href: "/azalea-sodatekata/", label: "アザレアの育て方", desc: "花後の切り戻しと植え替え" },
     { href: "/hitotsubatago-sodatekata/", label: "ヒトツバタゴ（なんじゃもんじゃ）の育て方", desc: "花芽は7月ごろ枝先にできる" },
     { href: "/mokuren-sentei/", label: "木蓮の剪定", desc: "花芽が枝先につく花木" },

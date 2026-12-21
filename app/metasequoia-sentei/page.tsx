@@ -209,6 +209,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/himarayasugi-sentei/", label: "ヒマラヤスギの剪定", desc: "生長が速い円錐形の針葉樹" },
     { href: "/conifer-teire/", label: "コニファーの手入れ", desc: "同じ円錐形の針葉樹" },
     { href: "/sentei-towa/", label: "剪定とは", desc: "透かし・切り詰め・切り返しの違い" },
     { href: "/sentei-jiki/", label: "庭木の剪定時期の基本", desc: "落葉樹と常緑樹の時期の違い" },

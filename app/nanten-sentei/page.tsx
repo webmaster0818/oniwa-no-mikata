@@ -153,6 +153,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/hiiragi-nanten-sentei/", label: "ヒイラギナンテンの剪定", desc: "古い幹を地際から切って更新" },
     { href: "/manryo-sentei/", label: "万両（マンリョウ）の剪定", desc: "同じく赤い実を楽しむ低木" },
     {
       href: "/senryo-sentei/",
