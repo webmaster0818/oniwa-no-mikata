@@ -184,6 +184,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/lamium-sodatekata/", label: "ラミウムの育て方", desc: "半日陰を覆う斑入りの多年草" },
     { href: "/groundcover-erabikata/", label: "グランドカバープランツの選び方", desc: "場所に合う地被植物の考え方" },
     { href: "/bousou-sheet/", label: "防草シート", desc: "植物を使わない雑草対策" },
     { href: "/zasso-taisaku/", label: "雑草対策", desc: "庭の雑草対策の方法を比較" },

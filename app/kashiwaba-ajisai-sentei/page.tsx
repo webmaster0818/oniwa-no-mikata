@@ -104,6 +104,7 @@ const data: KnowArticleData = {
     { q: "冬に切ってしまったカシワバアジサイは咲きますか？", a: "切った枝の花は望めません。花芽は秋にはできているためです。残した枝に丸い花芽があれば、その枝には花が期待できます。" },
   ],
   related: [
+    { href: "/viburnum-snowball-sentei/", label: "ビバーナム・スノーボールの剪定", desc: "花の直後に切り、古い幹を更新する" },
     { href: "/ajisai-sentei-kanri/", label: "アジサイの剪定と管理", desc: "種類による花芽の付き方の違い" },
     { href: "/akiiro-ajisai/", label: "秋色アジサイとは", desc: "花を秋まで残す場合の切り方" },
     { href: "/oodemari-sentei/", label: "オオデマリの剪定", desc: "花の直後に切る落葉低木" },

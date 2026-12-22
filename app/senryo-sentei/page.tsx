@@ -197,6 +197,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/skimmia-sodatekata/", label: "スキミアの育て方", desc: "日陰で育つ常緑低木" },
     { href: "/manryo-sentei/", label: "万両（マンリョウ）の剪定", desc: "4〜5月に葉のない部分で切り戻す" },
     {
       href: "/nanten-sentei/",

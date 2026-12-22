@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/skimmia-sodatekata/", label: "スキミアの育て方", desc: "日陰で育つ常緑低木" },
     { href: "/kuromoji-sodatekata/", label: "クロモジの育て方", desc: "林の中でも育つ香りの低木" },
     { href: "/tamaryu-uekata/", label: "タマリュウの植え方", desc: "時期・1㎡当たりの本数・手順" },
     { href: "/yatsude-sentei/", label: "ヤツデの剪定", desc: "日陰を好む常緑低木" },

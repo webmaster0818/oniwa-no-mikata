@@ -106,6 +106,7 @@ const data: KnowArticleData = {
     { q: "コデマリの植え替え・移植はいつですか？", a: "世田谷区の特性表では、2月中旬〜3月と11月〜12月中旬です。移植のしやすさは「◎（移植がしやすく活着がよい）」とされています。" },
   ],
   related: [
+    { href: "/viburnum-snowball-sentei/", label: "ビバーナム・スノーボールの剪定", desc: "花の直後に切り、古い幹を更新する" },
     { href: "/kinshibai-sentei/", label: "キンシバイの剪定", desc: "花後の7月に軽く整える花木" },
     { href: "/yukiyanagi-sentei/", label: "ユキヤナギの剪定", desc: "似た姿の春の花木" },
     { href: "/oodemari-sentei/", label: "オオデマリの剪定", desc: "名前の似たスイカズラ科の花木" },

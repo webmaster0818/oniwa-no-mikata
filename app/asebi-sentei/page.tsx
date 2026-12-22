@@ -186,6 +186,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/calluna-sodatekata/", label: "カルーナの育て方", desc: "酸性土を好むツツジ科の低木" },
     { href: "/yatsude-sentei/", label: "ヤツデの剪定", desc: "日陰に強い常緑低木" },
     {
       href: "/shimotsuke-sentei/",

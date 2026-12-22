@@ -201,6 +201,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/lamium-sodatekata/", label: "ラミウムの育て方", desc: "半日陰を覆う斑入りの多年草" },
     { href: "/groundcover-erabikata/", label: "グランドカバーの選び方", desc: "日当たりと踏まれ方で選ぶ基本" },
     { href: "/hikage-niwa-shokusai/", label: "日陰の庭の植栽", desc: "日の当たらない場所の植物選び" },
     { href: "/wafu-niwa-teire/", label: "和風の庭の手入れ", desc: "庭石・下草・庭木の管理" },

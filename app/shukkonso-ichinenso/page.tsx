@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/pampasgrass-sodatekata/", label: "パンパスグラスの育て方", desc: "株の間隔・刈り戻し・種の管理" },
     {
       href: "/kadan-tsuchizukuri/",
       label: "花壇の土づくりの基本",

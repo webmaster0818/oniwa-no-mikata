@@ -105,6 +105,7 @@ const data: KnowArticleData = {
     { q: "オオデマリとコデマリは同じ仲間ですか？", a: "違います。世田谷区の特性表では、オオデマリはスイカズラ科、コデマリはバラ科です。" },
   ],
   related: [
+    { href: "/viburnum-snowball-sentei/", label: "ビバーナム・スノーボールの剪定", desc: "花の直後に切り、古い幹を更新する" },
     { href: "/kodemari-sentei/", label: "コデマリの剪定", desc: "名前の似たバラ科の花木" },
     { href: "/ajisai-sentei-kanri/", label: "アジサイの剪定と管理", desc: "花の形が似た低木" },
     { href: "/kaboku-kaika-teire/", label: "花木の開花を良くする手入れ", desc: "花が咲かない原因と剪定" },

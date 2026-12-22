@@ -174,6 +174,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/skimmia-sodatekata/", label: "スキミアの育て方", desc: "日陰で育つ常緑低木" },
     { href: "/hikage-niwa-shokusai/", label: "日陰の庭の植栽", desc: "日の当たりにくい場所の木" },
     { href: "/sentei-towa/", label: "剪定とは", desc: "透かし・切り詰め・切り返しの違い" },
     { href: "/sentei-jiki/", label: "庭木の剪定時期の基本", desc: "落葉樹と常緑樹の時期の違い" },
