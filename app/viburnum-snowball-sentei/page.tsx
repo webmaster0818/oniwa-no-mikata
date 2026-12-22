@@ -57,6 +57,7 @@ const data: KnowArticleData = {
   lead: (<>
     <p className="mb-4">ビバーナム・スノーボールの剪定は、<Hl>花が終わった直後</Hl>に行います。クレムソン大学の資料は、ビバーナム類の花を残すには、花の直後まで剪定を待つよう案内しています（出典：<a href={CLEMSON} className={A} target="_blank" rel="noopener noreferrer">Clemson Cooperative Extension HGIC 1075「Viburnum」</a>、2026年12月23日確認）。</p>
     <p className="mb-4">大きさを抑える<Hl>間引き</Hl>と、伸びすぎた株の<Hl>更新</Hl>は、同じ資料で<Hl>早春</Hl>が適期とされています。早春に切った枝は、その春の花が減ることを見込んでおきます。スノーボールは高さ約3〜3.7m、幅約3.7〜4.6mになる木です（出典：<a href={NCSU} className={A} target="_blank" rel="noopener noreferrer">NC State Extension Plant Toolbox「Viburnum opulus 'Roseum'」</a>、2026年12月23日確認）。</p>
+    <p className="mb-4">ここでいう「早春」や花の時期は、米国南東部のサウスカロライナ州とノースカロライナ州の暦によるものです。日本でこの品種の剪定時期を示した資料は確認していません。月で判断せず、お住まいの地域で<Hl>花が終わった時点</Hl>と<Hl>芽が動く前</Hl>を目安にしてください。</p>
   </>),
   conclusionTitle: "花を優先するか、大きさを優先するかで時期を選びます。",
   conclusionBody: (<><p className="mt-4">目的ごとに、時期と切り方をまとめました。</p><>{table(["目的", "時期", "切り方", "花への影響"], [["花を残して整える", "花の直後", "飛び出した枝を分かれ目で切る", "少ない"], ["高さと幅を抑える", "早春", "枝を選んで付け根から間引く", "切った枝の花は減る"], ["大きくなりすぎた株の更新", "早春", "古い幹を中心に、強めに切り戻す", "その年の花は減る"], ["毎年の手入れ", "定期的に", "古い幹と弱い幹を株元から取り除く", "少ない"]])}<p className="text-xs mt-2 text-gray-600">出典：<a href={CLEMSON} className={A} target="_blank" rel="noopener noreferrer">Clemson HGIC 1075</a>（ビバーナム類全般の記載）、<a href={NCSU2} className={A} target="_blank" rel="noopener noreferrer">NC State Extension「Viburnum opulus」</a>（最も古い幹を切って更新）（2026年12月23日確認）。「花への影響」は、資料の記載をもとに当サイトで整理しました。</p></></>),

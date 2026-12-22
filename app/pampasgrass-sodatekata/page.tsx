@@ -5,11 +5,14 @@ import KnowArticle, { Hl, SITE, type KnowArticleData } from "../components/KnowA
 const PATH = "/pampasgrass-sodatekata/";
 const A = "text-[#2D7F3E] underline";
 const NCSU = "https://plants.ces.ncsu.edu/plants/cortaderia-selloana/";
+const ENV2 = "https://www.env.go.jp/nature/intro/2outline/list/list_plants.xlsx";
+const ENVG = "https://www.env.go.jp/nature/intro/2outline/list/gaiyou_v2.pdf";
+const ENVT = "https://www.env.go.jp/nature/intro/2outline/list.html";
 const CLEMSON = "https://hgic.clemson.edu/factsheet/ornamental-grasses-and-grass-like-plants/";
 
 export const metadata: Metadata = {
   title: { absolute: "パンパスグラスの育て方｜株の間隔は約3m。早春に刈り戻し、種で広がる前に穂を切る｜お庭のミカタ" },
-  description: "パンパスグラスの育て方を、米国ノースカロライナ州立大学とクレムソン大学の普及資料をもとに解説します。必要な広さ、日当たり、水と肥料、早春の刈り戻し、株分け、鋭い葉と種の飛散への注意を説明します。",
+  description: "パンパスグラスの育て方を、米国ノースカロライナ州立大学とクレムソン大学の普及資料をもとに解説します。環境省の外来種リストでの区分（防除検討外来種）、必要な広さ、日当たり、水と肥料、早春の刈り戻し、株分け、鋭い葉と種の飛散への注意を説明します。",
   alternates: { canonical: `${SITE}${PATH}` },
   openGraph: {
     title: "パンパスグラスの育て方",
@@ -54,17 +57,18 @@ const data: KnowArticleData = {
   ldDescription: "パンパスグラスは高さ1.8〜3.7mになる大型の多年草です。植える前に約3mの間隔を確保できるかを確かめます。",
   lead: (<>
     <p className="mb-4">パンパスグラスは、<Hl>高さ約1.8〜3.7m</Hl>になるイネ科の多年草です。日なたと水はけのよい土があれば育ちますが、ノースカロライナ州立大学は株の間隔を<Hl>約3m</Hl>としています。植える前に、広さを確保できるかを確かめます（出典：<a href={NCSU} className={A} target="_blank" rel="noopener noreferrer">NC State Extension Plant Toolbox「Cortaderia selloana」</a>、2026年12月23日確認）。</p>
-    <p className="mb-4">手入れの中心は、<Hl>新芽が動く前の晩冬〜早春の刈り戻し</Hl>です。一方で、クレムソン大学は、種でよく増えて自然環境へ逃げ出すおそれがあるため、<Hl>庭への植栽を勧めない植物</Hl>に挙げています（出典：<a href={CLEMSON} className={A} target="_blank" rel="noopener noreferrer">Clemson Cooperative Extension HGIC 1178</a>、2026年12月23日確認）。米国での評価ですが、日本の庭でも種を飛ばさない管理が求められます。</p>
+    <p className="mb-4">手入れの中心は、<Hl>新芽が動く前の晩冬〜早春の刈り戻し</Hl>です。一方で、クレムソン大学は、種でよく増えて自然環境へ逃げ出すおそれがあるため、<Hl>庭への植栽を勧めない植物</Hl>に挙げています（出典：<a href={CLEMSON} className={A} target="_blank" rel="noopener noreferrer">Clemson Cooperative Extension HGIC 1178</a>、2026年12月23日確認）。</p>
+    <p className="mb-4">日本では、環境省の外来種リスト第2版（2026年9月11日）に「シロガネヨシ（パンパスグラス）」の名で載っており、区分は<Hl>防除検討外来種</Hl>です。風で種が散って巨大な株を作ることから、<Hl>生物多様性の保全上重要な地域に侵入するおそれのある場所には持ち込まない</Hl>よう求められています（出典：<a href={ENV2} className={A} target="_blank" rel="noopener noreferrer">環境省ホームページ 外来種リスト第2版＜植物＞（Excel）</a>、2026年12月23日確認）。栽培中の株は防除の対象ではありませんが、敷地の外へ逃がさないよう十分な注意が必要です（出典：<a href={ENVG} className={A} target="_blank" rel="noopener noreferrer">環境省ホームページ リスト作成の基本方針（PDF）</a>、2026年12月23日確認）。</p>
   </>),
   conclusionTitle: "広さと種の管理に見合うかを確かめてから植えます。",
-  conclusionBody: (<><p className="mt-4">1年の作業と、植える前に確認する条件をまとめました。</p><>{table(["項目", "内容", "資料"], [["植え付け", "春（暖かい時期に育つグラス類の適期）", "クレムソン大学"], ["日当たり・土", "日なた。水はけがよければ土質の幅は広い", "ノースカロライナ州立大学"], ["水と肥料", "生育期には水と肥料を十分に必要とする", "ノースカロライナ州立大学"], ["花穂", "夏の終わり〜秋。冬まで残る", "ノースカロライナ州立大学"], ["刈り戻し", "晩冬〜早春、新芽が伸びる前に地際から10cm前後", "クレムソン大学"], ["株分け", "3〜4年ごと、早春", "クレムソン大学"]])}<p className="text-xs mt-2 text-gray-600">出典：<a href={NCSU} className={A} target="_blank" rel="noopener noreferrer">NC State Extension Plant Toolbox</a>、<a href={CLEMSON} className={A} target="_blank" rel="noopener noreferrer">Clemson HGIC 1178</a>（2026年12月23日確認）。クレムソン大学の植え付け・刈り戻し・株分けは、観賞用グラス全般に対する記載です。刈り戻しの高さは「数インチ」を当サイトで換算しました。</p></></>),
+  conclusionBody: (<><p className="mt-4">1年の作業と、植える前に確認する条件をまとめました。作業の時期は米国の大学が自州の気候に合わせて示したもので、日本での適期を示す資料は確認していません。環境省のリストには、東北と北海道で露地のまま冬を越した記録がないと記載されています。</p><>{table(["項目", "内容", "資料"], [["植え付け", "春（暖かい時期に育つグラス類の適期）", "クレムソン大学"], ["日当たり・土", "日なた。水はけがよければ土質の幅は広い", "ノースカロライナ州立大学"], ["水と肥料", "生育期には水と肥料を十分に必要とする", "ノースカロライナ州立大学"], ["花穂", "夏の終わり〜秋。冬まで残る", "ノースカロライナ州立大学"], ["刈り戻し", "晩冬〜早春、新芽が伸びる前に地際から10cm前後", "クレムソン大学"], ["株分け", "3〜4年ごと、早春", "クレムソン大学"]])}<p className="text-xs mt-2 text-gray-600">出典：<a href={NCSU} className={A} target="_blank" rel="noopener noreferrer">NC State Extension Plant Toolbox</a>、<a href={CLEMSON} className={A} target="_blank" rel="noopener noreferrer">Clemson HGIC 1178</a>（2026年12月23日確認）。クレムソン大学の植え付け・刈り戻し・株分けは、観賞用グラス全般に対する記載です。刈り戻しの高さは「数インチ」を当サイトで換算しました。</p></></>),
   basicsHeading: "パンパスグラスの性質",
   basicsIntro: (<><p>南アメリカ原産で、学名は Cortaderia selloana です。葉が弓なりに垂れた大きな株になり、銀白色の羽のような穂を立てます。</p></>),
   basicsLabel: "性質",
   basics: [
     { title: "穂は雌株のほうが見栄えがする", desc: "ノースカロライナ州立大学は、雌株の穂が雄株より目立つとしています。切り花やドライフラワーにも使えます。" },
     { title: "葉の縁が鋭い", desc: "細かいのこぎり状の縁をもち、触れると手を切ります。通路や玄関のそばには向きません。" },
-    { title: "乾燥と潮風に強い", desc: "根づいた株は乾燥に耐え、塩分にも強いため、海岸に近い庭でも育ちます。" },
+    { title: "乾燥と潮風に強い", desc: "根づいた株は乾燥にも塩分にも耐えます。ただし、環境省のリストは特に問題となる環境に海岸の砂丘を挙げているため、海の近くの庭には植えないようにします。" },
     { title: "小型の品種がある", desc: "「プミラ（Pumila）」は高さ約1.2〜1.8mです。広さが足りない庭では、小型の品種を選びます。" },
   ],
   stepsHeading: "早春にパンパスグラスを刈り戻す手順",
@@ -79,7 +83,7 @@ const data: KnowArticleData = {
   ngHeading: "パンパスグラスを植えて後悔しやすい点",
   ngs: [
     { title: "狭い庭に標準サイズを植えること", desc: "株の幅は約1.2〜2mになります。境界の近くでは葉が隣の敷地へはみ出すため、間隔を確保できない場所には植えません。" },
-    { title: "穂を冬の間そのままにすること", desc: "種で広がるおそれがあります。観賞が終わった穂は、種が飛ぶ前に切り取り、袋に入れて処分します。" },
+    { title: "穂を冬の間そのままにすること", desc: "種で広がるおそれがあります。環境省のリストも、風で種が散って分布を広げるとしています。穂は種が飛ぶ前に切り取り、袋に入れて処分します。" },
     { title: "株分けを先延ばしにすること", desc: "分けないまま育つと、中心部が薄くなったり枯れたりします。大きくなった株は掘り上げが非常に難しくなります。" },
   ],
   proHeading: "撤去したいとき・別の植物に替えたいとき",
@@ -91,6 +95,9 @@ const data: KnowArticleData = {
       <ul className="list-disc pl-5 space-y-1">
         <li><a href={NCSU} className={A} target="_blank" rel="noopener noreferrer">ノースカロライナ州立大学（NC State Extension）Plant Toolbox 「Cortaderia selloana」</a></li>
         <li><a href={CLEMSON} className={A} target="_blank" rel="noopener noreferrer">クレムソン大学 普及機関 HGIC 1178「Ornamental Grasses and Grass-Like Plants」（2017年8月27日改訂）</a></li>
+        <li><a href={ENV2} className={A} target="_blank" rel="noopener noreferrer">環境省ホームページ「我が国の生態系等に被害を及ぼすおそれのある外来種リスト（第2版）＜植物＞」（2026年9月11日。当サイトで該当の行を要約）</a></li>
+        <li><a href={ENVG} className={A} target="_blank" rel="noopener noreferrer">環境省ホームページ「外来種リスト 作成の基本方針」（2026年9月）</a></li>
+        <li><a href={ENVT} className={A} target="_blank" rel="noopener noreferrer">環境省ホームページ「特定外来生物等一覧」</a></li>
       </ul>
     </div>,
   ],
@@ -100,7 +107,7 @@ const data: KnowArticleData = {
   faqs: [
     { q: "パンパスグラスはいつ刈り込みますか？", a: "晩冬から早春の、新芽が伸び出す前です。地際から10cm前後の高さで切りそろえます。" },
     { q: "パンパスグラスは鉢植えで育てられますか？", a: "標準的な株は高さ約1.8〜3.7mになるため、鉢では管理が難しくなります。育てる場合は、高さ約1.2〜1.8mの小型品種から検討します。" },
-    { q: "パンパスグラスは庭に植えてはいけませんか？", a: "クレムソン大学は、種で広がるため米国の庭には勧めない植物に挙げています。日本で育てる場合も、種が飛ぶ前に穂を切るなど、敷地の外へ広げない管理が必要です。" },
+    { q: "パンパスグラスは庭に植えてはいけませんか？", a: "環境省の特定外来生物の一覧には載っておらず、栽培を一律に禁じられた植物ではありません。ただし、環境省の外来種リスト第2版では「防除検討外来種」とされ、生物多様性の保全上重要な地域に侵入するおそれのある場所には持ち込まないよう求められています。海岸の砂丘、川岸、草原の近くでは植えることを避け、ほかの場所でも種が飛ぶ前に穂を切ります。" },
     { q: "パンパスグラスの株分けはいつ行いますか？", a: "新芽が伸びる直前の早春です。クレムソン大学は、グラス類全般の目安を3〜4年ごととしています。" },
   ],
   related: [

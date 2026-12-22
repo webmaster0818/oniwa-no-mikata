@@ -55,6 +55,7 @@ const data: KnowArticleData = {
   lead: (<>
     <p className="mb-4">スキミアは、<Hl>日陰〜半日陰</Hl>で育てる常緑低木です。ノースカロライナ州立大学の資料は、強い日なたでは葉が焼けるとし、<Hl>朝日が当たり、その後は木もれ日になる場所</Hl>を勧めています（出典：<a href={NCSU} className={A} target="_blank" rel="noopener noreferrer">NC State Extension Plant Toolbox「Skimmia japonica」</a>、2026年12月23日確認）。</p>
     <p className="mb-4">赤い実がつくのは雌株だけです。同じ資料は、実つきをよくするために<Hl>雌株6本に対して雄株1本</Hl>の割合を勧めています。<Hl>実には毒があり、食べられません</Hl>。小さな子どもがいる家庭では、花を楽しむ雄株を選ぶ方法もあります。</p>
+    <p className="mb-4">このページの日当たり、土、寒さによる葉焼けの記載は、米国東部にある2つの大学が現地の気候をもとにまとめた内容です。日本の庭での栽培資料は確認できていないため、夏の日差しが強い地域では、記載より日陰寄りの場所から試すことをご検討ください。</p>
   </>),
   conclusionTitle: "夏の直射日光を避け、湿り気があって水はけのよい土に植えます。",
   conclusionBody: (<><p className="mt-4">2つの大学の資料から、栽培の条件をまとめました。</p><>{table(["項目", "条件", "資料"], [["日当たり", "半日陰〜日陰", "両大学"], ["土の酸度", "pH5.0〜7.4に耐える（酸性〜中性）", "コーネル大学"], ["土の質", "有機物が多く、水はけのよい土", "ノースカロライナ州立大学"], ["水分", "湿り気を保つ。一時的な乾燥には耐える", "コーネル大学"], ["高さ", "約60〜90cm／約60〜210cm", "コーネル大学／ノースカロライナ州立大学"], ["増やし方", "挿し木", "ノースカロライナ州立大学"], ["花と実", "花は春、実は秋に赤くなり冬まで残る", "ノースカロライナ州立大学"]])}<p className="text-xs mt-2 text-gray-600">出典：<a href={CORNELL} className={A} target="_blank" rel="noopener noreferrer">コーネル大学 Woody Plants Database</a>、<a href={NCSU} className={A} target="_blank" rel="noopener noreferrer">NC State Extension Plant Toolbox</a>（2026年12月23日確認）。高さはフィートの記載を当サイトで換算しました。</p></></>),
