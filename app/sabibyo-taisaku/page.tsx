@@ -171,6 +171,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/kaizukaibuki-sentei/", label: "カイヅカイブキの剪定", desc: "強く切らずに芽摘みで保つ針葉樹" },
     { href: "/niwaki-byogaichu/", label: "庭木の病害虫対策の基本", desc: "異変のサインの見つけ方" },
     { href: "/shibafu-byoki/", label: "芝生の病気", desc: "芝に出る病気の見分け方" },
     { href: "/boke-sodatekata/", label: "ボケの育て方", desc: "赤星病が出やすい花木" },

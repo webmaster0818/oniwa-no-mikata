@@ -158,6 +158,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/kaizukaibuki-sentei/", label: "カイヅカイブキの剪定", desc: "強く切らずに芽摘みで保つ針葉樹" },
     { href: "/kouyamaki-sentei/", label: "コウヤマキの剪定", desc: "自然に円錐形に整う針葉樹" },
     { href: "/ichii-sentei/", label: "イチイ（オンコ）の剪定", desc: "針葉樹の剪定時期" },
     {

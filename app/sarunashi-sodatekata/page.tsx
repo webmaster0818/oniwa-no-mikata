@@ -105,6 +105,7 @@ const data: KnowArticleData = {
     { q: "サルナシとコクワは同じ植物ですか？", a: "同じです。北海道立総合研究機構 林業試験場は「サルナシ（コクワ）」と表記しています。" },
   ],
   related: [
+    { href: "/kiwi-sentei/", label: "キウイの剪定", desc: "実がなった部分の先で切る冬の剪定" },
     { href: "/kaju-niwaki-teire/", label: "庭の果樹の手入れの基本", desc: "実がならないときの見方" },
     { href: "/tsuru-shokubutsu-kanri/", label: "ツル植物の管理の基本", desc: "誘引と繁茂への対策" },
     { href: "/tsurusei-fence-katsuyo/", label: "つる性植物のフェンス活用", desc: "植物の選び方と誘引" },

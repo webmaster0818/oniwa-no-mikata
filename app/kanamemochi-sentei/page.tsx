@@ -194,6 +194,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/gekkeiju-sentei/", label: "月桂樹の剪定", desc: "刈り込みに強い常緑樹" },
     {
       href: "/sharinbai-sentei/",
       label: "シャリンバイの剪定",

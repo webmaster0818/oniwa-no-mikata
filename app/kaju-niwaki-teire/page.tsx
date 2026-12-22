@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/kiwi-sentei/", label: "キウイの剪定", desc: "実がなった部分の先で切る冬の剪定" },
     { href: "/lemon-sodatekata/", label: "レモンの木の育て方", desc: "植え付け・寒さ対策・剪定" },
     { href: "/ume-mi-naranai/", label: "梅の実がならない原因", desc: "自家不和合性と受粉樹" },
     {

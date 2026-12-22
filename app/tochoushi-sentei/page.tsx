@@ -179,6 +179,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/kiwi-sentei/", label: "キウイの剪定", desc: "実がなった部分の先で切る冬の剪定" },
     { href: "/imieda/", label: "忌み枝とは", desc: "剪定で取り除く不要枝9種類" },
     { href: "/hikobae-dobukieda/", label: "胴吹き枝・ひこばえとは", desc: "出る理由と切り方" },
     { href: "/sentei-towa/", label: "剪定とは", desc: "透かし・切り詰め・切り返しの違い" },

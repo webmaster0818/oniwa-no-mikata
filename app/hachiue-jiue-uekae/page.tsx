@@ -163,6 +163,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/botan-sentei/", label: "牡丹の剪定", desc: "花後の摘み取りと冬の剪定" },
     { href: "/azalea-sodatekata/", label: "アザレアの育て方", desc: "鉢植えの植え替えと用土" },
     { href: "/negusare/", label: "根腐れの原因と対処", desc: "鉢の植え替えと庭木の水はけ" },
     { href: "/ajisai-uekae/", label: "アジサイの植え替え", desc: "時期・頻度・土の配合" },

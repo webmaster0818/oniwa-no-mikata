@@ -157,6 +157,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/gekkeiju-sentei/", label: "月桂樹の剪定", desc: "刈り込みに強い常緑樹" },
     { href: "/imieda/", label: "忌み枝とは", desc: "ほかの不要枝との違い" },
     {
       href: "/sakura-sentei/",

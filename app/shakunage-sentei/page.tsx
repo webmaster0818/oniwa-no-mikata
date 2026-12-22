@@ -188,6 +188,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/botan-sentei/", label: "牡丹の剪定", desc: "花後の摘み取りと冬の剪定" },
     { href: "/shirakinubyo/", label: "白絹病とは", desc: "株元に白い糸が出て枯れる土の病気" },
     {
       href: "/asebi-sentei/",

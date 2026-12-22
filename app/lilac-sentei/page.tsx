@@ -197,6 +197,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/smoketree-sentei/", label: "スモークツリーの剪定", desc: "落葉期に枝を整理する花木" },
     {
       href: "/kaboku-kaika-teire/",
       label: "花木の開花を良くする手入れ",
