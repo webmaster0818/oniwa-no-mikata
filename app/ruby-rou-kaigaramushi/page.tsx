@@ -173,6 +173,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/mochinoki-sentei/", label: "モチノキの剪定", desc: "6〜7月と11月の年2回" },
     { href: "/kaigaramushi-aburamushi/", label: "カイガラムシ・アブラムシ等の見分け方", desc: "庭木につく虫のサイン" },
     { href: "/susubyo/", label: "すす病", desc: "葉や枝が黒くなる原因と対処" },
     { href: "/kuchinashi-sentei/", label: "クチナシの剪定", desc: "ルビーロウムシが付く木の手入れ" },

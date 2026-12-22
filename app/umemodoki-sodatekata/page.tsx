@@ -179,6 +179,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/nishikigi-sentei/", label: "ニシキギの剪定", desc: "紅葉の後に飛び枝を整理する" },
     { href: "/sentei-jiki/", label: "庭木の剪定時期の基本", desc: "落葉樹と常緑樹の時期の違い" },
     { href: "/sentei-towa/", label: "剪定とは", desc: "枝抜き・切り詰め・切り返しの違い" },
     { href: "/ume-sentei/", label: "梅（ウメ）の剪定", desc: "名前の似たバラ科の木" },

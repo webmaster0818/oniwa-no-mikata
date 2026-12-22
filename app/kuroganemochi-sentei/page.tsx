@@ -178,6 +178,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/mochinoki-sentei/", label: "モチノキの剪定", desc: "6〜7月と11月の年2回" },
     { href: "/kusunoki-sentei/", label: "クスノキの剪定", desc: "芦屋市の常緑樹剪定" },
     { href: "/susubyo/", label: "すす病", desc: "葉や枝が黒くなる" },
     { href: "/symboltree-teire/", label: "シンボルツリーの手入れ", desc: "庭の主木の管理" },

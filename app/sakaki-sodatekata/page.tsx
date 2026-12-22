@@ -196,6 +196,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/kuromoji-sodatekata/", label: "クロモジの育て方", desc: "林の中でも育つ香りの低木" },
     { href: "/hisakaki-sentei/", label: "ヒサカキの剪定", desc: "萌芽力が強い同じ科の常緑樹" },
     { href: "/mokkoku-sentei/", label: "モッコクの剪定", desc: "6月と10月が目安の常緑樹" },
     { href: "/sashiki-yarikata/", label: "挿し木のやり方", desc: "用土と挿した後の管理" },

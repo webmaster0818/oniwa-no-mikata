@@ -192,6 +192,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/kashiwaba-ajisai-sentei/", label: "カシワバアジサイの剪定", desc: "花後の7月中に3枚目の葉の上で切る" },
     { href: "/akiiro-ajisai/", label: "秋色アジサイとは", desc: "秋に色が変わる仕組み" },
     { href: "/ajisai-sentei-kanri/", label: "アジサイの剪定と管理", desc: "花後の切り方と花芽" },
     { href: "/ajisai-byoki/", label: "アジサイの病気", desc: "葉化病と葉の斑点" },

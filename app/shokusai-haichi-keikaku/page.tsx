@@ -158,6 +158,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/niwaki-uetsuke/", label: "庭木の植え付け", desc: "月別の適期表と植え方の手順" },
     {
       href: "/hikage-niwa-shokusai/",
       label: "北向き・日陰の庭の植栽の考え方",

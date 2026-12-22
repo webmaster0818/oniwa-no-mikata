@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/kashiwaba-ajisai-sentei/", label: "カシワバアジサイの剪定", desc: "花後の7月中に3枚目の葉の上で切る" },
     { href: "/oodemari-sentei/", label: "オオデマリの剪定", desc: "花後の6〜7月に切る" },
     { href: "/akiiro-ajisai/", label: "秋色アジサイとは", desc: "花を秋まで残す場合の切り方" },
     { href: "/ajisai-uekae/", label: "アジサイの植え替え", desc: "時期・頻度・土の配合" },

@@ -111,6 +111,7 @@ const data: KnowArticleData = {
     { q: "コシアブラは挿し木で増やせますか？", a: "群馬県の試験では、挿し木で根の出た苗は得られませんでした。試験では接ぎ木や取り木が検討されています。" },
   ],
   related: [
+    { href: "/kuromoji-sodatekata/", label: "クロモジの育て方", desc: "林の中でも育つ香りの低木" },
     { href: "/taranoki-sentei/", label: "タラノキの剪定", desc: "同じウコギ科の山菜の木" },
     { href: "/sansho-sentei/", label: "山椒（サンショウ）の剪定", desc: "芽や葉を味わう木" },
     { href: "/kateisaien-niwaki/", label: "家庭菜園スペースと庭木の両立", desc: "日当たり・根の干渉の考え方" },

@@ -153,6 +153,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/niwaki-uetsuke/", label: "庭木の植え付け", desc: "月別の適期表と植え方の手順" },
     { href: "/negusare/", label: "根腐れの原因と対処", desc: "鉢の植え替えと庭木の水はけ" },
     {
       href: "/goldcrest-kareru/",

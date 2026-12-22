@@ -175,6 +175,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/nishikigi-sentei/", label: "ニシキギの剪定", desc: "紅葉の後に飛び枝を整理する" },
     { href: "/sentei-jiki/", label: "庭木の剪定時期の基本", desc: "常緑樹と落葉樹の違い" },
     { href: "/momiji-kaede-teire/", label: "モミジ・カエデの手入れ", desc: "紅葉を楽しむ木" },
     { href: "/fuyugakoi-yukigakoi/", label: "冬囲い・雪囲い", desc: "雪の多い地域の冬支度" },

@@ -177,6 +177,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/nishikigi-sentei/", label: "ニシキギの剪定", desc: "紅葉の後に飛び枝を整理する" },
     { href: "/momiji-kaede-teire/", label: "モミジ・カエデの手入れ", desc: "強剪定を避ける理由" },
     { href: "/toukaede-sodatekata/", label: "トウカエデの育て方", desc: "同じカエデの仲間" },
     { href: "/sentei-jiki/", label: "庭木の剪定時期の基本", desc: "樹種によって適期が違う理由" },

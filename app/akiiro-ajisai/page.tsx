@@ -200,6 +200,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/kashiwaba-ajisai-sentei/", label: "カシワバアジサイの剪定", desc: "花後の7月中に3枚目の葉の上で切る" },
     { href: "/ajisai-sentei-kanri/", label: "アジサイの剪定と管理", desc: "花後の切り方と年間の手入れ" },
     { href: "/ajisai-uekae/", label: "アジサイの植え替え", desc: "時期・頻度・土の配合" },
     { href: "/ajisai-byoki/", label: "アジサイの病気", desc: "花が緑のまま葉のようになる葉化病" },
