@@ -12,8 +12,8 @@ const PUBLISHED_ISO = "2026-06-10";
 // 2026-12-07：ダスキンに公式の未対応地域（13道県）を追記。
 // 2026-11-04：注意点のうち削除した口コミと同じ内容は公式で確かめたものだけ出典つきで残した（okina 判断12）。お庭マスターの対応エリアの記載を外した（判断2）。
 const UPDATED_ISO: Record<string, string> = {
-  "sentei-110ban": "2026-12-12",
-  "bassai-110ban": "2026-12-12",
+  "sentei-110ban": "2026-12-23",
+  "bassai-110ban": "2026-12-23",
   "kusakari-110ban": "2026-12-11",
   "kurashi-no-market": "2026-11-04",
   "duskin": "2026-12-07",
@@ -56,6 +56,7 @@ export default async function AgentPage({ params }: Props) {
   const aff = getAff(slug);
 
   const toc: [string, string][] = [
+    ...(a.reviewStatus ? [["review", `${a.name}の口コミ・評判`] as [string, string]] : []),
     ["about", `${a.name}のサービス概要`],
     ["service", "対応している作業の種類"],
     ["price", `${a.name}の料金体系と相場`],
@@ -150,6 +151,21 @@ export default async function AgentPage({ params }: Props) {
               ))}
             </ol>
           </nav>
+
+          {a.reviewStatus && (
+            <section id="review" className="scroll-mt-20 mb-14">
+              <h2 className="text-2xl md:text-3xl font-bold border-l-4 border-[#FF8C00] pl-4 mb-5">{a.name}の口コミ・評判</h2>
+              <p className="leading-loose mb-5 text-[#4a5443]">{a.reviewStatus.lead}</p>
+              <dl className="divide-y divide-[#e3eede] rounded-2xl border border-[#d6e4d0]">
+                {a.reviewStatus.rows.map((m) => (
+                  <div key={m.k} className="grid md:grid-cols-[10rem_1fr] gap-1 md:gap-4 p-4">
+                    <dt className="font-bold text-[#33402f]">{m.k}</dt>
+                    <dd className="text-sm leading-relaxed text-[#4a5443]">{m.v}{m.src && <span className="block text-xs text-[#6b7563] mt-1">出典：<a href={m.src.url} target="_blank" rel="nofollow noopener noreferrer" className="underline">{m.src.label}</a>（{m.src.checked}確認）</span>}</dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          )}
 
           <section id="about" className="scroll-mt-20 mb-14">
             <h2 className="text-2xl md:text-3xl font-bold border-l-4 border-[#FF8C00] pl-4 mb-5">{a.name}のサービス概要</h2>
@@ -250,6 +266,17 @@ export default async function AgentPage({ params }: Props) {
                   <li key={i} className="flex gap-3"><span className="text-[#FF8C00] font-bold">●</span><span>{m}</span></li>
                 ) : (
                   <li key={i} className="flex gap-3"><span className="text-[#FF8C00] font-bold">●</span><span>{m.text}<span className="block text-xs text-[#6b7563] mt-1">出典：<a href={m.src.url} target="_blank" rel="noopener noreferrer" className="underline">{m.src.label}</a>（{m.src.checked}確認）</span></span></li>
+                ))}
+              </ul>
+            </section>
+          )}
+
+          {a.relatedLinks && a.relatedLinks.length > 0 && (
+            <section id="related" className="mb-14">
+              <h2 className="text-2xl md:text-3xl font-bold border-l-4 border-[#FF8C00] pl-4 mb-5">{a.name}の関連記事</h2>
+              <ul className="space-y-3">
+                {a.relatedLinks.map((l) => (
+                  <li key={l.href}><Link href={l.href} className="text-[#2D7F3E] underline">{l.label}</Link></li>
                 ))}
               </ul>
             </section>
