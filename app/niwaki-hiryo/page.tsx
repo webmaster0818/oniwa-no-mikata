@@ -153,6 +153,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/bara-hiryo/", label: "バラの肥料と土", desc: "冬の元肥とpHの目安" },
     {
       href: "/kinkan-sentei/",
       label: "金柑（キンカン）の剪定",

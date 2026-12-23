@@ -162,6 +162,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/bara-hiryo/", label: "バラの肥料と土", desc: "冬の元肥とpHの目安" },
     {
       href: "/yofu-garden-kanri/",
       label: "洋風ガーデンの管理の基本",

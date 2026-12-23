@@ -224,6 +224,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/bara-sashiki/", label: "バラの挿し木", desc: "枝の選び方と発根後の育て方" },
     { href: "/sakura-sentei/", label: "桜（サクラ）の剪定", desc: "落葉期の枝抜きと切り口の保護" },
     { href: "/sakura-byoki/", label: "桜（サクラ）の病気", desc: "てんぐ巣病など7つの病気" },
     { href: "/sashiki-yarikata/", label: "挿し木のやり方", desc: "樹種ごとの挿し木のしやすさ" },

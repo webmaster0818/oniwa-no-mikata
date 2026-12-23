@@ -183,6 +183,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/minibara-sodatekata/", label: "ミニバラの育て方", desc: "置き場所・水やり・花後の切り戻し" },
     { href: "/niwaki-ha-shiroi/", label: "庭木の葉が白くなる原因", desc: "うどんこ病とハダニの見分け方" },
     { href: "/kinmokusei-gaichu/", label: "キンモクセイの害虫", desc: "キンモクセイに付く5種類の虫の被害" },
     { href: "/kaigaramushi-aburamushi/", label: "カイガラムシ・アブラムシ等の見分け方", desc: "庭木の汁を吸うほかの虫" },

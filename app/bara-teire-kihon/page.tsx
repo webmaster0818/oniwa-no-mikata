@@ -154,6 +154,8 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/bara-fuyugoshi/", label: "バラの冬越し", desc: "雪への備えと地域で異なる剪定時期" },
+    { href: "/bara-hachiue/", label: "バラの鉢植えと植え替え", desc: "時期・頻度・鉢の大きさ" },
     { href: "/hakiribachi/", label: "ハキリバチ", desc: "バラの葉を丸く切り取るハチ" },
     { href: "/bara-kokuseibyo/", label: "バラの黒星病", desc: "雨の多い時期に増える病気の対策" },
     { href: "/churenji-habachi/", label: "チュウレンジハバチ", desc: "群れで葉を食べるバラの害虫" },

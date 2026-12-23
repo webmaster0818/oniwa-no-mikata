@@ -202,6 +202,8 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/bara-fuyugoshi/", label: "バラの冬越し", desc: "雪への備えと地域で異なる剪定時期" },
+    { href: "/bara-sashiki/", label: "バラの挿し木", desc: "枝の選び方と発根後の育て方" },
     { href: "/bara-kokuseibyo/", label: "バラの黒星病", desc: "葉が黄色くなって落ちる病気" },
     {
       href: "/bara-teire-kihon/",

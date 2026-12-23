@@ -213,6 +213,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/bara-sashiki/", label: "バラの挿し木", desc: "枝の選び方と発根後の育て方" },
     { href: "/sakura-fuyashikata/", label: "桜の増やし方", desc: "種類ごとの接ぎ木とタネまき" },
     { href: "/hachiue-jiue-uekae/", label: "鉢植えから地植えへの植え替え", desc: "育った苗を庭に植えるとき" },
     { href: "/niwaki-ishoku/", label: "庭木の移植", desc: "木を別の場所に移すときの時期と手順" },

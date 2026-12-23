@@ -193,6 +193,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/bara-hachiue/", label: "バラの鉢植えと植え替え", desc: "時期・頻度・鉢の大きさ" },
     { href: "/niwaki-mizuyari/", label: "庭木の水やり", desc: "季節と時間帯ごとの考え方" },
     { href: "/niwaki-ha-shioreru/", label: "葉がしおれる・垂れ下がる", desc: "水切れと根の傷みの見分け方" },
     { href: "/niwa-mizuhake/", label: "庭の水はけ改善", desc: "水たまりの原因と排水の方法" },
