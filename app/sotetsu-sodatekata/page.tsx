@@ -190,6 +190,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/yashi-jiue/", label: "ヤシの木の地植え", desc: "種類ごとの寒さの目安と高さ" },
     { href: "/kaigaramushi-aburamushi/", label: "カイガラムシ・アブラムシの対策", desc: "庭木に付く虫の見分け方と取り方" },
     { href: "/fuyugakoi-yukigakoi/", label: "庭木の冬囲い・雪囲い", desc: "寒さと雪から守る方法" },
     { href: "/niwaki-ishoku/", label: "庭木の植え替え・移植", desc: "株を移す時期と準備" },

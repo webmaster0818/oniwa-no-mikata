@@ -161,6 +161,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/yashi-jiue/", label: "ヤシの木の地植え", desc: "種類ごとの寒さの目安と高さ" },
     { href: "/sotetsu-sodatekata/", label: "ソテツの育て方", desc: "葉の残し方と子株の植え付け" },
     {
       href: "/nanakamado-niwaki/",

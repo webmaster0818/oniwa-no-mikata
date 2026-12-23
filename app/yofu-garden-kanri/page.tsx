@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/yashi-jiue/", label: "ヤシの木の地植え", desc: "種類ごとの寒さの目安と高さ" },
     { href: "/pampasgrass-sodatekata/", label: "パンパスグラスの育て方", desc: "株の間隔・刈り戻し・種の管理" },
     {
       href: "/kadan-tsuchizukuri/",

@@ -153,6 +153,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/yashi-jiue/", label: "ヤシの木の地植え", desc: "種類ごとの寒さの目安と高さ" },
     { href: "/niwaki-uetsuke/", label: "庭木の植え付け", desc: "月別の適期表と植え方の手順" },
     {
       href: "/niwaki-kareta/",
