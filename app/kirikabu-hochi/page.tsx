@@ -124,7 +124,7 @@ const data: KnowArticleData = {
       <Hl>直径の大きい切り株、家屋や配管に近い切り株、ひこばえが繰り返し再生する切り株、シロアリなど虫の痕跡がある切り株</Hl>は、業者への相談をおすすめします。抜根は見た目以上に大がかりな作業で、根の広がり・地中の障害物・重機の搬入可否によって難易度が大きく変わるため、現地調査を含む見積もりが前提になります。虫の被害が疑われる場合は、庭業者だけでなく防除の専門業者による点検もご検討ください。
     </p>,
     <p key="2">
-      費用の面では、伐採と抜根は別料金として扱われるのが一般的で、切り株の大きさ・本数・立地によって変わります。当サイトの各社紹介ページ作成時の調査では、<Link href="/agents/bassai-110ban/" className="text-[#2D7F3E] underline">伐採110番</Link>のような伐採・抜根に対応する専門サービスのほか、<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>が伐採1本3,300円〜という掲載値を確認していますが、これは伐採の下限の金額であり、抜根を含む総額は現場ごとの見積もりで確認が必要です。これから伐採する木がある場合は、<Hl>伐採の見積もり時に、抜根まで行う場合の金額を同時に確認しておく</Hl>と、後から依頼し直すより計画が立てやすくなります。
+      費用の面では、伐採と抜根は別料金として扱われるのが一般的で、切り株の大きさ・本数・立地によって変わります。当サイトの各社紹介ページ作成時の調査では、<Link href="/agents/bassai-110ban/" className="text-[#2D7F3E] underline">伐採110番</Link>のような伐採・抜根に対応する専門サービスのほか、<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>が伐採1本3,300円〜という掲載値を確認していますが、これは伐採の下限の金額であり、抜根を含む総額は現場ごとの見積もりで確認が必要です。これから伐採する木がある場合は、<Hl>伐採の見積もり時に、抜根まで行う場合の金額を同時に確認しておく</Hl>と、後から依頼し直すより計画が立てやすくなります。1本からの伐採・伐根に対応するとしている<Link href="/agents/bassai-group/" className="text-[#2D7F3E] underline">伐採グループ</Link>は、伐採の料金を木の高さ別に示しているため、伐根を加えた場合の金額は見積もりで確かめます。
     </p>,
     <p key="3">
       伐採と抜根のどちらを選ぶべきかの考え方は<Link href="/bassai-bakkon-chigai/" className="text-[#2D7F3E] underline">伐採と抜根の違い</Link>で、見積書の比較の考え方は<Link href="/niwa-mitsumori-mikata/" className="text-[#2D7F3E] underline">剪定・伐採の見積もりの見方</Link>で詳しく解説しています。業者選びの全体像は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>を、名古屋など都市別の依頼は<Link href="/area/nagoya/" className="text-[#2D7F3E] underline">名古屋の庭業者まとめ</Link>をあわせて参考にしてください。

@@ -149,7 +149,7 @@ const data: KnowArticleData = {
   proHeading: "ほかのサービスと比べたいとき",
   proParas: [
     <p key="1">
-      くらしのマーケットは店舗を自分で選んで予約する仕組みです。電話で相談して加盟店を紹介してもらう仕組みのサービスとしては剪定110番があり、料金ページでは「剪定 4,000円~(税込)」と1本あたりの料金を示しています。料金の条件は<Link href="/sentei-110ban-sentei-ryokin/" className={A}>剪定110番の剪定料金の見方</Link>にまとめています。
+      くらしのマーケットは店舗を自分で選んで予約する仕組みです。電話で相談して加盟店を紹介してもらう仕組みのサービスとしては剪定110番があり、料金ページでは「剪定 4,000円~(税込)」と1本あたりの料金を示しています。店舗を選ぶ前に見積もりを集めたい場合は、最大3社の業者から電話・メールで見積もりが届く<Link href="/agents/senbatsu/" className="text-[#2D7F3E] underline">SENBATSU（センバツ）</Link>があり、契約は業者と直接結びます。料金の条件は<Link href="/sentei-110ban-sentei-ryokin/" className={A}>剪定110番の剪定料金の見方</Link>にまとめています。
     </p>,
     <p key="2">
       木を切り倒したい・根を抜きたい場合は、同じくらしのマーケットの<Link href="/kurashi-no-market-bassai-bakkon/" className={A}>庭木の伐採・抜根</Link>カテゴリが対象です。くらしのマーケット全体の特徴は<Link href="/agents/kurashi-no-market/" className={A}>くらしのマーケットの料金・対応</Link>、見積もりの比べ方は<Link href="/aimitsumori-torikata/" className={A}>相見積もりの取り方</Link>をご覧ください。

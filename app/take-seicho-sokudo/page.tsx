@@ -150,7 +150,7 @@ const data: KnowArticleData = {
   proHeading: "庭の竹が手に負えないとき",
   proParas: [
     <p key="1">
-      <Hl>竹が高くなりすぎたとき、地下茎が隣地や建物の近くまで広がっているとき</Hl>は、伐採や抜根を扱う業者に相談してください。地上の竹だけでなく、地下茎の処理まで含めて見積もりを取ると、作業の範囲を比べやすくなります。
+      <Hl>竹が高くなりすぎたとき、地下茎が隣地や建物の近くまで広がっているとき</Hl>は、伐採や抜根を扱う業者に相談してください。地上の竹だけでなく、地下茎の処理まで含めて見積もりを取ると、作業の範囲を比べやすくなります。地下茎の遮断を作業に挙げている業者には<Link href="/agents/chikurin-rescue/" className="text-[#2D7F3E] underline">竹林レスキュー隊</Link>があり、対応エリアの一覧にあるのは42都道府県（岩手・秋田・長野・鳥取・島根を除く）です。
     </p>,
     <p key="2">
       竹や笹が広がる仕組みと止め方は<Link href="/take-taisaku/" className={A}>竹・笹の対策の基礎知識</Link>、伐った後の根の扱いは<Link href="/bassai-bakkon-chigai/" className={A}>伐採と抜根の違い</Link>、業者ごとの料金の出し方は<Link href="/agents/" className={A}>庭業者の一覧・比較</Link>にまとめています。

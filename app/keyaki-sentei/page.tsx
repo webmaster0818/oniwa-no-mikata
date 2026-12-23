@@ -158,7 +158,7 @@ const data: KnowArticleData = {
   proHeading: "業者に頼む目安と依頼のポイント",
   proParas: [
     <p key="1">
-      <Hl>樹高が2階の屋根を超えている、枝が電線や隣家に届いている、太い枝を切る必要がある</Hl>といった場合は、高木の剪定に対応する業者に相談してください。ケヤキは高木になる木で、はしごや脚立の上での作業は危険を伴います。依頼するときは、樹高、どこまで小さくしたいか、枝が当たっているもの（電線・屋根・隣地）を伝えます。
+      <Hl>樹高が2階の屋根を超えている、枝が電線や隣家に届いている、太い枝を切る必要がある</Hl>といった場合は、高木の剪定に対応する業者に相談してください。ケヤキは高木になる木で、はしごや脚立の上での作業は危険を伴います。依頼するときは、樹高、どこまで小さくしたいか、枝が当たっているもの（電線・屋根・隣地）を伝えます。剪定では収まらず伐採も考える場合、<Link href="/agents/bassai-takumi/" className="text-[#2D7F3E] underline">伐採の匠</Link>はケヤキを対象の庭木に挙げており、現地調査には立ち会いが必要です（北海道・沖縄・四国は対象外）。
     </p>,
     <p key="2">
       高い木の作業の危険は<Link href="/takagi-sentei-kiken/" className={A}>高い木の剪定の危険</Link>、木を低くする方法は<Link href="/niwaki-hikuku-suru/" className={A}>庭木を低くする</Link>、落ち葉の対策は<Link href="/ochiba-taisaku/" className={A}>落ち葉対策</Link>、業者ごとの料金の出し方は<Link href="/agents/" className={A}>庭業者の一覧・比較</Link>にまとめています。根の分布の出典は<a href={TOKYO} className={A} target="_blank" rel="noopener noreferrer">東京都建設局「街路樹診断マニュアル 第Ⅶ章 参考資料」（PDF）</a>（2026年11月23日確認）です。

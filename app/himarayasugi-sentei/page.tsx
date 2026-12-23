@@ -86,7 +86,7 @@ const data: KnowArticleData = {
   proHeading: "移植・伐採を考えるときと、業者への相談",
   proParas: [
     <p key="0">まだ小さい木を植え替える場合、世田谷区の特性表の移植時期は3〜4月で、移植難易は「◎（移植がしやすく活着がよい）」です。移植の注意点は<Link href="/niwaki-ishoku/" className={A}>庭木の植え替え・移植の基礎知識</Link>で確認できます。</p>,
-    <p key="1">すでに建物より高くなった木や、風で傾いてきた木は、剪定だけで対応できないこともあります。高所の作業の危険は<Link href="/takagi-sentei-kiken/" className={A}>高木の剪定の危険</Link>、伐採の手続きは<Link href="/niwaki-bassai-kyoka/" className={A}>庭木の伐採の許可・届出</Link>で解説しています。同じ円錐形の針葉樹の手入れは<Link href="/conifer-teire/" className={A}>コニファーの手入れ</Link>も参考になります。</p>,
+    <p key="1">すでに建物より高くなった木や、風で傾いてきた木は、剪定だけで対応できないこともあります。高木伐採や特殊伐採を扱う<Link href="/agents/bassai-takumi/" className="text-[#2D7F3E] underline">伐採の匠</Link>のような業者に頼むときは、北海道・沖縄・四国が対象外である点と、実際に作業する事業者の名前を先に確かめてください。高所の作業の危険は<Link href="/takagi-sentei-kiken/" className={A}>高木の剪定の危険</Link>、伐採の手続きは<Link href="/niwaki-bassai-kyoka/" className={A}>庭木の伐採の許可・届出</Link>で解説しています。同じ円錐形の針葉樹の手入れは<Link href="/conifer-teire/" className={A}>コニファーの手入れ</Link>も参考になります。</p>,
     <div key="s" className="text-sm">
       <p className="font-bold mb-1">出典一覧（いずれも2026年12月22日確認）</p>
       <ul className="list-disc pl-5 space-y-1">

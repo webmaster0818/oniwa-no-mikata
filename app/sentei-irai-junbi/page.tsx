@@ -122,7 +122,7 @@ const data: KnowArticleData = {
   proHeading: "業者選びと依頼のポイント",
   proParas: [
     <p key="1">
-      準備が整ったら、まずは無料見積もりに対応しているサービスに問い合わせます。剪定を1本単位で依頼したい場合は<Link href="/agents/sentei-110ban/" className="text-[#2D7F3E] underline">剪定110番</Link>（1本4,000円〜・税込、出張費は地域により別途の場合ありとの掲載料金）、費用を抑えて相談したい場合は<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>（剪定550円〜・伐採3,300円〜の掲載料金）が候補になります。いずれも<Hl>正確な金額は現地調査・見積もりで決まる</Hl>ため、掲載価格は判断の目安としてお考えください。
+      準備が整ったら、まずは無料見積もりに対応しているサービスに問い合わせます。剪定を1本単位で依頼したい場合は<Link href="/agents/sentei-110ban/" className="text-[#2D7F3E] underline">剪定110番</Link>（1本4,000円〜・税込、出張費は地域により別途の場合ありとの掲載料金）、費用を抑えて相談したい場合は<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>（剪定550円〜・伐採3,300円〜の掲載料金）が候補になります。いずれも<Hl>正確な金額は現地調査・見積もりで決まる</Hl>ため、掲載価格は判断の目安としてお考えください。木の本数や生垣、庭の広さをまとめてあれば、<Link href="/agents/senbatsu/" className="text-[#2D7F3E] underline">SENBATSU（センバツ）</Link>のフォームに入力して最大3社の剪定・伐採業者から見積もりを受け取る方法も使えます。
     </p>,
     <p key="2">
       庭全体が草に覆われていて剪定前に足場を確保する必要がある場合は、<Link href="/agents/kusakari-110ban/" className="text-[#2D7F3E] underline">草刈り110番</Link>（1平米あたり163円〜・税込の掲載料金）のような草刈り専門サービスと組み合わせる方法もあります。作業単位で近隣の事業者を比較したい場合は<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>、年間を通した管理まで任せたい場合は<Link href="/agents/duskin/" className="text-[#2D7F3E] underline">ダスキン</Link>のような大手のプランも選択肢です。掲載各社の特徴は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の比較一覧</Link>にまとめています。

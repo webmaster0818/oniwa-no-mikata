@@ -185,7 +185,7 @@ const data: KnowArticleData = {
   proHeading: "業者に頼む目安と依頼のポイント",
   proParas: [
     <p key="1">
-      <Hl>広い敷地を機械で一気に刈りたい、斜面や草丈の高い場所がある、刈った草の処分までまとめて頼みたい、急いでいる</Hl>といった場合は、草刈りを専門に扱う業者の見積もりも取って比べると判断しやすくなります。業者は面積（㎡）単位の料金を示していることが多いため、シルバー人材センターの1日単位の料金とは、広さと作業時間をそろえて比べます。
+      <Hl>広い敷地を機械で一気に刈りたい、斜面や草丈の高い場所がある、刈った草の処分までまとめて頼みたい、急いでいる</Hl>といった場合は、草刈りを専門に扱う業者の見積もりも取って比べると判断しやすくなります。業者は面積（㎡）単位の料金を示していることが多いため、シルバー人材センターの1日単位の料金とは、広さと作業時間をそろえて比べます。支払額の実績で目安を見たい場合は、<Link href="/agents/kakaku-oniwa/" className="text-[#2D7F3E] underline">価格.com お庭のお手入れ</Link>が草刈りの中央値を42,500円前後（税込・全国）と公表しています。
     </p>,
     <p key="2">
       草刈りの時期は<Link href="/kusakari-jiki/" className={A}>草刈りの時期</Link>、刈払機を自分で使う場合の注意は<Link href="/karibarai-anzen/" className={A}>刈払機の安全な使い方</Link>、斜面の草刈りは<Link href="/kusakari-shamen/" className={A}>斜面の草刈り</Link>、業者の料金の出し方は<Link href="/kusakari-110ban-kusakari-ryokin/" className={A}>草刈り110番の料金</Link>と<Link href="/agents/" className={A}>庭業者の一覧・比較</Link>にまとめています。

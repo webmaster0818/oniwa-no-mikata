@@ -184,7 +184,7 @@ const data: KnowArticleData = {
   proHeading: "造園業者・剪定業者に頼む目安",
   proParas: [
     <p key="1">
-      シルバー人材センターが受けない高さの木、伐採や抜根、枝の処分までまとめて頼みたい場合は、造園業者や剪定業者に相談してください。剪定業者の多くは木の高さや本数で料金を出すため、センターの「人数×時間」の目安とは単純に比べられません。各センターの記載は<a href={CHIBA} className={A} target="_blank" rel="noopener noreferrer">千葉市</a>・<a href={ITABASHI} className={A} target="_blank" rel="noopener noreferrer">板橋区</a>・<a href={ICHIHARA} className={A} target="_blank" rel="noopener noreferrer">市原市</a>・<a href={YOKOSUKA} className={A} target="_blank" rel="noopener noreferrer">横須賀市</a>・<a href={HITACHIOTA} className={A} target="_blank" rel="noopener noreferrer">常陸太田市</a>の各ページによります（いずれも2026年11月29日確認）。
+      シルバー人材センターが受けない高さの木、伐採や抜根、枝の処分までまとめて頼みたい場合は、造園業者や剪定業者に相談してください。剪定業者の多くは木の高さや本数で料金を出すため、センターの「人数×時間」の目安とは単純に比べられません。業者側の金額を複数並べて見たいときは、<Link href="/agents/senbatsu/" className="text-[#2D7F3E] underline">SENBATSU（センバツ）</Link>で低木・中木・高木の本数を入力すると、最大3社から見積もりが届きます（依頼は無料）。各センターの記載は<a href={CHIBA} className={A} target="_blank" rel="noopener noreferrer">千葉市</a>・<a href={ITABASHI} className={A} target="_blank" rel="noopener noreferrer">板橋区</a>・<a href={ICHIHARA} className={A} target="_blank" rel="noopener noreferrer">市原市</a>・<a href={YOKOSUKA} className={A} target="_blank" rel="noopener noreferrer">横須賀市</a>・<a href={HITACHIOTA} className={A} target="_blank" rel="noopener noreferrer">常陸太田市</a>の各ページによります（いずれも2026年11月29日確認）。
     </p>,
     <p key="2">
       草刈りを頼む場合は<Link href="/kusakari-silver-jinzai/" className={A}>草刈りをシルバー人材センターに頼む</Link>、見積りの比べ方は<Link href="/aimitsumori-torikata/" className={A}>庭工事の相見積もりの取り方</Link>、業者ごとの料金の出し方は<Link href="/agents/" className={A}>庭業者の一覧・比較</Link>にまとめています。
