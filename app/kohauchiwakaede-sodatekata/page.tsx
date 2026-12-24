@@ -177,6 +177,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/momiji-koyo-shinai/", label: "もみじが紅葉しない原因", desc: "気温・日当たり・肥料・虫の見分け方" },
     { href: "/nishikigi-sentei/", label: "ニシキギの剪定", desc: "紅葉の後に飛び枝を整理する" },
     { href: "/momiji-kaede-teire/", label: "モミジ・カエデの手入れ", desc: "強剪定を避ける理由" },
     { href: "/toukaede-sodatekata/", label: "トウカエデの育て方", desc: "同じカエデの仲間" },

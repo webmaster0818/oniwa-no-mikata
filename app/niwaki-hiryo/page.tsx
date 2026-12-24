@@ -153,6 +153,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/ume-hiryo/", label: "梅の肥料", desc: "お礼肥と春の肥料の時期・樹齢別の割合" },
     { href: "/bara-hiryo/", label: "バラの肥料と土", desc: "冬の元肥とpHの目安" },
     {
       href: "/kinkan-sentei/",

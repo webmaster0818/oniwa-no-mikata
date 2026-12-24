@@ -200,6 +200,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shakunage-sodatekata/", label: "シャクナゲの育て方", desc: "植え替えの時期・用土・花が咲かない原因" },
     { href: "/calluna-sodatekata/", label: "カルーナの育て方", desc: "酸性土を好むツツジ科の低木" },
     { href: "/tsutsuji-satsuki-teire/", label: "ツツジ・サツキの剪定", desc: "花が終わった直後に切る理由" },
     { href: "/tsutsuji-gaichu/", label: "ツツジ・サツキの害虫", desc: "つぼみや葉を食べる虫の見分け方" },

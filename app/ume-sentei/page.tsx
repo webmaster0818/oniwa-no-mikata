@@ -149,6 +149,8 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/ume-hiryo/", label: "梅の肥料", desc: "お礼肥と春の肥料の時期・樹齢別の割合" },
+    { href: "/ume-hachiue/", label: "梅の鉢植えと植え替え", desc: "花後の剪定・用土・肥料" },
     { href: "/ume-mi-naranai/", label: "梅の実がならない原因", desc: "受粉と開花期の天気" },
     {
       href: "/ume-gaichu/",

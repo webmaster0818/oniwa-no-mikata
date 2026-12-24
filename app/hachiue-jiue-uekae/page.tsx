@@ -163,6 +163,8 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/ume-hachiue/", label: "梅の鉢植えと植え替え", desc: "花後の剪定・用土・肥料" },
+    { href: "/tsubaki-hachiue/", label: "椿の鉢植えと植え替え", desc: "時期・用土・庭への下ろし方" },
     { href: "/bara-hachiue/", label: "バラの鉢植えと植え替え", desc: "時期・頻度・鉢の大きさ" },
     { href: "/botan-sentei/", label: "牡丹の剪定", desc: "花後の摘み取りと冬の剪定" },
     { href: "/azalea-sodatekata/", label: "アザレアの育て方", desc: "鉢植えの植え替えと用土" },

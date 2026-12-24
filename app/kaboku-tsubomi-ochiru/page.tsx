@@ -199,6 +199,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/tsubaki-hachiue/", label: "椿の鉢植えと植え替え", desc: "時期・用土・庭への下ろし方" },
     {
       href: "/kaboku-kaika-teire/",
       label: "花木の開花を良くする手入れ",

@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/tsubaki-hachiue/", label: "椿の鉢植えと植え替え", desc: "時期・用土・庭への下ろし方" },
     { href: "/chadokuga-kujo/", label: "チャドクガの駆除", desc: "ツバキ・サザンカに付く毛虫の時期と取り方" },
     { href: "/kantsubaki-ikegaki/", label: "寒椿（カンツバキ）の生垣", desc: "刈り込みは花後〜5月の年1回" },
     {

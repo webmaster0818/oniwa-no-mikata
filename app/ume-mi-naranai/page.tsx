@@ -176,6 +176,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/ume-hiryo/", label: "梅の肥料", desc: "お礼肥と春の肥料の時期・樹齢別の割合" },
     { href: "/ume-sentei/", label: "梅（ウメ）の剪定", desc: "時期と徒長枝の切り方" },
     { href: "/ume-byoki/", label: "梅の病気", desc: "黒星病・灰星病などの症状" },
     { href: "/kaju-niwaki-teire/", label: "庭の果樹の手入れの基本", desc: "実がならないときの見方" },

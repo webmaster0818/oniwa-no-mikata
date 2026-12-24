@@ -203,6 +203,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/ume-hachiue/", label: "梅の鉢植えと植え替え", desc: "花後の剪定・用土・肥料" },
     {
       href: "/ume-gaichu/",
       label: "梅の木の害虫",
