@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/bara-nenkan-schedule/", label: "バラの年間スケジュール", desc: "月ごとの剪定・肥料・病害虫の作業" },
     { href: "/bara-fuyugoshi/", label: "バラの冬越し", desc: "雪への備えと地域で異なる剪定時期" },
     { href: "/bara-hachiue/", label: "バラの鉢植えと植え替え", desc: "時期・頻度・鉢の大きさ" },
     { href: "/hakiribachi/", label: "ハキリバチ", desc: "バラの葉を丸く切り取るハチ" },

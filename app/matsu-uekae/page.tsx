@@ -110,6 +110,7 @@ const data: KnowArticleData = {
     { q: "植え替えた松に肥料は必要ですか？", a: "原則として不要です。松はやせた土地を好むため、与えすぎに注意します。" },
   ],
   related: [
+    { href: "/nemawashi-yarikata/", label: "根回しのやり方", desc: "時期と環状はく皮の手順" },
     { href: "/matsu-hiryo/", label: "松の肥料", desc: "不要とされる理由と例外" },
     { href: "/matsu-ha-chairo/", label: "松の葉が茶色くなる原因", desc: "症状の表と対処" },
     { href: "/matsu-teire/", label: "松の手入れの基礎知識", desc: "みどり摘み・もみあげ" },

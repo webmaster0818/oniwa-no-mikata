@@ -153,6 +153,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/nemawashi-yarikata/", label: "根回しのやり方", desc: "時期と環状はく皮の手順" },
     { href: "/matsu-uekae/", label: "松の植え替え", desc: "時期・用土・根回しと植え替え後の管理" },
     { href: "/yashi-jiue/", label: "ヤシの木の地植え", desc: "種類ごとの寒さの目安と高さ" },
     { href: "/niwaki-uetsuke/", label: "庭木の植え付け", desc: "月別の適期表と植え方の手順" },

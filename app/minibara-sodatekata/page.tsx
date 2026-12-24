@@ -105,6 +105,7 @@ const data: KnowArticleData = {
     { q: "ミニバラの葉が白いのは病気ですか？", a: "うどんこ病が考えられます。新潟県都市緑花センターは、殺菌剤による防除を案内しています。" },
   ],
   related: [
+    { href: "/bara-nenkan-schedule/", label: "バラの年間スケジュール", desc: "月ごとの剪定・肥料・病害虫の作業" },
     { href: "/bara-hachiue/", label: "バラの鉢植えと植え替え", desc: "時期・鉢の大きさ・根詰まり" },
     { href: "/hadani-kujo/", label: "庭木・バラのハダニの駆除", desc: "葉裏の確認と水での対処" },
     { href: "/bara-kokuseibyo/", label: "バラの黒星病", desc: "葉に黒い斑点が出る病気" },

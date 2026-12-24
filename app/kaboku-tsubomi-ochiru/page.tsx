@@ -199,6 +199,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/tsubaki-hana-sakanai/", label: "椿の花が咲かない原因", desc: "花芽の時期と枝葉の茂りすぎ" },
     { href: "/tsubaki-hachiue/", label: "椿の鉢植えと植え替え", desc: "時期・用土・庭への下ろし方" },
     {
       href: "/kaboku-kaika-teire/",

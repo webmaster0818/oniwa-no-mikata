@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/momiji-ha-kareru/", label: "もみじの葉が枯れる原因", desc: "枝枯れと葉の縁の傷みの見分け方" },
     { href: "/yanagi-sentei/", label: "柳の剪定", desc: "枝垂れを残す切り方とカミキリムシ" },
     {
       href: "/niwaki-byogaichu/",

@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/momiji-ha-kareru/", label: "もみじの葉が枯れる原因", desc: "枝枯れと葉の縁の傷みの見分け方" },
     { href: "/momiji-koyo-shinai/", label: "もみじが紅葉しない原因", desc: "気温・日当たり・肥料・虫の見分け方" },
     { href: "/negundo-kaede-sodatekata/", label: "ネグンドカエデの育て方", desc: "羽状の葉の北米原産のカエデ" },
     { href: "/kohauchiwakaede-sodatekata/", label: "コハウチワカエデの育て方", desc: "剪定11〜2月・湿りぎみの日なた" },

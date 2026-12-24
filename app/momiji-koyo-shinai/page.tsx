@@ -110,6 +110,7 @@ const data: KnowArticleData = {
     { q: "鉢植えのもみじが紅葉しません。", a: "基本の条件は庭植えと同じです。鉢は動かせるため、熱のこもる壁際を避け、夜に気温が下がる屋外に置きます。水切れで葉を傷めないことも大切です。" },
   ],
   related: [
+    { href: "/momiji-ha-kareru/", label: "もみじの葉が枯れる原因", desc: "枝枯れと葉の縁の傷みの見分け方" },
     { href: "/momiji-kaede-teire/", label: "モミジ・カエデの手入れ", desc: "強い剪定を避ける理由" },
     { href: "/niwaki-kikuzu-ana/", label: "庭木の幹の木くず・穴の原因", desc: "穴の大きさと虫の見分け方" },
     { href: "/momiji-uekae/", label: "モミジの植え替え", desc: "時期と根の扱い" },

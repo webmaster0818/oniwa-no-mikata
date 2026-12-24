@@ -108,6 +108,8 @@ const data: KnowArticleData = {
     { q: "肥料を与えすぎるとどうなりますか？", a: "根が傷み、生育がかえって悪くなります。鉢土が濡れているのにしおれるときは、与えすぎを疑います。" },
   ],
   related: [
+    { href: "/bara-nenkan-schedule/", label: "バラの年間スケジュール", desc: "月ごとの剪定・肥料・病害虫の作業" },
+    { href: "/bara-uekata/", label: "バラの植え方", desc: "庭に植える時期と土の準備" },
     { href: "/niwaki-hiryo/", label: "庭木の肥料・施肥の基礎", desc: "寒肥とお礼肥の考え方" },
     { href: "/bara-hachiue/", label: "バラの鉢植えと植え替え", desc: "土を替える時期と手順" },
     { href: "/bara-fuyugoshi/", label: "バラの冬越し", desc: "冬の剪定と雪への備え" },

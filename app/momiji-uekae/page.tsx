@@ -105,6 +105,7 @@ const data: KnowArticleData = {
     { q: "大きなモミジも移植できますか？", a: "根回しをして細い根を出させてから、芽吹き前に移します。根鉢が重いため、業者への依頼が前提になります。" },
   ],
   related: [
+    { href: "/nemawashi-yarikata/", label: "根回しのやり方", desc: "時期と環状はく皮の手順" },
     { href: "/momiji-koyo-shinai/", label: "もみじが紅葉しない原因", desc: "気温・日当たり・肥料・虫の見分け方" },
     { href: "/momiji-kaede-teire/", label: "モミジ・カエデの手入れ", desc: "強い剪定を避ける理由" },
     { href: "/niwaki-ishoku/", label: "庭木の植え替え・移植の基礎知識", desc: "できる条件と根回し" },

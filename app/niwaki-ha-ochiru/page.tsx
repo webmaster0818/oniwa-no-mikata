@@ -160,6 +160,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/momiji-ha-kareru/", label: "もみじの葉が枯れる原因", desc: "枝枯れと葉の縁の傷みの見分け方" },
     { href: "/matsu-ha-chairo/", label: "松の葉が茶色くなる原因", desc: "変色の時期と場所で見分ける表" },
     {
       href: "/shimatoneriko-teire/",

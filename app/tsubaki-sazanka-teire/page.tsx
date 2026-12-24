@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/tsubaki-hana-sakanai/", label: "椿の花が咲かない原因", desc: "花芽の時期と枝葉の茂りすぎ" },
     { href: "/tsubaki-hachiue/", label: "椿の鉢植えと植え替え", desc: "時期・用土・庭への下ろし方" },
     { href: "/chadokuga-kujo/", label: "チャドクガの駆除", desc: "ツバキ・サザンカに付く毛虫の時期と取り方" },
     { href: "/kantsubaki-ikegaki/", label: "寒椿（カンツバキ）の生垣", desc: "刈り込みは花後〜5月の年1回" },

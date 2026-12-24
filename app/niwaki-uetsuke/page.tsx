@@ -107,6 +107,8 @@ const data: KnowArticleData = {
     { q: "庭木を植えた後の水やりはいつまで必要ですか？", a: "「とやま緑づくり」は、水を集める水鉢を、根づくまでの1年間は残すとしています。植えた年の夏は、土の乾き方を見て水を与えます。" },
   ],
   related: [
+    { href: "/nemawashi-yarikata/", label: "根回しのやり方", desc: "時期と環状はく皮の手順" },
+    { href: "/bara-uekata/", label: "バラの植え方", desc: "庭に植える時期と土の準備" },
     { href: "/niwaki-ishoku/", label: "庭木の植え替え・移植の基礎知識", desc: "庭にある木を動かす場合" },
     { href: "/niwaki-mizuyari/", label: "庭木の水やりの基本", desc: "植えた後の水の与え方" },
     { href: "/shokusai-haichi-keikaku/", label: "植栽の配置計画の立て方", desc: "植える場所を決める順番" },

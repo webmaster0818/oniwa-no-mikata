@@ -108,6 +108,8 @@ const data: KnowArticleData = {
     { q: "冬もバラに水やりは必要ですか？", a: "必要ですが、回数は減らします。土の表面が乾いてから、できるだけ午前中に与えます。" },
   ],
   related: [
+    { href: "/bara-nenkan-schedule/", label: "バラの年間スケジュール", desc: "月ごとの剪定・肥料・病害虫の作業" },
+    { href: "/bara-uekata/", label: "バラの植え方", desc: "庭に植える時期と土の準備" },
     { href: "/bara-teire-kihon/", label: "庭のバラの手入れの基本", desc: "四季咲きと一季咲きの違い" },
     { href: "/bara-hachiue/", label: "バラの鉢植えと植え替え", desc: "土を替える時期と手順" },
     { href: "/bara-hiryo/", label: "バラの肥料と土", desc: "冬の元肥と追肥" },
