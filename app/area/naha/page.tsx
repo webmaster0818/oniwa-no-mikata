@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/naha/";
-const UPDATED = "2026年12月14日";
-const UPDATED_ISO = "2026-12-14";
+const UPDATED = "2026年12月25日";
+const UPDATED_ISO = "2026-12-25";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -658,18 +658,22 @@ export default function AreaNahaPage() {
             <p className="text-xs font-bold text-[#6b7563] mb-2">【PR】</p>
             <h3 className="text-lg md:text-xl font-bold text-[#33402f] mb-3 leading-snug">沖縄全域が対象の紹介サイト：庭匠（ニワショウ）</h3>
             <p className="leading-loose mb-3 text-[#4a5443]">
-              庭匠（ニワショウ）は、沖縄全域を対象に、草刈り・木の伐採・剪定・草木処分を行う登録店を紹介する情報サイトです。公式サイトには「実際の作業、見積り、契約、料金のお支払い等は、エリアごとの登録店が直接対応」と書かれており、会社概要の加盟店数は3社です。北部・離島は別途交通費がかかる可能性があると注記されています。
+              庭匠（ニワショウ）は、沖縄全域を対象に、草刈り・木の伐採・剪定・草木処分を行う登録店を紹介する情報サイトです。公式サイトには「実際の作業、見積り、契約、料金のお支払い等は、エリアごとの登録店が直接対応」と書かれており、会社概要では設立が2020年5月10日、加盟店数は3社です。北部・離島は別途交通費がかかる可能性があると注記されています。
             </p>
             <div className="overflow-x-auto mb-3">
               <table className="w-full text-sm border border-[#d6e4d0] bg-white"><tbody>
                 <tr className="border-b border-[#d6e4d0]"><th className="bg-[#f6faf3] text-left whitespace-nowrap px-4 py-2">料金（税込）</th><td className="px-4 py-2 text-[#4a5443]">基本料金3,850円＋草刈り187円〜/㎡・木の伐採550円〜/本・剪定220円〜/㎡。草木処分は軽トラ1台6,600円〜</td></tr>
                 <tr className="border-b border-[#d6e4d0]"><th className="bg-[#f6faf3] text-left whitespace-nowrap px-4 py-2">見積もり</th><td className="px-4 py-2 text-[#4a5443]">現地見積もり0円・キャンセル料0円と記載。見積もり時と違う作業が出た場合は再見積もりの可能性あり</td></tr>
                 <tr className="border-b border-[#d6e4d0]"><th className="bg-[#f6faf3] text-left whitespace-nowrap px-4 py-2">受付</th><td className="px-4 py-2 text-[#4a5443]">電話 0120-547-252（9〜18時・定休日 年末年始）。Web・LINEは24時間受付</td></tr>
+                <tr className="border-b border-[#d6e4d0]"><th className="bg-[#f6faf3] text-left whitespace-nowrap px-4 py-2">総額の例（税込）</th><td className="px-4 py-2 text-[#4a5443]">公式の活用事例：草刈り200㎡（草丈約1m）と処分で64,650円／草刈りのみ130㎡（草丈約1.7m）で46,750円／高さ10m以上・太さ80cm以上の木1本の伐採と処分（高所作業車を使用）で232,850円</td></tr>
+                <tr className="border-b border-[#d6e4d0]"><th className="bg-[#f6faf3] text-left whitespace-nowrap px-4 py-2">日程</th><td className="px-4 py-2 text-[#4a5443]">見積もりは最短で翌日、作業は問い合わせから最短で翌々日と記載。見積もりの日は立ち会いなしでも可</td></tr>
+                <tr className="border-b border-[#d6e4d0]"><th className="bg-[#f6faf3] text-left whitespace-nowrap px-4 py-2">年間管理</th><td className="px-4 py-2 text-[#4a5443]">対応ありと記載。内容と料金は問い合わせで確認</td></tr>
                 <tr><th className="bg-[#f6faf3] text-left whitespace-nowrap px-4 py-2">支払い</th><td className="px-4 py-2 text-[#4a5443]">手渡しまたは振込・基本は後払い。10万円を超える場合は着手前に半額の場合あり</td></tr>
               </tbody></table>
             </div>
             <p className="text-sm text-[#6b7563] mb-3">運営者の会社名・所在地は公式サイトに記載がありません。作業する登録店の名前と、総額（基本料金を含む）を見積もりで確認してください。</p>
-            <p className="text-sm text-[#6b7563] mb-4">出典：<a href="https://niwa-niwasho.com/fee/" target="_blank" rel="noopener nofollow" className="underline">庭匠 料金</a>・<a href="https://niwa-niwasho.com/company/" target="_blank" rel="noopener nofollow" className="underline">会社概要</a>・<a href="https://niwa-niwasho.com/flow/" target="_blank" rel="noopener nofollow" className="underline">ご利用の流れ</a>・<a href="https://niwa-niwasho.com/faq/" target="_blank" rel="noopener nofollow" className="underline">よくある質問</a>（2026年12月14日確認）</p>
+            <p className="text-sm text-[#6b7563] mb-3">口コミ・評判を調べるときは、対象の業者を確かめてください。「庭匠」という名前の別の事業者が沖縄県の外にもあり、口コミサイトで見つかる「庭匠」がこの紹介サイトとは限りません。当サイトでは、沖縄の庭匠について、件数と出典を示した第三者のまとまった評価を確認できていません。実際に作業するのは登録店のため、登録店の名前でも口コミを確かめてください。</p>
+            <p className="text-sm text-[#6b7563] mb-4">出典：<a href="https://niwa-niwasho.com/fee/" target="_blank" rel="noopener nofollow" className="underline">庭匠 料金</a>・<a href="https://niwa-niwasho.com/company/" target="_blank" rel="noopener nofollow" className="underline">会社概要</a>・<a href="https://niwa-niwasho.com/flow/" target="_blank" rel="noopener nofollow" className="underline">ご利用の流れ</a>・<a href="https://niwa-niwasho.com/faq/" target="_blank" rel="noopener nofollow" className="underline">よくある質問</a>（2026年12月25日確認）</p>
             <p className="text-sm font-bold">【PR】<span className="aff-text underline" dangerouslySetInnerHTML={{ __html: NIWASHO_AFF }} /></p>
           </section>
 
