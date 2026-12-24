@@ -154,6 +154,9 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/matsu-ha-chairo/", label: "松の葉が茶色くなる原因", desc: "変色の時期と場所で見分ける表" },
+    { href: "/matsu-hiryo/", label: "松の肥料", desc: "原則不要とされる理由と例外" },
+    { href: "/matsu-uekae/", label: "松の植え替え", desc: "時期・用土・根回しと植え替え後の管理" },
     {
       href: "/matsukuimushi-yobo/",
       label: "庭の松の松くい虫対策",

@@ -153,6 +153,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/matsu-ha-chairo/", label: "松の葉が茶色くなる原因", desc: "変色の時期と場所で見分ける表" },
     { href: "/tansobyo/", label: "炭疽病", desc: "黒褐色の斑点が雨で広がる病気" },
     { href: "/sabibyo-taisaku/", label: "さび病の対策", desc: "葉の裏の黄色い斑点と中間寄主" },
     { href: "/mushikobu/", label: "虫こぶ（虫えい）", desc: "葉や芽にできるこぶ" },

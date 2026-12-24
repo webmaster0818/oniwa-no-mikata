@@ -193,6 +193,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/hachiue-uekae-jiki/", label: "鉢植えの植え替え時期", desc: "庭木14種類の早見表と根詰まりのサイン" },
     { href: "/bara-hachiue/", label: "バラの鉢植えと植え替え", desc: "時期・頻度・鉢の大きさ" },
     { href: "/niwaki-mizuyari/", label: "庭木の水やり", desc: "季節と時間帯ごとの考え方" },
     { href: "/niwaki-ha-shioreru/", label: "葉がしおれる・垂れ下がる", desc: "水切れと根の傷みの見分け方" },

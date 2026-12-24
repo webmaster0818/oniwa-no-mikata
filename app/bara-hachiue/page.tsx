@@ -106,6 +106,7 @@ const data: KnowArticleData = {
     { q: "鉢植えのバラを庭に植えるのはいつですか？", a: "11月中旬以降で、最適は12月と回答されています。鉢の土を落とし、傷んだ根を切ってから植えます。" },
   ],
   related: [
+    { href: "/hachiue-uekae-jiki/", label: "鉢植えの植え替え時期", desc: "庭木14種類の早見表と根詰まりのサイン" },
     { href: "/minibara-sodatekata/", label: "ミニバラの育て方", desc: "小さな鉢の水やりと切り戻し" },
     { href: "/bara-fuyugoshi/", label: "バラの冬越し", desc: "鉢の置き場所と雪への備え" },
     { href: "/hachiue-jiue-uekae/", label: "鉢植えから地植えへの植え替え", desc: "庭に下ろす前の確認事項" },

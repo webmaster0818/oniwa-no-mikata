@@ -150,6 +150,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/matsu-ha-chairo/", label: "松の葉が茶色くなる原因", desc: "変色の時期と場所で見分ける表" },
     { href: "/matsu-teire/", label: "松の剪定・手入れ", desc: "みどり摘み・もみあげの時期" },
     { href: "/niwaki-byogaichu/", label: "庭木の病害虫", desc: "症状から考える病気と害虫" },
     { href: "/niwaki-shodoku/", label: "庭木の消毒", desc: "薬剤散布を業者に頼む目安" },

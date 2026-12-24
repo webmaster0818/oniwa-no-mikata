@@ -106,6 +106,7 @@ const data: KnowArticleData = {
     { q: "椿の花芽はいつできますか？", a: "熊本市のガイドラインでは、花芽ができるのは6月下旬〜7月上旬、位置は枝の先端です。夏以降に枝先を切ると、翌シーズンの花が減ります。" },
   ],
   related: [
+    { href: "/hachiue-uekae-jiki/", label: "鉢植えの植え替え時期", desc: "庭木14種類の早見表と根詰まりのサイン" },
     { href: "/tsubaki-sazanka-teire/", label: "ツバキ・サザンカの手入れ", desc: "剪定時期とチャドクガへの注意" },
     { href: "/kaboku-tsubomi-ochiru/", label: "花木のつぼみが落ちる原因", desc: "虫・病気・水切れの見分け方" },
     { href: "/hachiue-jiue-uekae/", label: "鉢植えから地植えへの植え替え", desc: "庭に下ろす前の確認事項" },

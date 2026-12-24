@@ -153,6 +153,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/icho-sodatekata/", label: "イチョウの育て方", desc: "植える場所・種まき・挿し木の時期" },
     {
       href: "/teire-raku-niwaki/",
       label: "手入れが楽な庭木の選び方",

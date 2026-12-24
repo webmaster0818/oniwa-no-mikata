@@ -193,6 +193,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/icho-sodatekata/", label: "イチョウの育て方", desc: "植える場所・種まき・挿し木の時期" },
     { href: "/yurinoki-sentei/", label: "ユリノキの剪定", desc: "冬の枝抜きと夏の枝透かし" },
     {
       href: "/keyaki-sentei/",

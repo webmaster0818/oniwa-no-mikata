@@ -187,6 +187,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/icho-sodatekata/", label: "イチョウの育て方", desc: "植える場所・種まき・挿し木の時期" },
     { href: "/yurinoki-sentei/", label: "ユリノキの剪定", desc: "早く大きくなる木の縮め方" },
     { href: "/mushikobu/", label: "虫こぶ（虫えい）", desc: "葉にできるこぶの原因と取り方" },
     {

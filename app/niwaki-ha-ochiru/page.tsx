@@ -160,6 +160,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/matsu-ha-chairo/", label: "松の葉が茶色くなる原因", desc: "変色の時期と場所で見分ける表" },
     {
       href: "/shimatoneriko-teire/",
       label: "シマトネリコの剪定・手入れ",

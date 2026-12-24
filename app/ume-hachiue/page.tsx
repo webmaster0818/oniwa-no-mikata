@@ -106,6 +106,7 @@ const data: KnowArticleData = {
     { q: "梅の枝はどこで切ればよいですか？", a: "花が咲いた枝を短く残して切ります。鉢植えでは、葉芽の位置に厳密にこだわらなくても、植え替えと肥料が十分なら新しい芽が出ると説明されています。" },
   ],
   related: [
+    { href: "/hachiue-uekae-jiki/", label: "鉢植えの植え替え時期", desc: "庭木14種類の早見表と根詰まりのサイン" },
     { href: "/ume-hiryo/", label: "梅の肥料", desc: "時期と回数・樹齢別の割合" },
     { href: "/ume-sentei/", label: "梅（ウメ）の剪定", desc: "時期と徒長枝の切り方" },
     { href: "/ume-byoki/", label: "梅の病気", desc: "黒星病・灰星病などの症状" },
