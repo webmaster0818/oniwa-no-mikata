@@ -14,7 +14,7 @@ const PUBLISHED_ISO = "2026-06-10";
 const UPDATED_ISO: Record<string, string> = {
   "sentei-110ban": "2026-12-23",
   "bassai-110ban": "2026-12-23",
-  "kusakari-110ban": "2026-12-11",
+  "kusakari-110ban": "2026-12-24",
   "kurashi-no-market": "2026-11-04",
   "duskin": "2026-12-07",
   "oniwa-master": "2026-12-22",
