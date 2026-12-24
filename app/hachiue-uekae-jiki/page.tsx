@@ -98,7 +98,7 @@ const data: KnowArticleData = {
   ],
   proHeading: "適期を過ぎた場合と、大きな鉢の扱い",
   proParas: [
-    <p key="0">適期を過ぎて根詰まりが見つかった場合は、根鉢を崩さず、一回り大きい鉢へ移して次の適期を待つ方法があります。ミニバラの新芽が伸び始めた4月下旬の相談では、本来は3月中がよいとしたうえで、丁寧に鉢をゆるめる作業であれば「何とかできないことはない」と回答されています（出典：<a href={BARA} className={A} target="_blank" rel="noopener noreferrer">新潟県都市緑花センター 植物Q&amp;A「バラ」</a>、2026年12月25日確認）。</p>,
+    <p key="0">適期を過ぎて根詰まりが見つかった場合は、根鉢を崩さず、一回り大きい鉢へ移して次の適期を待つ方法があります。ミニバラの新芽が伸び始めた4月下旬の相談では、本来は3月中がよいとしたうえで、丁寧に鉢をゆるめる作業であれば適期を過ぎていても対応できないことはないと回答されています（出典：<a href={BARA} className={A} target="_blank" rel="noopener noreferrer">新潟県都市緑花センター 植物Q&amp;A「バラ」</a>、2026年12月25日確認）。</p>,
     <p key="1">植物ごとの手順は、<Link href="/ume-hachiue/" className={A}>梅の鉢植え</Link>、<Link href="/bara-hachiue/" className={A}>バラの鉢植え</Link>、<Link href="/tsubaki-hachiue/" className={A}>椿の鉢植え</Link>、<Link href="/matsu-uekae/" className={A}>松の植え替え</Link>で解説しています。鉢で管理しきれない大きさになった木は、<Link href="/hachiue-jiue-uekae/" className={A}>庭に植え替える方法</Link>もあります。一人で持ち上げられない鉢は、無理に動かさず、業者への依頼を検討してください。</p>,
 
     <div key="s" className="text-sm">
