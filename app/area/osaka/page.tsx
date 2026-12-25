@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/osaka/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月25日";
+const UPDATED_ISO = "2026-12-25";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -681,6 +681,21 @@ export default function AreaOsakaPage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             もう一つ、大阪の市街地で考慮すべきなのが駐車の問題です。前面道路が狭い、敷地に駐車スペースがないという場合、業者は近隣のコインパーキングを利用することになり、その費用の扱いはサービス・加盟店により異なります。<Hl>見積もりの段階で駐車環境を正確に伝えておく</Hl>ことで、当日の追加費用や作業変更のリスクを減らせます。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-25 確認） */}
+          <section id="chiiki-info" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">大阪市で桜・梅・桃を植えている庭と、空き家の庭で確認したいこと（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">大阪市では、桜や梅、桃などバラ科の木に幼虫が入り込んで枯らす「クビアカツヤカミキリ」の発生が、北区・中央区・天王寺区・住吉区・平野区など17区で確認されています。</li>
+              <li className="leading-loose">幼虫が入った木からは、木くずとフンが混じった、うどん状の「フラス」が大量に出ます。幼虫の発生時期は3月から10月頃、成虫は6月から8月頃です。</li>
+              <li className="leading-loose">成虫は体長2〜4cm程度で、黒く光沢があり、頭の下が赤いのが特徴です。特定外来生物のため、生きたまま持ち運ぶことは法令で禁止されています。市は、見つけたらその場で駆除するよう呼びかけています。</li>
+              <li className="leading-loose">被害を受けて弱った木は、倒木や落枝が起きやすくなります。市は、伐採して破砕または焼却処分する方法を、最も有効な防除方法の一つに挙げています。業者に伐採を頼む場合は、フラスが出ていることを見積もりの前に伝えてください。</li>
+              <li className="leading-loose">市内の空き家の庭は、市と連携協定を結ぶ大阪市シルバー人材センターでも、除草や植栽の剪定を受け付けています。問い合わせ先は、空き家のある区によって異なります。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.osaka.lg.jp/kensetsu/page/0000441366.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">大阪市「都市公園におけるクビアカツヤカミキリについて情報提供のお願い」</a>、<a href="https://www.city.osaka.lg.jp/toshikeikaku/page/0000406807.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">大阪市「空き家の適正管理・利活用について」</a>（いずれも2026年12月25日確認）。市の公表内容を当サイトで要約
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>

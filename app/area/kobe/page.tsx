@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/kobe/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月25日";
+const UPDATED_ISO = "2026-12-25";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -689,6 +689,20 @@ export default function AreaKobePage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             smileガーデンの<Hl>定額制の年間管理プラン</Hl>は、剪定・消毒・施肥をセットで任せられ、庭木が手に負えない大きさになる前に定期的に手が入る仕組みを作れます。斜面や段差のある庭の草刈りも、毎回ご自身で行うには危険が伴うため、草刈り110番の定期メンテナンスプランや防草シート施工で手間そのものを減らす方法があります。剪定枝の処分費が料金に含まれるかはサービス・加盟店により異なるため、どのサービスでも「処分込みの総額」を見積もりで確認してください。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-25 確認） */}
+          <section id="chiiki-info" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">神戸市で隣の空き家・空き地の木や枝に困ったとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">空き家・空き地の木が道路などに倒れるおそれがある、茂った木が原因で害虫が大量に発生している、越境した木が隣家の屋根を覆っているといった場合は、各区役所の地域協働課が相談を受け付けています。市は現地などを調査し、必要に応じて所有者に改善を促します。</li>
+              <li className="leading-loose">隣の空き家・空き地から越境した枝の切り取りなどについて弁護士に相談する場合は、相談料の補助があります。上限は5,500円で、原則1回（30分）までです。</li>
+              <li className="leading-loose">補助の対象は、兵庫県弁護士会空き家対策支援センターから紹介された弁護士への相談です。2026年度は、2026年4月1日から2027年3月10日までの相談が対象で、申請の期限も3月10日です。</li>
+              <li className="leading-loose">補助を受けるには、相談の前に市の安全対策課（代表 078-333-3330）への問い合わせが必要です。事前の問い合わせがないと、対象にならない場合があります。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.kobe.lg.jp/a92551/akiya_tuuhou.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">神戸市「近隣の空き家・空き地に困っている方へ」</a>、<a href="https://www.city.kobe.lg.jp/a92551/bengosisoudan_hojo.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">神戸市「隣接空家空地等に係る弁護士相談料補助制度」</a>（いずれも2026年12月25日確認）。市の公表内容を当サイトで要約
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>

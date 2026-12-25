@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/kumamoto/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月25日";
+const UPDATED_ISO = "2026-12-25";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -693,6 +693,20 @@ export default function AreaKumamotoPage() {
           <p className="leading-loose mb-4 text-[#4a5443]">
             草刈り110番の<Hl>定期メンテナンスプラン</Hl>を利用すれば、夏場に伸び続ける雑草の管理を任せられ、1平米163円〜（税込）と面積を基準に費用の見当を付けやすい点も利点です。smileガーデンの年間管理プランは<Hl>写真付きの作業報告書</Hl>が受け取れるため、庭を適切に手入れしてきた記録として残せます。いずれも、了承の範囲内で現状を保つ仕組みづくりに適したサービスです。
           </p>
+
+          {/* 地域固有の公式情報（2026-12-25 確認） */}
+          <section id="chiiki-info" className="scroll-mt-20 mt-14 mb-10 rounded-2xl border border-[#bfe0b8] bg-[#f1f9ee] p-5 md:p-6">
+            <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">熊本市で空き地の雑草を管理するとき・困ったとき（市の公式情報）</h2>
+            <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
+              <li className="leading-loose">熊本市は、空き地の所有者に、年に数回の除草を行って適切に管理するよう求めています。遠方に住んでいるなどの理由で自分で作業できない場合は、シルバー人材センターや便利屋、造園業者などの専門業者に相談するよう案内しています。</li>
+              <li className="leading-loose">住宅地周辺の空き地で雑草が茂り、害虫の発生などで周辺の生活環境が悪化している場合、市は条例に基づいて調査し、所有者などに除去を指導しています。ただし、市が強制的に除草することはありません。</li>
+              <li className="leading-loose">居住者がいる土地や、雑草は茂っておらず「木の落ち葉の処理に困っている」「枝の一部が敷地に伸びてくる」といった状態は、市の指導の対象外です。</li>
+              <li className="leading-loose">空き地の雑草の相談先は、各区役所の総務企画課（環境班）です。中央区 096-328-2610、東区 096-367-9121、西区 096-329-1142、南区 096-357-4112、北区 096-272-1112。</li>
+            </ul>
+            <p className="text-xs md:text-sm leading-relaxed text-[#6b7563]">
+              出典：<a href="https://www.city.kumamoto.jp/kiji00324639/index.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">熊本市「あなたのあき地、管理は大丈夫ですか？」</a>（2026年12月25日確認）
+            </p>
+          </section>
 
           {/* 6｜選び方 */}
           <H2 id="erabikata" num="6">庭業者の選び方（4つの手順）</H2>
