@@ -42,6 +42,8 @@ export interface KnowArticleData {
   basicsIntro?: ReactNode;
   basicsLabel: string;
   basics: KnowCard[];
+  /** 本文解説の直後に出す補足の節（省略可） */
+  extraSections?: { heading: string; body: ReactNode }[];
   stepsHeading: string;
   stepsIntro?: ReactNode;
   steps: KnowCard[];
@@ -223,6 +225,13 @@ export default function KnowArticle({ data }: { data: KnowArticleData }) {
               </div>
             ))}
           </div>
+
+          {data.extraSections?.map((x) => (
+            <section key={x.heading}>
+              <H2>{x.heading}</H2>
+              <div className="leading-loose mb-4 text-[#4a5443]">{x.body}</div>
+            </section>
+          ))}
 
           {/* 自力対処ステップ */}
           <H2>{data.stepsHeading}</H2>

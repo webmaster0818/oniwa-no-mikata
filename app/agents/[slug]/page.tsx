@@ -18,7 +18,7 @@ const UPDATED_ISO: Record<string, string> = {
   "kurashi-no-market": "2026-11-04",
   "duskin": "2026-12-07",
   "oniwa-master": "2026-12-22",
-  "smile-garden": "2026-11-04",
+  "smile-garden": "2026-12-25",
 };
 function updatedIso(slug: string): string {
   return UPDATED_ISO[slug] ?? PUBLISHED_ISO;
@@ -204,6 +204,27 @@ export default async function AgentPage({ params }: Props) {
               </table>
             </div>
             <p className="text-sm text-[#6b7563] mt-3">{a.priceNote ?? "※ 料金は変動する場合があります。正確な金額は無料の見積もりでご確認ください。"}</p>
+            {a.priceExamples && (
+              <div className="mt-8">
+                <h3 className="text-lg md:text-xl font-bold text-[#33402f] mb-3">{a.priceExamples.heading}</h3>
+                <p className="leading-loose mb-4 text-[#4a5443]">{a.priceExamples.lead}</p>
+                <div className="overflow-x-auto">
+                  <table className="w-full text-sm border border-[#d6e4d0]">
+                    <thead><tr className="bg-[#eef6ea] text-[#33402f]"><th className="text-left px-4 py-3">依頼の例</th><th className="text-left px-4 py-3">単価での計算</th><th className="text-left px-4 py-3">最低受注金額との関係</th></tr></thead>
+                    <tbody>
+                      {a.priceExamples.rows.map((r) => (
+                        <tr key={r.item} className="border-t border-[#e3eede]">
+                          <td className="px-4 py-3 font-medium">{r.item}</td>
+                          <td className="px-4 py-3 font-bold text-[#c2620a]">{r.calc}</td>
+                          <td className="px-4 py-3 text-[#6b7563]">{r.view}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                <p className="text-sm text-[#6b7563] mt-3">{a.priceExamples.note}</p>
+              </div>
+            )}
           </section>
 
           {a.officialFacts && a.officialFacts.length > 0 && (
