@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/kashiwa/";
-const UPDATED = "2026年11月4日";
-const UPDATED_ISO = "2026-11-04";
+const UPDATED = "2026年12月25日";
+const UPDATED_ISO = "2026-12-25";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -155,7 +155,7 @@ const companies: AreaCompany[] = [
     catch: "定額制の年間管理・写真付き報告書",
     name: "smileガーデン",
     officialUrl: "https://www.smile-garden1128.com/",
-    image: "/images/smile-garden-features.png",
+    image: "/images/smile-garden-features-v2.png",
     intro: (
       <>
         smileガーデンは、お庭メンテナンスサービスです。公式掲載の実績値として
@@ -266,7 +266,7 @@ const compareRows: {
     name: "くらしのマーケット",
     type: "プラットフォーム型",
     price: "出店者ごとに事前明示",
-    point: "口コミ・評価で比較・トラブル時の費用補償制度",
+    point: "口コミ・評価で比較・予約前にメッセージで相談",
   },
   {
     slug: "duskin",

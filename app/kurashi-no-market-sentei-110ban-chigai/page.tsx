@@ -6,6 +6,7 @@ const PATH = "/kurashi-no-market-sentei-110ban-chigai/";
 const A = "text-[#2D7F3E] underline";
 const CURAMA_ABOUT = "https://curama.jp/about/";
 const CURAMA_GARDENER = "https://curama.jp/gardener/";
+const CURAMA_END = "https://faq.curama.jp/docs/user/trouble-and-compensation/compensation-policy-end";
 const CURAMA_GUARANTEE = "https://curama.jp/guarantee/";
 const SENTEI = "https://www.sharing-tech.co.jp/sentei/";
 const SENTEI_PRICE = "https://www.sharing-tech.co.jp/sentei/price/";
@@ -32,7 +33,7 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "kurashi-no-market-sentei-110ban-chigai",
   published: "2026-11-09",
-  updatedLabel: "2026年11月9日",
+  updatedLabel: "2026年12月25日",
   h1: "くらしのマーケットと剪定110番の違い｜松・立ち会い・別途料金の場面別に比べる",
   breadcrumbLabel: "くらしのマーケットと剪定110番の違い",
   tagChips: ["くらしのマーケット", "剪定110番", "庭木の剪定", "業者選び"],
@@ -135,8 +136,8 @@ const data: KnowArticleData = {
       desc: "剪定110番の流れでは完了確認後に代金を支払うとされていますが、対応加盟店によって作業前の支払いを求める場合があると注記されています。くらしのマーケットは店舗ごとに支払い方法を確かめます。",
     },
     {
-      title: "補償があることを理由に確認を省きません",
-      desc: "くらしのマーケットの損害賠償補償制度は、保険の申請は店舗の判断で、補償の可否は保険会社の審査で決まるとされています。剪定110番は請負賠償保険への加入を記載しています。適用の範囲は依頼時に確認します。",
+      title: "保険や補償の確認を省きません",
+      desc: "くらしのマーケットの損害賠償補償制度は2026年12月31日午後4時までです（2026年12月25日確認）。それ以降の作業は、店舗が加入する保険の有無と内容を予約の前に確かめます。剪定110番は請負賠償保険への加入を記載しています。適用の範囲は依頼時に確認します。",
     },
   ],
   proHeading: "出典にした公式ページ",
@@ -147,7 +148,9 @@ const data: KnowArticleData = {
       <a href={CURAMA_GARDENER} className={A} {...EXT}>「庭木の剪定を料金と口コミで比較！おすすめ事業者ランキング」</a>・
       <a href={CURAMA_GUARANTEE} className={A} {...EXT}>「損害賠償補償制度」</a>・
       <a href="https://minma.jp/" className={A} {...EXT}>運営会社 みんなのマーケット株式会社</a>
-      （いずれも2026年11月9日確認）。
+      （いずれも2026年11月9日確認）、
+      <a href={CURAMA_END} className={A} {...EXT}>損害賠償補償制度の終了に関するお知らせ（2026年12月17日付）</a>
+      （2026年12月25日確認）。
     </p>,
     <p key="2">
       剪定110番：

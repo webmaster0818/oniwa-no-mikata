@@ -7,6 +7,7 @@ const A = "text-[#2D7F3E] underline";
 const CURAMA_ABOUT = "https://curama.jp/about/";
 const CURAMA_TREE = "https://curama.jp/tree-felling/";
 const CURAMA_GUARANTEE = "https://curama.jp/guarantee/";
+const CURAMA_END = "https://faq.curama.jp/docs/user/trouble-and-compensation/compensation-policy-end";
 const MINMA = "https://minma.jp/";
 const BASSAI = "https://www.sharing-tech.co.jp/baxtusai/";
 const BASSAI_PRICE = "https://www.sharing-tech.co.jp/baxtusai/price/";
@@ -32,7 +33,7 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "kurashi-no-market-bassai-110ban-chigai",
   published: "2026-11-08",
-  updatedLabel: "2026年11月8日",
+  updatedLabel: "2026年12月25日",
   h1: "くらしのマーケットと伐採110番の違い｜申し込み方・料金の決まり方・補償で比べる",
   breadcrumbLabel: "くらしのマーケットと伐採110番の違い",
   tagChips: ["くらしのマーケット", "伐採110番", "伐採・抜根", "業者選び"],
@@ -101,7 +102,7 @@ const data: KnowArticleData = {
             </tr>
             <tr>
               <td className="border border-gray-200 p-2">補償・保険の記載</td>
-              <td className="border border-gray-200 p-2">くらしのマーケット経由の予約が対象の損害賠償補償制度</td>
+              <td className="border border-gray-200 p-2">損害賠償補償制度は2026年12月31日午後4時まで。以降は店舗が加入する保険を確認（2026年12月25日確認）</td>
               <td className="border border-gray-200 p-2">請負賠償保険に加入</td>
             </tr>
           </tbody>
@@ -149,7 +150,7 @@ const data: KnowArticleData = {
     },
     {
       title: "支払いの時期と、もしものときの補償を確認する",
-      desc: "伐採110番は、対応加盟店によって作業前に料金の支払いを求める場合があると記載しています。くらしのマーケットの損害賠償補償制度は、保険の申請は店舗の判断になり、補償の可否は保険会社の審査で決まるとされています。予約・依頼の前に、支払い方法と補償の扱いを確認してください。",
+      desc: "伐採110番は、対応加盟店によって作業前に料金の支払いを求める場合があると記載しています。くらしのマーケットの損害賠償補償制度は2026年12月31日午後4時までのため、それ以降の作業は、店舗が加入する保険の有無と内容をメッセージで確かめます。予約・依頼の前に、支払い方法と補償の扱いを確認してください。",
     },
   ],
   ngHeading: "比べるときに避けたいこと",
@@ -159,8 +160,8 @@ const data: KnowArticleData = {
       desc: "くらしのマーケットの表示料金はカテゴリ共通の作業内容を含む店舗ごとの金額、伐採110番の料金ページの単価は現地調査で見積もる前の最低額の目安で、数え方の前提が違います。根の扱い・回収・重機の有無をそろえたうえで、最終的な総額で比べてください。",
     },
     {
-      title: "補償があることを理由に確認を省きません",
-      desc: "くらしのマーケットの損害賠償補償制度には、店舗の作業が原因ではない事故など、補償が適用されないケースが示されています。伐採110番の請負賠償保険も、適用の範囲は依頼時に確認が必要です。隣家や塀が近い場合は、作業方法と養生を事前に確認します。",
+      title: "保険や補償の確認を省きません",
+      desc: "くらしのマーケットの損害賠償補償制度は2026年12月31日午後4時までで、対象になりえるのは、その時刻までに起き、店舗が運営会社へ届け出た事故です。伐採110番の請負賠償保険も、適用の範囲は依頼時に確認が必要です。隣家や塀が近い場合は、作業方法と養生を事前に確認します。",
     },
     {
       title: "1社だけで決めません",
@@ -175,7 +176,9 @@ const data: KnowArticleData = {
       <a href={CURAMA_TREE} className={A} {...EXT}>「庭木の伐採・抜根を料金と口コミで比較！おすすめ事業者ランキング」</a>・
       <a href={CURAMA_GUARANTEE} className={A} {...EXT}>「損害賠償補償」</a>・
       <a href={MINMA} className={A} {...EXT}>運営会社 みんなのマーケット株式会社</a>
-      （いずれも2026年11月8日確認）。
+      （いずれも2026年11月8日確認）、
+      <a href={CURAMA_END} className={A} {...EXT}>損害賠償補償制度の終了に関するお知らせ（2026年12月17日付）</a>
+      （2026年12月25日確認）。
     </p>,
     <p key="2">
       伐採110番：
@@ -206,7 +209,7 @@ const data: KnowArticleData = {
     },
     {
       q: "作業中に塀や家を傷つけられた場合はどうなりますか？",
-      a: "くらしのマーケットには、くらしのマーケット経由の予約が対象の損害賠償補償制度があり、補償の可否は保険会社の審査で決まるとされています。伐採110番は請負賠償保険に加入していると記載しています。いずれも依頼前に補償の範囲を確認してください。",
+      a: "くらしのマーケットの損害賠償補償制度は2026年12月31日午後4時までで、対象になりえるのは、その時刻までに起き、連絡を受けた店舗が運営会社へ届け出た事故です（2026年12月25日確認）。それ以降の作業は、店舗が加入する保険での対応になるため、予約の前に加入の有無を確かめます。伐採110番は請負賠償保険に加入していると記載しています。いずれも依頼前に補償の範囲を確認してください。",
     },
   ],
   related: [
