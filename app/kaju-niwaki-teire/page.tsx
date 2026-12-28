@@ -154,6 +154,8 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/ringo-sentei/", label: "りんごの剪定", desc: "切る枝の見分け方と若い木の仕立て方" },
+    { href: "/budou-sentei/", label: "ぶどうの剪定", desc: "冬に2〜3芽残す切り方" },
     { href: "/elderflower-sodatekata/", label: "エルダーフラワーの育て方", desc: "植える場所・剪定・毒性の注意" },
     { href: "/juneberry-sentei/", label: "ジューンベリーの剪定", desc: "株立ちを小さく保つ幹の入れ替え" },
     { href: "/kiwi-sentei/", label: "キウイの剪定", desc: "実がなった部分の先で切る冬の剪定" },

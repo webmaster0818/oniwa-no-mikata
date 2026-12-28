@@ -154,6 +154,8 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/clematis-sentei/", label: "クレマチスの剪定", desc: "咲く時期で変わる冬の切り方" },
+    { href: "/budou-sentei/", label: "ぶどうの剪定", desc: "冬に2〜3芽残す切り方" },
     { href: "/tsuru-bara-sentei/", label: "つるバラの剪定", desc: "冬に残す枝と45度の誘引" },
     { href: "/teikakazura-green-curtain/", label: "テイカカズラのグリーンカーテン", desc: "常緑のつるで通年の緑をつくる" },
     {

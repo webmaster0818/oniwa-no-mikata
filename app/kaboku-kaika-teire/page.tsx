@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/clematis-sentei/", label: "クレマチスの剪定", desc: "咲く時期で変わる冬の切り方" },
     { href: "/tsubaki-hana-sakanai/", label: "椿の花が咲かない原因", desc: "花芽の時期と枝葉の茂りすぎ" },
     { href: "/botan-sentei/", label: "牡丹の剪定", desc: "花後の摘み取りと冬の剪定" },
     { href: "/kinshibai-sentei/", label: "キンシバイの剪定", desc: "強剪定で花つきが悪くなる花木" },

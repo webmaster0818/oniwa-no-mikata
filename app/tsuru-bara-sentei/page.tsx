@@ -107,6 +107,7 @@ const data: KnowArticleData = {
     { q: "古い枝は何年で替えますか？", a: "4年くらい以上たった枝からは花を付けるよい枝が出にくいとされています。新しい枝の本数を見ながら、毎年少しずつ入れ替えます。" },
   ],
   related: [
+    { href: "/clematis-sentei/", label: "クレマチスの剪定", desc: "咲く時期で変わる冬の切り方" },
     { href: "/bara-nenkan-schedule/", label: "バラの年間スケジュール", desc: "月ごとの剪定・肥料・病害虫の作業" },
     { href: "/bara-teire-kihon/", label: "庭のバラの手入れの基本", desc: "四季咲きと一季咲きの違い" },
     { href: "/bara-fuyugoshi/", label: "バラの冬越し", desc: "雪への備えと地域で異なる剪定時期" },
