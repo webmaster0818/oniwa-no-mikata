@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/tsuru-bara-sentei/", label: "つるバラの剪定", desc: "冬に残す枝と45度の誘引" },
     { href: "/teikakazura-green-curtain/", label: "テイカカズラのグリーンカーテン", desc: "常緑のつるで通年の緑をつくる" },
     {
       href: "/kuzu-kujo/",

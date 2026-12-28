@@ -188,6 +188,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shakuyaku-hachiue/", label: "芍薬の鉢植え", desc: "鉢の大きさ・植える深さ・肥料" },
     { href: "/tansobyo/", label: "炭疽病", desc: "黒褐色の斑点が雨で広がる病気" },
     { href: "/tsuyu-niwa-teire/", label: "梅雨の庭の手入れ", desc: "湿気の多い時期の作業" },
     { href: "/ajisai-byoki/", label: "アジサイの病気", desc: "葉化病と葉の斑点" },

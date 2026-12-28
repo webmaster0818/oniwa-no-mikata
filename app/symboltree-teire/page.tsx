@@ -153,6 +153,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/juneberry-sentei/", label: "ジューンベリーの剪定", desc: "株立ちを小さく保つ幹の入れ替え" },
     { href: "/pampasgrass-sodatekata/", label: "パンパスグラスの育て方", desc: "株の間隔・刈り戻し・種の管理" },
     { href: "/mimosa-sodatekata/", label: "ミモザの育て方", desc: "花後の剪定と鉢の植え替え" },
     { href: "/kinenju-osusume/", label: "記念樹のおすすめ10種", desc: "樹高・見頃・剪定時期の比較" },

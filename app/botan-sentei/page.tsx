@@ -108,6 +108,7 @@ const data: KnowArticleData = {
     { q: "牡丹の丈を低くするにはどうすればよいですか？", a: "花後に枝の上のほうの芽をつぶし、下の芽を花芽に育てます。冬にその花芽を残して上を切ると、少しずつ低くできます。" },
   ],
   related: [
+    { href: "/shakuyaku-hachiue/", label: "芍薬の鉢植え", desc: "鉢の大きさ・植える深さ・肥料" },
     { href: "/kaboku-kaika-teire/", label: "花木の開花を良くする手入れ", desc: "花が咲かない原因と剪定" },
     { href: "/hachiue-jiue-uekae/", label: "鉢植えから地植えへの植え替え", desc: "植え替えの時期と手順" },
     { href: "/shakunage-sentei/", label: "シャクナゲの剪定", desc: "花後の花がら摘みが大切な花木" },

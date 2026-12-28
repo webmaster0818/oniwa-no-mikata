@@ -158,6 +158,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/juneberry-sentei/", label: "ジューンベリーの剪定", desc: "株立ちを小さく保つ幹の入れ替え" },
     { href: "/egonoki-sentei/", label: "エゴノキの剪定", desc: "同じ初夏の花木" },
     {
       href: "/nanakamado-niwaki/",

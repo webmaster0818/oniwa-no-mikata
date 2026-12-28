@@ -102,6 +102,7 @@ const data: KnowArticleData = {
     { q: "大阪と新潟で冬の剪定時期が違うのはなぜですか？", a: "2つの資料に理由の記載はありません。当サイトでは、雪と寒さの違いによるものと考えています。お住まいの地域の冬の長さに合わせて選んでください。" },
   ],
   related: [
+    { href: "/tsuru-bara-sentei/", label: "つるバラの剪定", desc: "冬に残す枝と45度の誘引" },
     { href: "/bara-uekata/", label: "バラの植え方", desc: "庭に植える時期と土の準備" },
     { href: "/bara-teire-kihon/", label: "庭のバラの手入れの基本", desc: "品種による剪定の考え方の違い" },
     { href: "/bara-fuyugoshi/", label: "バラの冬越し", desc: "冬の置き場所と雪への備え" },

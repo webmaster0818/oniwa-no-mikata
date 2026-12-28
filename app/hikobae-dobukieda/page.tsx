@@ -157,6 +157,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/juneberry-sentei/", label: "ジューンベリーの剪定", desc: "株立ちを小さく保つ幹の入れ替え" },
     { href: "/gekkeiju-sentei/", label: "月桂樹の剪定", desc: "刈り込みに強い常緑樹" },
     { href: "/imieda/", label: "忌み枝とは", desc: "ほかの不要枝との違い" },
     {
