@@ -178,7 +178,7 @@ const data: KnowArticleData = {
     },
   ],
   stepsHeading: "かかり木が起きたときの4つの手順",
-  stepsIntro: <p>ガイドラインの「安全な作業方法の徹底」の記載にもとづく流れです。</p>,
+  stepsIntro: <p>ガイドライン別添2の「安全な作業の徹底」の記載にもとづく流れです。</p>,
   steps: [
     {
       title: "すぐに退避場所を決め、木から離れる",
