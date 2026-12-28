@@ -110,6 +110,7 @@ const data: KnowArticleData = {
     { q: "ハスカップの実はいつ熟しますか？", a: "北海道立林業試験場の資料では6〜7月です。HC1の収穫は6月末〜7月上旬に始まります。埼玉県のスイベルは5月下旬に収穫できています。" },
   ],
   related: [
+    { href: "/elderflower-sodatekata/", label: "エルダーフラワーの育て方", desc: "植える場所・剪定・毒性の注意" },
     { href: "/kaju-niwaki-teire/", label: "庭の果樹の手入れの基本", desc: "実がならないときの見方" },
     { href: "/raspberry-sodatekata/", label: "ラズベリーの育て方", desc: "収穫期で変わる冬の切り方" },
     { href: "/sarunashi-sodatekata/", label: "サルナシ（コクワ）の育て方", desc: "実がつくまでの年数" },

@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/elderflower-sodatekata/", label: "エルダーフラワーの育て方", desc: "植える場所・剪定・毒性の注意" },
     { href: "/juneberry-sentei/", label: "ジューンベリーの剪定", desc: "株立ちを小さく保つ幹の入れ替え" },
     { href: "/kiwi-sentei/", label: "キウイの剪定", desc: "実がなった部分の先で切る冬の剪定" },
     { href: "/lemon-sodatekata/", label: "レモンの木の育て方", desc: "植え付け・寒さ対策・剪定" },
