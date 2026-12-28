@@ -6,17 +6,18 @@ const PATH = "/edaoroshi/";
 const A = "text-[#2D7F3E] underline";
 const KUMAMOTO = "https://www.city.kumamoto.jp/kiji00350660/5_50660_362740_up_KSOTQ8RX.pdf";
 const SAITAMA = "https://www.pref.saitama.lg.jp/documents/4144/gairozyusenntei1.pdf";
+const PARK = "https://www.mlit.go.jp/toshi/park/content/001742862.pdf";
 const ASHIYA = "https://www.city.ashiya.lg.jp/gairoju/documents/gairojyu_kihonsyo.pdf";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "枝下ろしとは｜太い枝を付け根から切り落とす剪定。二段切りで裂けを防ぐ｜お庭のミカタ",
+    absolute: "枝おろし（枝下ろし）とは｜太い枝を付け根から切り落とす剪定。時期と二段切りの手順｜お庭のミカタ",
   },
   description:
-    "枝下ろし（枝おろし剪定）の意味と手順を、熊本市の樹木管理ガイドラインと埼玉県の街路樹剪定マニュアルをもとに整理しました。透かし剪定との関係、切る位置、二段切り、ぶつ切りとの違いをまとめています。",
+    "枝おろし（枝下ろし・枝降ろし）とは、鋸を使って太い枝を幹の付け根から切り落とす剪定です。行う時期、おろす枝の選び方、樹皮の裂けを防ぐ二段切り、枝打ちや透かし剪定との違いを、国土交通省・埼玉県・熊本市の資料をもとに整理しました。",
   alternates: { canonical: `${SITE}${PATH}` },
   openGraph: {
-    title: "枝下ろしとは",
+    title: "枝おろし（枝下ろし）とは｜太い枝を付け根から切り落とす剪定。時期と二段切りの手順",
     description:
       "熊本市のガイドラインは、剪定鋏では切れない太い枝を付け根から大きく切り落とす場合を「枝下ろし」としています。",
     url: `${SITE}${PATH}`,
@@ -63,7 +64,7 @@ const table = (
 const data: KnowArticleData = {
   slug: "edaoroshi",
   published: "2026-11-27",
-  updatedLabel: "2026年11月27日",
+  updatedLabel: "2026年12月28日",
   h1: "枝下ろしとは｜太い枝を付け根から切り落とす剪定。二段切りで裂けを防ぐ",
   breadcrumbLabel: "枝下ろしとは",
   tagChips: ["枝下ろし", "枝おろし剪定", "太い枝", "透かし剪定", "二段切り"],
@@ -73,7 +74,10 @@ const data: KnowArticleData = {
   lead: (
     <>
       <p className="mb-4">
-        枝下ろしは、<Hl>剪定鋏では切れない太い枝を、付け根から大きく切り落とす剪定</Hl>です。熊本市のガイドラインは、剪定鋏では切れない太い枝を付け根から大きく切り落とす場合を「枝下ろし」とし、鋸で枝下ろしを行ってから大透かし・中透かし・小透かしへ進む手順を示しています（出典：<a href={KUMAMOTO} className={A} target="_blank" rel="noopener noreferrer">熊本市 公共施設樹木の維持管理ガイドライン（PDF）</a>、2026年11月27日確認）。
+        枝おろし（枝下ろし・枝降ろし）とは、<Hl>剪定鋏では切れない太い枝を、鋸で付け根から切り落とす剪定</Hl>です。混みすぎた枝、枯れた枝、通行や電線の妨げになる枝を減らすために行います。落葉樹では、寒さの最も厳しい時期を除いた落葉期が目安です。
+      </p>
+      <p className="mb-4">
+        熊本市のガイドラインは、剪定鋏では切れない太い枝を付け根から大きく切り落とす場合を「枝下ろし」とし、鋸で枝下ろしを行ってから大透かし・中透かし・小透かしへ進む手順を示しています（出典：<a href={KUMAMOTO} className={A} target="_blank" rel="noopener noreferrer">熊本市 公共施設樹木の維持管理ガイドライン（PDF）</a>、2026年11月27日確認）。
       </p>
       <p>
         埼玉県の街路樹剪定マニュアルは「枝おろし剪定」を、密度の高い混み枝や建築限界にかかる下枝などを<Hl>「主枝を主幹の付根部分から切り取る剪定」</Hl>と説明し、邪魔になる下枝や枯れ枝を剪定鋸などで切るときに行うとしています（出典：<a href={SAITAMA} className={A} target="_blank" rel="noopener noreferrer">埼玉県「街路樹剪定マニュアル」（PDF）</a>、同日確認）。
@@ -109,6 +113,48 @@ const data: KnowArticleData = {
     {
       title: "ぶつ切りとは違う",
       desc: "芦屋市の基本書は、太い枝や幹の途中で切ることを「ぶつ切り」とし、傷口が大きく材質腐朽病菌が侵入しやすいため基本的に採用しないとしています。",
+    },
+  ],
+  extraSections: [
+    {
+      heading: "枝おろしの時期と、おろす枝の選び方",
+      body: (
+        <>
+          <p className="mb-4">
+            国土交通省の公園緑地工事共通仕様書は、鋸を使う透かしを「枝降ろし（鋸透かし）」と呼び、剪定の方法の一つに挙げています。剪定の時期は、原則として次のとおりです（出典：<a href={PARK} className={A} target="_blank" rel="noopener noreferrer">国土交通省「公園緑地工事共通仕様書」令和6年5月（PDF）</a>、2026年12月28日確認）。
+          </p>
+          <div className="overflow-x-auto mb-4">
+            <table className="w-full text-sm border-collapse">
+              <thead>
+                <tr className="bg-[#f3f7f1]">
+                  <th className="border px-2 py-2 text-left">木の種類</th>
+                  <th className="border px-2 py-2 text-left">剪定の時期（原則）</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td className="border px-2 py-2">落葉樹</td>
+                  <td className="border px-2 py-2">厳寒期を除く落葉期と、その年の枝が伸びきった夏</td>
+                </tr>
+                <tr>
+                  <td className="border px-2 py-2">常緑樹</td>
+                  <td className="border px-2 py-2">厳寒期を除き、春の新しい枝の伸びが止まる時期か初秋</td>
+                </tr>
+                <tr>
+                  <td className="border px-2 py-2">針葉樹</td>
+                  <td className="border px-2 py-2">厳寒期を除く初冬か春先</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="mb-4">
+            おろす枝は、<Hl>枯れ枝、病気や虫の害がひどい枝、風通しや日当たり・通行・電線の妨げになる枝、折れて危険になりそうな枝</Hl>から選びます。同じ仕様書が、主に剪定すべき枝として挙げているものです。
+          </p>
+          <p>
+            太い枝の切り方は、切る予定の位置の数十cm上で先に切って枝先を軽くし、そのあと切り直すとしています。切る位置は、傷口がふさがりやすいよう、幹に沿わせず付け根の膨らみ（ブランチカラー）を残します。折れて木に引っかかったままの枝は、<Link href="/kakarigi/" className={A}>かかり枝</Link>として早めに取り除く対象です。
+          </p>
+        </>
+      ),
     },
   ],
   stepsHeading: "枝下ろしの4つの手順",
@@ -159,6 +205,14 @@ const data: KnowArticleData = {
   ctaText: "鋸を使う太い枝の切り落としや、高い位置の枝の作業は、業者に任せると安心です。",
   faqHeading: "枝下ろしでよくある質問",
   faqs: [
+    {
+      q: "枝おろしはいつ行えばよいですか？",
+      a: "国土交通省の公園緑地工事共通仕様書は、落葉樹は厳寒期を除く落葉期と枝が伸びきった夏、常緑樹は春の枝の伸びが止まる時期か初秋、針葉樹は初冬か春先を原則としています。花や実を楽しむ木は、花芽のつく時期も確かめて決めます。",
+    },
+    {
+      q: "枝おろしと枝打ちの違いは何ですか？",
+      a: "枝おろしは、樹形を整えたり妨げになる枝を減らしたりするために、太い枝を選んで付け根から切る剪定です。枝打ちは、スギやヒノキなどの幹の下の方の枝を落とす林業の作業を指します。",
+    },
     {
       q: "枝下ろしとは何ですか？",
       a: "熊本市のガイドラインは、剪定鋏では切れない太い枝を付け根から大きく切り落とす場合を「枝下ろし」としています。埼玉県のマニュアルは「主枝を主幹の付根部分から切り取る剪定」と説明しています。",

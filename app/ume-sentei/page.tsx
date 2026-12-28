@@ -5,29 +5,41 @@ import KnowArticle, { Hl, SITE, type KnowArticleData } from "../components/KnowA
 const PATH = "/ume-sentei/";
 const A = "text-[#2D7F3E] underline";
 const YAMATO = "https://www.city.yamato.lg.jp/material/files/group/26/000050751.pdf";
+const PARK = "https://www.mlit.go.jp/toshi/park/content/001742862.pdf";
+const JMA = "https://www.data.jma.go.jp/sakura/data/phn_000.html";
 const WAKAYAMA = "https://www.pref.wakayama.lg.jp/prefg/070100/070109/kanko/h20joho_d/fil/20p4.pdf";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "梅（ウメ）の剪定は11〜12月の落葉期が適期｜徒長枝は根元から、花ウメは花後に切り戻し｜お庭のミカタ",
+    absolute: "梅の木の剪定時期は11〜12月の落葉期｜12月に切る枝、年明けの注意、花後の切り戻し｜お庭のミカタ",
   },
   description:
-    "梅（ウメ）の剪定時期と切り方をまとめました。大和市の園芸相談の回答では、剪定の適期は11〜12月、花を見るウメは12月に枝を整え花後に切り戻すとしています。徒長枝の切り方と、和歌山県の研究にある「弱い剪定を続けた場合」の影響もあわせて解説します。",
+    "梅の木の剪定は、葉が落ちた11〜12月が適期です。12月に切る枝と残す枝、花ウメの花後の切り戻し、しだれ梅の芽の選び方を整理しました。年内に切れなかったときの目安になる、各地のうめの開花日（気象庁）も掲載しています。",
   alternates: { canonical: `${SITE}${PATH}` },
   openGraph: {
-    title: "梅（ウメ）の剪定は11〜12月の落葉期が適期",
+    title: "梅の木の剪定時期は11〜12月の落葉期｜12月に切る枝、年明けの注意、花後の切り戻し",
     description:
-      "ウメの剪定時期、徒長枝の扱い、花ウメの花後の切り戻しを公的資料をもとに整理しました。",
+      "12月に切る枝と残す枝、花ウメの花後の切り戻し、各地のうめの開花日を公的資料をもとに整理しました。",
     url: `${SITE}${PATH}`,
     type: "article",
     images: ["/images/kv-top.jpg"],
   },
 };
 
+const BLOOM: { place: string; normal: string; y2026: string }[] = [
+  { place: "仙台", normal: "3月1日", y2026: "2月20日" },
+  { place: "東京", normal: "1月22日", y2026: "1月14日" },
+  { place: "横浜", normal: "2月1日", y2026: "1月13日" },
+  { place: "名古屋", normal: "1月28日", y2026: "1月17日" },
+  { place: "大阪", normal: "2月13日", y2026: "2月13日" },
+  { place: "広島", normal: "2月6日", y2026: "2月12日" },
+  { place: "福岡", normal: "1月31日", y2026: "1月18日" },
+];
+
 const data: KnowArticleData = {
   slug: "ume-sentei",
   published: "2026-11-19",
-  updatedLabel: "2026年11月19日",
+  updatedLabel: "2026年12月28日",
   h1: "梅（ウメ）の剪定は11〜12月の落葉期が適期｜徒長枝は根元から、花ウメは花後に切り戻し",
   breadcrumbLabel: "梅（ウメ）の剪定",
   tagChips: ["ウメ", "梅", "果樹", "花木", "剪定時期"],
@@ -36,6 +48,9 @@ const data: KnowArticleData = {
     "ウメの剪定時期と切り方を、大和市の園芸相談の回答と和歌山県農林水産総合技術センターの研究成果をもとに解説。落葉期の剪定、徒長枝の扱い、花ウメの花後の切り戻し、避けたいことをまとめた記事です。",
   lead: (
     <>
+      <p className="mb-4">
+        <Hl>12月に切るのは、上向き・下向きの枝、陰になった細い枝、根元から勢いよく伸びた徒長枝</Hl>です。短い枝は残します。年内に切れなかった花ウメは、花が終わってから切り戻します。
+      </p>
       <p className="mb-4">
         梅（ウメ）の剪定は、<Hl>葉が落ちた11〜12月</Hl>が中心です。大和市が公開している園芸相談の事例（果樹）では、実の収穫後の6月に剪定していて花が咲かないという相談に対し、「開花しないのは剪定の仕方のせい」「<Hl>６月は間引き位で、１１～１２月が適期</Hl>」と回答しています（出典：<a href={YAMATO} className={A} target="_blank" rel="noopener noreferrer">大和市 園芸相談の事例《果樹》（PDF）</a>、2026年11月19日確認）。
       </p>
@@ -76,6 +91,52 @@ const data: KnowArticleData = {
     {
       title: "弱い剪定を続けると、樹勢が落ちることがある",
       desc: "和歌山県の研究成果では、間引き主体の弱剪定を連年行った「南高」は、強剪定の木に比べて徒長枝が少なく、樹冠の拡大が見られず、収量は当初多いものの樹勢の低下で次第に減少したとしています。",
+    },
+  ],
+  extraSections: [
+    {
+      heading: "12月に切れなかったときの目安と、各地のうめの開花日",
+      body: (
+        <>
+          <p className="mb-4">
+            国土交通省の公園緑地工事共通仕様書は、落葉樹の剪定時期を原則として<Hl>「厳寒期を除く落葉期」と、その年の枝が伸びきった夏</Hl>としています。花木は、花芽ができる時期と花芽がつく位置に注意することも定めています（出典：<a href={PARK} className={A} target="_blank" rel="noopener noreferrer">国土交通省「公園緑地工事共通仕様書」令和6年5月（PDF）</a>、2026年12月28日確認）。公園の工事向けの基準ですが、庭の木でも、寒さが最も厳しい時期に太い枝をまとめて切ることは避けるという目安になります。
+          </p>
+          <p className="mb-4">
+            花を楽しむウメは、年が明けると開花が近づきます。気象庁の観測では、うめの開花日は次のとおりです。つぼみがふくらんでいれば、花を見てから花後に切り戻す方が、花を落とさずに済みます。
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border-collapse">
+              <thead>
+                <tr className="bg-[#f3f7f1]">
+                  <th className="border px-2 py-2 text-left">地点</th>
+                  <th className="border px-2 py-2 text-left">平年の開花日</th>
+                  <th className="border px-2 py-2 text-left">2026年の開花日</th>
+                </tr>
+              </thead>
+              <tbody>
+                {BLOOM.map((r) => (
+                  <tr key={r.place}>
+                    <td className="border px-2 py-2">{r.place}</td>
+                    <td className="border px-2 py-2">{r.normal}</td>
+                    <td className="border px-2 py-2">{r.y2026}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs mt-2 text-gray-600">
+            気象庁「うめの開花日」（<a href={JMA} className={A} target="_blank" rel="noopener noreferrer">気象庁ホームページ</a>、2026年12月28日確認）を加工して作成。平年の開花日は、2026年の観測日と平年差から計算しました。開花日は、標本木に5〜6輪の花が咲いた最初の日です。白い花のうめが対象で、品種や庭の日当たりによって前後します。
+          </p>
+        </>
+      ),
+    },
+    {
+      heading: "しだれ梅は、内側を向いた芽の上で切る",
+      body: (
+        <p>
+          枝を途中で切るときは、残す芽の向きで次に伸びる枝の方向が決まります。国土交通省の同じ仕様書は、<Hl>枝は外芽（外側を向いた芽）のすぐ上で切り、しだれる木は内芽で切る</Hl>としています。しだれ梅も、剪定の時期はほかのウメと同じく、12月に不要な枝を整理し、花が終わってから切り戻すのが目安です。
+        </p>
+      ),
     },
   ],
   stepsHeading: "ウメを剪定する4つの手順",
@@ -131,6 +192,14 @@ const data: KnowArticleData = {
     "ウメの剪定は、葉が落ちた11〜12月が目安です。他の庭木の手入れとまとめて依頼する場合は、ウメの作業時期と目的（花か実か）を伝えたうえで日程を相談すると安心です。",
   faqHeading: "梅（ウメ）の剪定のよくある質問",
   faqs: [
+    {
+      q: "梅の木は12月に剪定しても大丈夫ですか？",
+      a: "12月は適期に入ります。大和市の園芸相談の回答では11〜12月が適期で、花を見るウメも12月に枝を整えるとしています。短い枝は残し、上向き・下向きの枝や徒長枝を整理します。",
+    },
+    {
+      q: "梅の木の葉が落ちる時期はいつですか？",
+      a: "剪定の適期とされる11〜12月が、葉の落ちる時期の目安です。落葉の時期は地域や年の気温で前後するため、葉が落ちて枝の並びが見えるようになってから切ります。",
+    },
     {
       q: "ウメの剪定はいつがよいですか？",
       a: "大和市の園芸相談の回答では、11〜12月が適期としています。花を見るウメは12月に枝を整える剪定をし、花後に切り戻し剪定を行うとしています。",
