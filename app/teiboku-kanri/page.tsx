@@ -127,7 +127,7 @@ const data: KnowArticleData = {
       料金の考え方として、低木の手入れは本数・大きさ・範囲で見積もられるのが一般的です。当サイトの各社紹介ページ作成時の調査では、<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>が剪定1本550円〜、<Link href="/agents/sentei-110ban/" className="text-[#2D7F3E] underline">剪定110番</Link>が剪定1本4,000円〜（税込・出張費は地域により別途の場合あり）という掲載値を確認していますが、いずれも最低価格であり、低木の数が多い場合や刈り込み面積で見積もる場合は総額が変わります。見積もり時には、対象の本数・範囲と処分費の扱いを必ず確認してください。比較の考え方は<Link href="/niwa-mitsumori-mikata/" className="text-[#2D7F3E] underline">剪定・伐採の見積もりの見方</Link>で解説しています。
     </p>,
     <p key="3">
-      高木の剪定や生垣の刈り込みとまとめて依頼すると、出張の回数を減らせて効率的です。年間を通じた手入れを依頼する場合は、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>や<Link href="/agents/duskin/" className="text-[#2D7F3E] underline">ダスキン</Link>のような定期管理サービスも選択肢になります。業者選びの全体像は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>を、福岡など都市別の依頼は<Link href="/area/fukuoka/" className="text-[#2D7F3E] underline">福岡の庭業者まとめ</Link>をあわせて参考にしてください。
+      高木の剪定や生垣の刈り込みとまとめて依頼すると、出張の回数を減らせて効率的です。年間を通じた手入れを依頼する場合は、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>のような定期管理サービスも選択肢になります。業者選びの全体像は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>を、福岡など都市別の依頼は<Link href="/area/fukuoka/" className="text-[#2D7F3E] underline">福岡の庭業者まとめ</Link>をあわせて参考にしてください。
     </p>,
   ],
   ctaHeading: "植え込みの手入れが追いつかない場合は、まとめて業者にご相談ください",

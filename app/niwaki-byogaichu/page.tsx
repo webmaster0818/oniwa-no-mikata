@@ -124,7 +124,7 @@ const data: KnowArticleData = {
       <Hl>毒毛を持つ可能性のある毛虫の大量発生、ハチの巣が絡むケース、高くて手が届かない木の被害、幹内部の食害が疑われるケース、原因不明の弱り</Hl>は、自力で対処できる範囲を超えています。特に毛虫の大量発生は、市販スプレーで近づいて対処しようとして被害に遭う例が多いため、防護装備と経験のある業者に任せることをおすすめします。幹内部の被害は、対処に加えて「その木を残せるかどうか」の判断が必要になることもあります。
     </p>,
     <p key="2">
-      依頼先としては、剪定とあわせて消毒・施肥に対応するサービスが便利です。当サイトで紹介している中では、<Link href="/agents/sentei-110ban/" className="text-[#2D7F3E] underline">剪定110番</Link>が剪定・消毒・施肥に対応し、<Link href="/agents/duskin/" className="text-[#2D7F3E] underline">ダスキン</Link>や<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>は病害虫の予防・駆除や庭木の健康診断を含むトータル管理に対応しています。料金は被害の状況・木の大きさ・本数により異なるため、症状の写真を用意して、作業内容と総額を見積もりでご確認ください。
+      依頼先としては、剪定とあわせて消毒・施肥に対応するサービスが便利です。当サイトで紹介している中では、<Link href="/agents/sentei-110ban/" className="text-[#2D7F3E] underline">剪定110番</Link>が剪定・消毒・施肥に対応し、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>は病害虫の予防・駆除や庭木の健康診断を含むトータル管理に対応しています。料金は被害の状況・木の大きさ・本数により異なるため、症状の写真を用意して、作業内容と総額を見積もりでご確認ください。
     </p>,
     <p key="3">
       毎年同じ木に病害虫が出る場合は、単発の駆除を繰り返すより、剪定・消毒・施肥をセットにした年間管理で予防する考え方もあります。業者ごとの特徴は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>で、東京都内での依頼は<Link href="/area/tokyo/" className="text-[#2D7F3E] underline">東京の庭業者まとめ</Link>で確認できます。
@@ -198,7 +198,7 @@ const data: KnowArticleData = {
     {
       href: "/agents/duskin/",
       label: "ダスキンの庭木・剪定の料金・対応",
-      desc: "病害虫の予防・駆除を含むトータルケアに対応",
+      desc: "庭木の剪定の標準料金と、公式サイトに記載の未対応地域",
     },
     {
       href: "/agents/",

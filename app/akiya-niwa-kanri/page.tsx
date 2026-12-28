@@ -127,7 +127,7 @@ const data: KnowArticleData = {
       費用は庭の広さ・草丈・庭木の本数と高さ・処分量によって大きく変わるため、必ず総額の見積もりをご確認ください。当サイトの各社紹介ページ作成時の調査では、<Link href="/agents/kusakari-110ban/" className="text-[#2D7F3E] underline">草刈り110番</Link>が草刈り163円/平米〜（税込）、<Link href="/agents/sentei-110ban/" className="text-[#2D7F3E] underline">剪定110番</Link>が剪定1本4,000円〜（税込・出張費は地域により別途の場合あり）、<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>が剪定1本550円〜・伐採3,300円〜という掲載値を確認しています。いずれも最低価格であり、放置期間が長い庭は草丈や枝の量によって総額が変わります。<Hl>放置期間が長いほど費用は増える傾向にあるため、定期化して1回あたりの作業量を減らすほうが合理的</Hl>です。
     </p>,
     <p key="3">
-      年間を通じた管理を任せたい場合は、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>や<Link href="/agents/duskin/" className="text-[#2D7F3E] underline">ダスキン</Link>のような定期管理に対応するサービスも選択肢になります。見積もりの比較方法は<Link href="/niwa-mitsumori-mikata/" className="text-[#2D7F3E] underline">見積もりの見方の記事</Link>を、業者選びの全体像は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>をご参照ください。
+      年間を通じた管理を任せたい場合は、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>のような定期管理に対応するサービスも選択肢になります。見積もりの比較方法は<Link href="/niwa-mitsumori-mikata/" className="text-[#2D7F3E] underline">見積もりの見方の記事</Link>を、業者選びの全体像は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>をご参照ください。
     </p>,
   ],
   ctaHeading: "遠方の庭の管理は、荒れる前の定期依頼をおすすめします",

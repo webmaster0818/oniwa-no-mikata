@@ -127,7 +127,7 @@ const data: KnowArticleData = {
       「枯れかけているのか、水切れなのか判断できない」という場合は、<Link href="/niwaki-kareta/" className="text-[#2D7F3E] underline">庭木が枯れたかどうかの見分け方</Link>を参考に枝の状態を確認しつつ、大きな木や大切な木は早めに専門業者へ相談してください。多くの業者は見積もりの際に木の状態も見てくれます。当サイトの各社紹介ページ作成時の調査では、<Link href="/agents/sentei-110ban/" className="text-[#2D7F3E] underline">剪定110番</Link>が剪定1本4,000円〜（税込・出張費は地域により別途の場合あり）、<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>が剪定1本550円〜という掲載値を確認しており、剪定や手入れとあわせて相談する形が取りやすくなっています。
     </p>,
     <p key="3">
-      日々の水やりは自分で行いつつ、剪定・施肥・病害虫対策といった専門性のある手入れは業者に任せる、という分担も現実的です。<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>や<Link href="/agents/duskin/" className="text-[#2D7F3E] underline">ダスキン</Link>のような定期管理プランのあるサービスであれば、年間を通じた手入れの計画ごと相談できます。施肥の考え方は<Link href="/niwaki-hiryo/" className="text-[#2D7F3E] underline">庭木の肥料・施肥の基礎</Link>にまとめています。業者選びの全体像は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>、東京都内での依頼は<Link href="/area/tokyo/" className="text-[#2D7F3E] underline">東京の庭業者まとめ</Link>をご覧ください。
+      日々の水やりは自分で行いつつ、剪定・施肥・病害虫対策といった専門性のある手入れは業者に任せる、という分担も現実的です。<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>のような定期管理プランのあるサービスであれば、年間を通じた手入れの計画ごと相談できます。施肥の考え方は<Link href="/niwaki-hiryo/" className="text-[#2D7F3E] underline">庭木の肥料・施肥の基礎</Link>にまとめています。業者選びの全体像は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>、東京都内での依頼は<Link href="/area/tokyo/" className="text-[#2D7F3E] underline">東京の庭業者まとめ</Link>をご覧ください。
     </p>,
   ],
   ctaHeading: "水やりだけで改善しない庭木の不調は、専門業者による確認をおすすめします",

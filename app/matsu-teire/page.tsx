@@ -128,7 +128,7 @@ const data: KnowArticleData = {
       依頼のタイミングは、みどり摘みなら春、もみあげなら秋から年末が中心になりますが、<Hl>年末前は庭業者の繁忙期にあたるため、1か月以上前から見積もりを取り始める</Hl>と予定を確保しやすくなります。料金は松の高さ・仕立ての複雑さ・状態によって大きく変わるため、必ず作業前に総額をご確認ください。当サイトの各社紹介ページ作成時の調査では、<Link href="/agents/sentei-110ban/" className="text-[#2D7F3E] underline">剪定110番</Link>が剪定1本4,000円〜（税込・出張費は地域により別途の場合あり）、<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>が剪定1本550円〜という掲載値を確認していますが、いずれも最低価格であり、手間のかかる松は見積もりでの確認が前提です。
     </p>,
     <p key="3">
-      毎年の手入れを続ける前提の木である以上、単発ではなく<Hl>毎年同じ業者に依頼する関係を作る</Hl>と、松の状態を踏まえた継続的な管理がしやすくなります。<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>や<Link href="/agents/duskin/" className="text-[#2D7F3E] underline">ダスキン</Link>のような年間管理・定期手入れに対応するサービスに組み込む方法もあります。業者選びの全体像は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>を、東京都内での依頼は<Link href="/area/tokyo/" className="text-[#2D7F3E] underline">東京の庭業者まとめ</Link>を参考にしてください。
+      毎年の手入れを続ける前提の木である以上、単発ではなく<Hl>毎年同じ業者に依頼する関係を作る</Hl>と、松の状態を踏まえた継続的な管理がしやすくなります。<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>のような年間管理・定期手入れに対応するサービスに組み込む方法もあります。業者選びの全体像は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>を、東京都内での依頼は<Link href="/area/tokyo/" className="text-[#2D7F3E] underline">東京の庭業者まとめ</Link>を参考にしてください。
     </p>,
   ],
   ctaHeading: "松の手入れに不安がある場合は、状態の見立てを含めて業者にご相談ください",

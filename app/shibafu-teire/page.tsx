@@ -127,7 +127,7 @@ const data: KnowArticleData = {
       単発で依頼する場合、伸びた芝や雑草の刈り取りは草刈り系のサービスが対応します。当サイトの各社紹介ページ作成時の調査では、<Link href="/agents/kusakari-110ban/" className="text-[#2D7F3E] underline">草刈り110番</Link>が1平米163円〜（税込）という掲載値で、刈った後の防草対策や定期メンテナンスプランにも対応しています。芝刈り・施肥・エアレーションといった芝生の管理メニューをどこまで依頼できるかは業者により異なるため、見積もり時に「芝生として維持したいのか、単に短くしたいのか」を伝えて作業内容をご確認ください。
     </p>,
     <p key="3">
-      芝生を含む庭全体を年間通して管理してほしい場合は、<Link href="/agents/duskin/" className="text-[#2D7F3E] underline">ダスキン</Link>のように芝生管理を含むトータルケアに対応するサービスや、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>のように芝刈りを含む定額制年間管理プランのあるサービスが候補になります。料金は面積・状態・プラン内容により異なるため、複数社の見積もりで総額と作業範囲を比較するのがおすすめです。業者ごとの特徴は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>を参考にしてください。
+      芝生を含む庭全体を年間通して管理してほしい場合は、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>のように芝刈りを含む定額制年間管理プランのあるサービスが候補になります。料金は面積・状態・プラン内容により異なるため、複数社の見積もりで総額と作業範囲を比較するのがおすすめです。業者ごとの特徴は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>を参考にしてください。
     </p>,
   ],
   ctaHeading: "芝刈りが追いつかない場合は業者への依頼も選択肢です",
@@ -211,7 +211,7 @@ const data: KnowArticleData = {
     {
       href: "/agents/duskin/",
       label: "ダスキンの庭木・剪定の料金・対応",
-      desc: "芝生管理を含むトータルケアに対応",
+      desc: "庭木の剪定の標準料金と、公式サイトに記載の未対応地域",
     },
     {
       href: "/shibafu-bubun-gare/",

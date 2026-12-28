@@ -128,7 +128,7 @@ const data: KnowArticleData = {
       剪定で対応する場合は<Link href="/agents/sentei-110ban/" className="text-[#2D7F3E] underline">剪定110番</Link>（1本4,000円〜・税込の掲載料金）や<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>（剪定550円〜・伐採3,300円〜の掲載料金）、木そのものを整理する場合は<Link href="/agents/bassai-110ban/" className="text-[#2D7F3E] underline">伐採110番</Link>が相談先の候補です。依頼時に<Hl>「落ち葉の量を減らしたい」「隣家側と側溝の上を優先したい」と目的を伝える</Hl>と、単に形を整えるだけでない提案を受けやすくなります。金額は木の高さ・本数で変わるため、無料見積もりでご確認ください。
     </p>,
     <p key="3">
-      年間を通した掃除まで含めて任せたい場合は、<Link href="/agents/duskin/" className="text-[#2D7F3E] underline">ダスキン</Link>のような年間管理プランを持つサービスや、作業単位で依頼できる<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>も選択肢です。掲載各社の比較は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧</Link>、地域から探す場合は<Link href="/area/sapporo/" className="text-[#2D7F3E] underline">札幌の庭業者まとめ</Link>や<Link href="/area/osaka/" className="text-[#2D7F3E] underline">大阪の庭業者まとめ</Link>をご覧ください。
+      庭木の剪定を1回単位で依頼する場合は<Link href="/agents/duskin/" className="text-[#2D7F3E] underline">ダスキン</Link>、掃除などを作業単位で依頼する場合は<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>も選択肢です。掲載各社の比較は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧</Link>、地域から探す場合は<Link href="/area/sapporo/" className="text-[#2D7F3E] underline">札幌の庭業者まとめ</Link>や<Link href="/area/osaka/" className="text-[#2D7F3E] underline">大阪の庭業者まとめ</Link>をご覧ください。
     </p>,
   ],
   ctaHeading: "落ち葉の原因となる枝は、業者の剪定で整理できます",

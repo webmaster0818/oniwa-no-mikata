@@ -128,7 +128,7 @@ const data: KnowArticleData = {
       依頼先としては、植木屋・造園業者のほか、剪定とあわせて消毒に対応するサービスがあります。当サイトで紹介している<Link href="/agents/sentei-110ban/" className="text-[#2D7F3E] underline">剪定110番</Link>や<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>のような全国対応サービスでも、庭木の消毒の相談が可能とされています。消毒の料金は木の本数・高さ・薬剤の種類によって変わるため、<Hl>症状の写真を添えて無料見積もりで総額を確認する</Hl>と確実です。剪定と消毒をまとめて依頼すると、枝の整理による予防効果と合わせて庭全体の管理がしやすくなります。
     </p>,
     <p key="3">
-      毎年同じ木に同じ病害虫が出る場合は、単発の散布よりも、剪定・施肥を含めた年間管理の相談が根本対策になります。<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>や<Link href="/agents/duskin/" className="text-[#2D7F3E] underline">ダスキン</Link>のような定期管理に対応するサービスも選択肢です。地域の事業者を比較したい場合は<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>のようなマッチング型も使えます。名古屋市周辺での依頼は<Link href="/area/nagoya/" className="text-[#2D7F3E] underline">名古屋の庭業者まとめ</Link>も参考にしてください。
+      毎年同じ木に同じ病害虫が出る場合は、単発の散布よりも、剪定・施肥を含めた年間管理の相談が根本対策になります。<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>のような定期管理に対応するサービスも選択肢です。地域の事業者を比較したい場合は<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>のようなマッチング型も使えます。名古屋市周辺での依頼は<Link href="/area/nagoya/" className="text-[#2D7F3E] underline">名古屋の庭業者まとめ</Link>も参考にしてください。
     </p>,
   ],
   ctaHeading: "庭木の病害虫は原因の判断から業者に任せる",

@@ -125,7 +125,7 @@ const data: KnowArticleData = {
       年間カレンダーを作ると、<Hl>自分で行うと危険な作業や重労働の作業が、毎年決まった時期に発生する</Hl>ことが分かります。高所や大木の剪定、伐採、広い面積の草刈り、蜂の巣の対処などは外注候補の代表です。毎年発生する作業なら、その都度業者を探すより、同じ業者に継続して依頼するほうが、庭の状態を把握してもらえるため相談が円滑になります。料金の目安として、当サイトの各社紹介ページ作成時の調査では、<Link href="/agents/sentei-110ban/" className="text-[#2D7F3E] underline">剪定110番</Link>が剪定1本4,000円〜（税込・出張費は地域により別途の場合あり）、<Link href="/agents/kusakari-110ban/" className="text-[#2D7F3E] underline">草刈り110番</Link>が草刈り1平米163円〜（税込）という掲載値を確認しています。剪定・草刈り・芝刈りを1つの窓口で相談したい場合は、加盟店を紹介する<Link href="/agents/oniwa-110ban/" className="text-[#2D7F3E] underline">お庭110番</Link>もあり、作業する会社名は紹介のあとに確認します。
     </p>,
     <p key="2">
-      作業の種類が多い庭では、<Hl>剪定・草刈り・掃除などをまとめて任せられる年間管理・定期手入れのサービス</Hl>も選択肢になります。当サイトの調査では、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>が定期的な手入れに対応する庭のお手入れサービスとして、<Link href="/agents/duskin/" className="text-[#2D7F3E] underline">ダスキン</Link>が年間管理プランで庭のトータルケアに対応する大手サービスとして知られています。単発依頼とどちらが合うかは、庭の規模と発生する作業の頻度次第です。年間カレンダーを見せて相談すれば、必要な回数や内容の提案を受けやすくなります。
+      作業の種類が多い庭では、<Hl>剪定・草刈り・掃除などをまとめて任せられる年間管理・定期手入れのサービス</Hl>も選択肢になります。当サイトの調査では、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>が定期的な手入れに対応する庭のお手入れサービスです。単発依頼とどちらが合うかは、庭の規模と発生する作業の頻度次第です。年間カレンダーを見せて相談すれば、必要な回数や内容の提案を受けやすくなります。
     </p>,
     <p key="3">
       依頼時期の計画では、<Hl>繁忙期（春から初夏、年末前など）の作業は1か月以上前に見積もりを開始する</Hl>ことをおすすめします。複数の作業を同じタイミングにまとめると、出張の回数が減って効率的な場合もあります。見積もりの比較方法は<Link href="/niwa-mitsumori-mikata/" className="text-[#2D7F3E] underline">見積もりの見方の記事</Link>を、業者選びの全体像は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>を、京都市での依頼は<Link href="/area/kyoto/" className="text-[#2D7F3E] underline">京都の庭業者まとめ</Link>を参考にしてください。

@@ -127,7 +127,7 @@ const data: KnowArticleData = {
       依頼のタイミングとしては、剪定の繁忙期（春から初夏、年末前など）は予約が混みやすいため、<Hl>適期の1か月ほど前に見積もりを取り始める</Hl>と余裕をもって進められます。料金は樹種・高さ・本数・庭の状況により変わるため、必ず作業前に総額の見積もりをご確認ください。当サイトの各社紹介ページ作成時の調査では、<Link href="/agents/sentei-110ban/" className="text-[#2D7F3E] underline">剪定110番</Link>が剪定1本4,000円〜（税込・出張費は地域により別途の場合あり）、<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>が剪定1本550円〜という掲載値を確認していますが、いずれも最低価格であり、実際の総額は木の状態で変わります。
     </p>,
     <p key="3">
-      複数の木の適期が異なり、年に何度も依頼するのが負担な場合は、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>や<Link href="/agents/duskin/" className="text-[#2D7F3E] underline">ダスキン</Link>のような年間管理プランのあるサービスに、時期の管理ごと任せる方法もあります。業者選びの全体像は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>を、東京都内での依頼は<Link href="/area/tokyo/" className="text-[#2D7F3E] underline">東京の庭業者まとめ</Link>をあわせて参考にしてください。
+      複数の木の適期が異なり、年に何度も依頼するのが負担な場合は、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>のような年間管理プランのあるサービスに、時期の管理ごと任せる方法もあります。業者選びの全体像は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>を、東京都内での依頼は<Link href="/area/tokyo/" className="text-[#2D7F3E] underline">東京の庭業者まとめ</Link>をあわせて参考にしてください。
     </p>,
   ],
   ctaHeading: "剪定の時期に迷った場合は、樹種の判断も含めて専門業者にご相談ください",

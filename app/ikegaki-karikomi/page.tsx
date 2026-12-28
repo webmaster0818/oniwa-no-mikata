@@ -131,7 +131,7 @@ const data: KnowArticleData = {
       料金は生垣の高さ・長さ・樹種・枝葉の処分量によって変わるため、必ず作業前に総額の見積もりをご確認ください。当サイトの各社紹介ページ作成時の調査では、<Link href="/agents/sentei-110ban/" className="text-[#2D7F3E] underline">剪定110番</Link>が剪定1本4,000円〜（税込・出張費は地域により別途の場合あり）、<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>が剪定1本550円〜という掲載値を確認していますが、生垣は本数ではなく長さや高さで見積もられることも多く、いずれの掲載値も下限の金額です。生垣の写真（全体と高さが分かるもの）を用意して相談すると、円滑に進みます。見積書の見方は<Link href="/niwa-mitsumori-mikata/" className="text-[#2D7F3E] underline">剪定・伐採の見積もりの見方</Link>も参考にしてください。
     </p>,
     <p key="3">
-      毎年の刈り込みを都度手配するのが面倒な場合は、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>や<Link href="/agents/duskin/" className="text-[#2D7F3E] underline">ダスキン</Link>のような定期管理プランのあるサービスに任せる方法もあります。単発で近隣の職人に依頼したい場合は<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>で生垣剪定の出品者を比較する選択肢もあります。業者選びの全体像は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>を、東京都内での依頼は<Link href="/area/tokyo/" className="text-[#2D7F3E] underline">東京の庭業者まとめ</Link>をあわせてご覧ください。
+      毎年の刈り込みを都度手配するのが面倒な場合は、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>のような定期管理プランのあるサービスに任せる方法もあります。単発で近隣の職人に依頼したい場合は<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>で生垣剪定の出品者を比較する選択肢もあります。業者選びの全体像は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>を、東京都内での依頼は<Link href="/area/tokyo/" className="text-[#2D7F3E] underline">東京の庭業者まとめ</Link>をあわせてご覧ください。
     </p>,
   ],
   ctaHeading: "高い生垣・長い生垣の刈り込みは業者にご相談ください",

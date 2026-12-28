@@ -127,7 +127,7 @@ const data: KnowArticleData = {
       費用は木の本数・大きさ・処分量・面積によって大きく変わるため、必ず現地調査を含む無料見積もりで総額を確認してください。当サイトの各社紹介ページ作成時の調査では、<Link href="/agents/bassai-110ban/" className="text-[#2D7F3E] underline">伐採110番</Link>のような伐採専門サービスのほか、<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>が伐採1本3,300円〜、<Link href="/agents/kusakari-110ban/" className="text-[#2D7F3E] underline">草刈り110番</Link>が草刈り1平米163円〜（税込）という掲載値を確認していますが、いずれも下限の金額であり、庭じまいのようにまとまった作業では現場ごとの見積もりが前提です。見積書の見方は<Link href="/niwa-mitsumori-mikata/" className="text-[#2D7F3E] underline">剪定・伐採の見積もりの見方</Link>で解説しています。
     </p>,
     <p key="3">
-      すべてをなくすか迷っている段階でも、現地調査で相談しながら範囲を決められる業者は多くあります。残す木の年間管理まで依頼する場合は、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>や<Link href="/agents/duskin/" className="text-[#2D7F3E] underline">ダスキン</Link>のような定期管理サービスも選択肢です。業者選びの全体像は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>を、大阪など都市別の依頼は<Link href="/area/osaka/" className="text-[#2D7F3E] underline">大阪の庭業者まとめ</Link>をあわせて参考にしてください。
+      すべてをなくすか迷っている段階でも、現地調査で相談しながら範囲を決められる業者は多くあります。残す木の年間管理まで依頼する場合は、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>のような定期管理サービスも選択肢です。業者選びの全体像は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>を、大阪など都市別の依頼は<Link href="/area/osaka/" className="text-[#2D7F3E] underline">大阪の庭業者まとめ</Link>をあわせて参考にしてください。
     </p>,
   ],
   ctaHeading: "庭じまいの範囲は、現地調査を含む無料見積もりでご相談ください",

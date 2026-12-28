@@ -127,7 +127,7 @@ const data: KnowArticleData = {
       依頼先を選ぶ際は、作業前に総額の見積もりを確認できるサービスを選ぶことをおすすめします。当サイトの各社紹介ページ作成時の調査では、<Link href="/agents/sentei-110ban/" className="text-[#2D7F3E] underline">剪定110番</Link>が剪定1本4,000円〜（税込・出張費は地域により別途の場合あり）、<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>が剪定1本550円〜という掲載値を確認していますが、いずれも最低価格であり、実際の総額は木の高さ・状態・本数によって変わります。シンボルツリーのように仕上がりの見た目が重要な木は、見積もり時に「どんな樹形に整えたいか」を写真などで共有しておくと、認識のずれを防げます。
     </p>,
     <p key="3">
-      毎年の手入れ自体を任せたい場合は、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>や<Link href="/agents/duskin/" className="text-[#2D7F3E] underline">ダスキン</Link>のような定期管理に対応するサービスに、時期の管理ごと依頼する方法もあります。業者選びの全体像は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>を、東京都内での依頼は<Link href="/area/tokyo/" className="text-[#2D7F3E] underline">東京の庭業者まとめ</Link>を参考にしてください。
+      毎年の手入れ自体を任せたい場合は、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>のような定期管理に対応するサービスに、時期の管理ごと依頼する方法もあります。業者選びの全体像は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>を、東京都内での依頼は<Link href="/area/tokyo/" className="text-[#2D7F3E] underline">東京の庭業者まとめ</Link>を参考にしてください。
     </p>,
   ],
   ctaHeading: "シンボルツリーの手入れに迷った場合は、樹種の判断も含めて業者への相談をおすすめします",
