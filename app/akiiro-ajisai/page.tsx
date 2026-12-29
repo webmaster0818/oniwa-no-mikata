@@ -200,6 +200,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/pyramid-ajisai/", label: "ピラミッドアジサイの剪定と育て方", desc: "早春に枝を選んで切る" },
     { href: "/annabelle-sentei/", label: "アナベルの剪定", desc: "冬の終わりに地際まで切れる種類" },
     { href: "/kashiwaba-ajisai-sentei/", label: "カシワバアジサイの剪定", desc: "花後の7月中に3枚目の葉の上で切る" },
     { href: "/ajisai-sentei-kanri/", label: "アジサイの剪定と管理", desc: "花後の切り方と年間の手入れ" },

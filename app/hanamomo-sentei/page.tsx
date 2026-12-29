@@ -187,6 +187,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/momo-sentei/", label: "桃の剪定", desc: "冬の剪定と6月・9月の軽い剪定" },
     {
       href: "/sakura-sentei/",
       label: "桜の剪定",

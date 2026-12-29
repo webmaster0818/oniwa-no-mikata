@@ -213,6 +213,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/rosemary-sentei/", label: "ローズマリーの剪定", desc: "花後に葉のある所で切る" },
     { href: "/lavender-sentei/", label: "ラベンダーの剪定", desc: "花後の切り戻しと切ってはいけない位置" },
     { href: "/bara-sashiki/", label: "バラの挿し木", desc: "枝の選び方と発根後の育て方" },
     { href: "/sakura-fuyashikata/", label: "桜の増やし方", desc: "種類ごとの接ぎ木とタネまき" },

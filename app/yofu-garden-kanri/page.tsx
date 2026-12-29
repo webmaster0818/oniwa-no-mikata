@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/rosemary-sentei/", label: "ローズマリーの剪定", desc: "花後に葉のある所で切る" },
     { href: "/lavender-sentei/", label: "ラベンダーの剪定", desc: "花後の切り戻しと切ってはいけない位置" },
     { href: "/yashi-jiue/", label: "ヤシの木の地植え", desc: "種類ごとの寒さの目安と高さ" },
     { href: "/pampasgrass-sodatekata/", label: "パンパスグラスの育て方", desc: "株の間隔・刈り戻し・種の管理" },

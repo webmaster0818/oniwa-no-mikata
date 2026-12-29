@@ -107,6 +107,7 @@ const data: KnowArticleData = {
     { q: "アナベルか普通のアジサイか分からないときは？", a: "冬に切らず、花を見て判断します。普通のアジサイを冬に切ると、翌年の花がなくなるおそれがあります。" },
   ],
   related: [
+    { href: "/pyramid-ajisai/", label: "ピラミッドアジサイの剪定と育て方", desc: "早春に枝を選んで切る" },
     { href: "/ajisai-sentei-kanri/", label: "アジサイの剪定と管理", desc: "種類による花芽の付き方の違い" },
     { href: "/kashiwaba-ajisai-sentei/", label: "カシワバアジサイの剪定", desc: "花後の7月中に切る種類" },
     { href: "/akiiro-ajisai/", label: "秋色アジサイとは", desc: "花を秋まで残す場合の切り方" },

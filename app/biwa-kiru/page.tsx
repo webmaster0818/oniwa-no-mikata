@@ -176,6 +176,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/biwa-sodatekata/", label: "びわの育て方", desc: "植える場所と年間の作業" },
     { href: "/niwaki-hikuku-suru/", label: "大きくなりすぎた庭木を低くする", desc: "高さを抑える考え方" },
     { href: "/kaju-niwaki-teire/", label: "庭の果樹の手入れの基本", desc: "実がならないときの見方" },
     { href: "/bassai-bakkon-chigai/", label: "伐採と抜根の違い", desc: "切り株を残すかどうか" },

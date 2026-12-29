@@ -106,6 +106,7 @@ const data: KnowArticleData = {
     { q: "接ぎ木用の台木は購入できますか？", a: "新潟県都市緑花センターは、一般に台木の販売はなく、ノイバラを種または挿し木から育てて使うと回答しています。" },
   ],
   related: [
+    { href: "/mokkoubara-sentei/", label: "モッコウバラの剪定", desc: "初夏の花が終わった直後に切る" },
     { href: "/sashiki-yarikata/", label: "挿し木のやり方", desc: "庭木全般の時期・用土・手順" },
     { href: "/bara-hachiue/", label: "バラの鉢植えと植え替え", desc: "発根した苗を鉢で育てる" },
     { href: "/bara-kareru/", label: "バラが枯れる原因", desc: "枝の枯れ込みと根のコブ" },
