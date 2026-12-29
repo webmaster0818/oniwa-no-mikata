@@ -179,6 +179,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/prune-sentei/", label: "プルーンの剪定", desc: "短い枝の残し方と太い枝を切る位置" },
     { href: "/zakuro-sentei/", label: "ザクロの剪定", desc: "春先と花後の間引き方" },
     { href: "/ringo-sentei/", label: "りんごの剪定", desc: "切る枝の見分け方と若い木の仕立て方" },
     { href: "/kiwi-sentei/", label: "キウイの剪定", desc: "実がなった部分の先で切る冬の剪定" },

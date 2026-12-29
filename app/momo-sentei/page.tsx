@@ -108,6 +108,8 @@ const data: KnowArticleData = {
     { q: "桃の木の植え替えはいつですか？", a: "大和市の園芸相談は、秋に葉が落ちた後の休眠中が良いと回答しています。花が咲いている時期は避けます。" },
   ],
   related: [
+    { href: "/prune-sentei/", label: "プルーンの剪定", desc: "短い枝の残し方と太い枝を切る位置" },
+    { href: "/kuri-sentei/", label: "栗の剪定", desc: "12〜2月の切り方と高い木の下げ方" },
     { href: "/zakuro-sentei/", label: "ザクロの剪定", desc: "春先と花後の間引き方" },
     { href: "/hanamomo-sentei/", label: "ハナモモの剪定", desc: "花後に2〜3芽を残す切り方" },
     { href: "/plum-sodatekata/", label: "プラム（スモモ）の育て方", desc: "受粉の相手と剪定時期" },

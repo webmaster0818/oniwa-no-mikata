@@ -107,6 +107,7 @@ const data: KnowArticleData = {
     { q: "鉢植えのりんごの実つきが悪くなりました。原因は何ですか？", a: "大和市の園芸相談は、根詰まりと剪定の仕方を挙げています。日当たりのよい充実した枝を残すようにします。" },
   ],
   related: [
+    { href: "/kuri-sentei/", label: "栗の剪定", desc: "12〜2月の切り方と高い木の下げ方" },
     { href: "/momo-sentei/", label: "桃の剪定", desc: "冬の剪定と6月・9月の軽い剪定" },
     { href: "/himeringo-sentei/", label: "姫リンゴの剪定", desc: "実つきを保つ枝の残し方" },
     { href: "/kaju-niwaki-teire/", label: "果樹の庭木の手入れ", desc: "実のなる木に共通する管理" },

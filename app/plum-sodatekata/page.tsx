@@ -105,6 +105,7 @@ const data: KnowArticleData = {
     { q: "プラムの葉が縮れるのはなぜですか？", a: "縮葉病かアブラムシの被害が考えられます。葉の裏に虫がいるかどうかを最初に確かめます。" },
   ],
   related: [
+    { href: "/prune-sentei/", label: "プルーンの剪定", desc: "短い枝の残し方と太い枝を切る位置" },
     { href: "/biwa-sodatekata/", label: "びわの育て方", desc: "植える場所と年間の作業" },
     { href: "/momo-sentei/", label: "桃の剪定", desc: "冬の剪定と6月・9月の軽い剪定" },
     { href: "/ringo-sentei/", label: "りんごの剪定", desc: "切る枝の見分け方と若い木の仕立て方" },

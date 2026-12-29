@@ -206,6 +206,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/goldcrest-sentei/", label: "ゴールドクレストの剪定", desc: "春に切る位置と枯れた枝の扱い" },
     {
       href: "/conifer-teire/",
       label: "コニファーの剪定・手入れ",

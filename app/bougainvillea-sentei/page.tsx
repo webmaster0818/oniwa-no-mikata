@@ -108,6 +108,7 @@ const data: KnowArticleData = {
     { q: "ブーゲンビリアとブーゲンビレアは違う植物ですか？", a: "同じ植物の呼び方の違いです。学名の Bougainvillea に由来します。" },
   ],
   related: [
+    { href: "/nobotan-sodatekata/", label: "ノボタンの育て方", desc: "冬越しの温度と春の切り戻し" },
     { href: "/hibiscus-sentei/", label: "ハイビスカスの剪定", desc: "室内に取り込むときの切り詰め方" },
     { href: "/mandevilla-sodatekata/", label: "マンデビラの育て方", desc: "霜の前の切り戻しと冬越し" },
     { href: "/tsuru-shokubutsu-kanri/", label: "ツル植物の管理の基本", desc: "フェンス・壁面の誘引と繁茂対策" },

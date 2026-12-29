@@ -154,6 +154,9 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/prune-sentei/", label: "プルーンの剪定", desc: "短い枝の残し方と太い枝を切る位置" },
+    { href: "/kuri-sentei/", label: "栗の剪定", desc: "12〜2月の切り方と高い木の下げ方" },
+    { href: "/popo-sodatekata/", label: "ポポーの育て方", desc: "違う品種を2本植える理由と人工授粉" },
     { href: "/zakuro-sentei/", label: "ザクロの剪定", desc: "春先と花後の間引き方" },
     { href: "/blackberry-sentei/", label: "ブラックベリーの剪定", desc: "収穫後に切る枝と残す本数" },
     { href: "/biwa-sodatekata/", label: "びわの育て方", desc: "植える場所と年間の作業" },
