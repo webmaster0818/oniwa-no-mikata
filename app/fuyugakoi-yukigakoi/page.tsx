@@ -5,6 +5,50 @@ import KnowArticle, { Hl, SITE, type KnowArticleData } from "../components/KnowA
 const PATH = "/fuyugakoi-yukigakoi/";
 const A = "text-[#2D7F3E] underline";
 
+// 気象庁 平年値（1991〜2020年）。start・end は積雪1cm以上の初日と終日
+const SNOW: { city: string; prec: number; block: number; snow: string; start: string; end: string }[] = [
+  { city: "札幌", prec: 14, block: 47412, snow: "10月28日", start: "11月12日", end: "4月7日" },
+  { city: "青森", prec: 31, block: 47575, snow: "11月8日", start: "11月19日", end: "4月1日" },
+  { city: "秋田", prec: 32, block: 47582, snow: "11月15日", start: "11月30日", end: "3月25日" },
+  { city: "山形", prec: 35, block: 47588, snow: "11月16日", start: "12月3日", end: "3月27日" },
+  { city: "福島", prec: 36, block: 47595, snow: "11月19日", start: "12月12日", end: "3月23日" },
+  { city: "長野", prec: 48, block: 47610, snow: "11月18日", start: "12月10日", end: "3月27日" },
+  { city: "新潟", prec: 54, block: 47604, snow: "11月23日", start: "12月15日", end: "3月10日" },
+  { city: "富山", prec: 55, block: 47607, snow: "12月3日", start: "12月16日", end: "3月16日" },
+  { city: "金沢", prec: 56, block: 47605, snow: "11月24日", start: "12月15日", end: "3月14日" },
+  { city: "福井", prec: 57, block: 47616, snow: "12月3日", start: "12月18日", end: "3月11日" },
+];
+
+const snowTable = (
+  <div className="overflow-x-auto mt-4">
+    <table className="w-full text-sm border-collapse">
+      <thead>
+        <tr className="bg-[#f3f7f1]">
+          <th className="border px-2 py-2 text-left">地点</th>
+          <th className="border px-2 py-2 text-left">初雪</th>
+          <th className="border px-2 py-2 text-left">積雪1cm以上の初日</th>
+          <th className="border px-2 py-2 text-left">積雪1cm以上の終日</th>
+        </tr>
+      </thead>
+      <tbody>
+        {SNOW.map((r) => (
+          <tr key={r.city}>
+            <td className="border px-2 py-2">
+              <a href={`https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_season.php?prec_no=${r.prec}&block_no=${r.block}&year=&month=&day=&view=`} className={A} target="_blank" rel="noopener noreferrer">{r.city}</a>
+            </td>
+            <td className="border px-2 py-2">{r.snow}</td>
+            <td className="border px-2 py-2">{r.start}</td>
+            <td className="border px-2 py-2">{r.end}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+    <p className="text-xs mt-2 text-gray-600">
+      出典：気象庁「平年値（霜・雪・結氷の初終日と初冠雪日）」各地点のページ（統計期間1991〜2020年、2026年12月29日確認）をもとに当サイトで作成。
+    </p>
+  </div>
+);
+
 export const metadata: Metadata = {
   title: {
     absolute: "庭木の冬囲い・雪囲いはいつ・どうする｜雪で枝が折れる前の準備と業者に頼む目安｜お庭のミカタ",
@@ -25,7 +69,7 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "fuyugakoi-yukigakoi",
   published: "2026-11-01",
-  updatedLabel: "2026年11月24日",
+  updatedLabel: "2026年12月29日",
   h1: "庭木の冬囲い・雪囲いはいつ・どうする｜雪で枝が折れる前の準備と業者に頼む目安",
   breadcrumbLabel: "庭木の冬囲い・雪囲い",
   tagChips: ["冬囲い", "雪囲い", "雪吊り", "積雪地", "生垣"],
@@ -56,9 +100,18 @@ const data: KnowArticleData = {
   ),
   basicsHeading: "冬囲い・雪囲いの前に知っておきたい5つのこと",
   basicsIntro: (
-    <p>
+    <>
+      <p>
       囲い方そのものより、「どの木が雪で傷みやすいか」「いつまでに終えるか」を先に決めると、作業の量と頼む範囲が見えてきます。
-    </p>
+      </p>
+      <p className="mt-4">
+        冬囲いを終える時期と外す時期は、地域の雪の平年値から逆算できます。積雪1cm以上の初日は、青森が11月19日、秋田が11月30日、山形が12月3日で、新潟・富山・金沢・福井は<Hl>12月15日〜18日</Hl>です。終日は新潟・富山・金沢・福井が3月10日〜16日、札幌・青森が4月上旬です。平年値は平均的な日付で、年によって前後するため、囲う作業は初日より早めに終え、外す作業は雪が残っていないことを確かめてから行います。
+      </p>
+      {snowTable}
+      <p className="mt-4">
+        雪が長く積もったままになる「長期積雪」（1cm以上）の初日の平年値は、札幌が12月6日、青森が12月14日、山形が12月26日、秋田が12月30日です。
+      </p>
+    </>
   ),
   basicsLabel: "基本",
   basics: [
@@ -129,7 +182,7 @@ const data: KnowArticleData = {
   proHeading: "冬囲い・雪囲いを業者に頼む目安と確認すること",
   proParas: [
     <p key="1">
-      <Hl>高木の雪吊りがある、生垣が長く枠組みが必要、本数が多く一日で終わらない、春に外す作業や処分まで任せたい</Hl>といった場合は、業者に頼むほうが安全で確実です。くらしのマーケットには「庭木の冬囲い・雪囲い」のカテゴリがあり、2026年11月1日時点で18件が表示されていました。同カテゴリでは、全サービス共通の作業内容として「雪囲いに必要な竹や縄は出店者が用意 / 作業内容の事前説明 / 庭木の雪囲い / 作業場所の簡易清掃」が示されています（出典：<a href="https://curama.jp/garden-tree-winter-enclosure/" className={A} target="_blank" rel="noopener noreferrer">くらしのマーケット「庭木の冬囲い・雪囲い」</a>、2026年11月1日確認）。料金は出店者ごとに異なり、地域によって出店が無い場合もあります。
+      <Hl>高木の雪吊りがある、生垣が長く枠組みが必要、本数が多く一日で終わらない、春に外す作業や処分まで任せたい</Hl>といった場合は、業者に頼むほうが安全で確実です。くらしのマーケットには「庭木の冬囲い・雪囲い」のカテゴリがあり、2026年11月1日時点で18件が表示されていました。同カテゴリでは、全サービス共通の作業内容として「雪囲いに必要な竹や縄は出店者が用意 / 作業内容の事前説明 / 庭木の雪囲い / 作業場所の簡易清掃」が示されています（出典：<a href="https://curama.jp/garden-tree-winter-enclosure/" className={A} target="_blank" rel="noopener noreferrer">くらしのマーケット「庭木の冬囲い・雪囲い」</a>、2026年11月1日確認）。料金は出店者ごとに異なり、地域によって出店がない場合もあります。
     </p>,
     <p key="2">
       見積もりでは、<Hl>付ける作業だけか、春に外す作業も含むか</Hl>、竹・縄・丸太などの材料費が含まれるか、外した材料や枝の処分が別料金か、を必ず確認してください。毎年同じ木を囲う場合は、材料を保管して翌年使い回せるかどうかも総額に影響します。冬の剪定や伐採とあわせて頼む場合の業者の選び方は<Link href="/agents/" className={A}>庭業者の一覧・比較</Link>にまとめています。
@@ -146,6 +199,10 @@ const data: KnowArticleData = {
     {
       q: "冬囲いはいつまでに終えればよいですか？",
       a: "決まった日付はなく、地域の初雪や根雪の時期に合わせます。目安として、金沢の兼六園では2026年の雪吊りを11月1日に始め、12月中旬に終える予定と石川県が発表しています。雪が積もってからの作業は危険が増すため、初雪の予報が出る前に終えるのが基本です。",
+    },
+    {
+      q: "冬囲いはいつ外せばよいですか？",
+      a: "雪が積もらなくなってからが目安です。気象庁の平年値（1991〜2020年）では、積雪1cm以上の終日は新潟が3月10日、福井が3月11日、金沢が3月14日、富山が3月16日、秋田が3月25日、山形・長野が3月27日、青森が4月1日、札幌が4月7日です。年によって前後するため、天気予報で雪の見込みを確かめてから外します。",
     },
     {
       q: "生垣にも冬囲いは必要ですか？",

@@ -6,6 +6,7 @@ const PATH = "/taisanboku-sentei/";
 const A = "text-[#2D7F3E] underline";
 const KUMAMOTO = "https://www.city.kumamoto.jp/kiji00350660/5_50660_362740_up_KSOTQ8RX.pdf";
 const SETAGAYA_6 = "https://www.city.setagaya.lg.jp/documents/4728/29589_6.pdf";
+const NCSU = "https://plants.ces.ncsu.edu/plants/magnolia-grandiflora/";
 const ASHIYA = "https://www.city.ashiya.lg.jp/gairoju/documents/gairojyu_kihonsyo.pdf";
 
 export const metadata: Metadata = {
@@ -61,7 +62,7 @@ const table = (
 const data: KnowArticleData = {
   slug: "taisanboku-sentei",
   published: "2026-11-27",
-  updatedLabel: "2026年11月27日",
+  updatedLabel: "2026年12月29日",
   h1: "泰山木（タイサンボク）の剪定｜花が終わった6月ごろに。花芽は7〜8月に枝先にできるため、夏以降は切り詰めない",
   breadcrumbLabel: "泰山木の剪定",
   tagChips: ["タイサンボク", "泰山木", "剪定時期", "花芽", "モクレン科"],
@@ -149,6 +150,9 @@ const data: KnowArticleData = {
     <p key="1">
       <Hl>2階を超える高さのタイサンボク、花を残しながら高さを抑えたいタイサンボク</Hl>は、剪定業者に相談してください。「花の後の6月に、新芽の上で切り詰める」と伝えると、時期と切り方の考え方を共有しやすくなります。大きさと剪定の適否は<a href={ASHIYA} className={A} target="_blank" rel="noopener noreferrer">芦屋市 街路樹等維持管理基本書（PDF）</a>によります（2026年11月27日確認）。
     </p>,
+    <p key="ncsu">
+      剪定だけで小さく保つのが難しい場所では、<Hl>小型の品種を選ぶ</Hl>方法もあります。原産地にある米国ノースカロライナ州立大学の植物データベースは、タイサンボクの大きさを高さ約18〜24m・枝張り約6〜12mとし、住宅の庭では大きくなりすぎることが多いため、小型の品種を検討するよう勧めています。挙げられている品種のうち、「リトルジェム」は高さ約9mまで、「ケイ・パリス」は約6〜9m、「ハッセ」は高さ約8〜12m・幅約2〜4mの縦長の樹形です。小型の品種でも2階の屋根に届く高さになり得るため、植える場所の広さは先に確かめます。また、下の枝は地面近くまで垂れやすく、幹を見せる樹形にしたいときは下枝を切り取れるとしています（出典：<a href={NCSU} className={A} target="_blank" rel="noopener noreferrer">NC State Extension Plant Toolbox「Magnolia grandiflora」</a>、2026年12月29日確認。フィートを当サイトでメートルに換算。日本での育ち方は気候や土で変わります）。
+    </p>,
     <p key="2">
       同じモクレン科の木は<Link href="/mokuren-sentei/" className={A}>木蓮の剪定</Link>と<Link href="/kobushi-sentei/" className={A}>コブシの剪定</Link>、高い木の作業の注意は<Link href="/takagi-sentei-kiken/" className={A}>高木の剪定の危険</Link>、業者ごとの料金の出し方は<Link href="/agents/" className={A}>庭業者の一覧・比較</Link>にまとめています。
     </p>,
@@ -171,7 +175,11 @@ const data: KnowArticleData = {
     },
     {
       q: "タイサンボクはどのくらいの大きさになりますか？",
-      a: "芦屋市の主な高木一覧では、樹高は25〜30mです。",
+      a: "芦屋市の主な高木一覧では、樹高は25〜30mです。米国ノースカロライナ州立大学の植物データベースでは、高さ約18〜24m、枝張り約6〜12mです。",
+    },
+    {
+      q: "あまり大きくならないタイサンボクはありますか？",
+      a: "小型の品種があります。米国ノースカロライナ州立大学の植物データベースでは、「リトルジェム」は高さ約9mまで、「ケイ・パリス」は約6〜9mです。小型でも庭木としては高くなるため、植える場所を選びます。",
     },
   ],
   related: [
