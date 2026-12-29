@@ -6,7 +6,7 @@ const PATH = "/centipedegrass/";
 const A = "text-[#2D7F3E] underline";
 const IBARAKI = "https://www.pref.ibaraki.jp/nourinsuisan/hokunourin/kikaku/kikaku/documents/20180228keihan01.pdf";
 const NARO = "https://www.naro.go.jp/PUBLICITY_REPORT/publication/files/shiba2015.pdf";
-const OKAYAMA = "https://www.pref.okayama.jp/uploaded/life/1052054_10191510_misc.pdf";
+const OKAYAMA = "https://www.pref.okayama.lg.jp/uploaded/life/1052054_10191510_misc.pdf";
 const KYOTO = "https://www.pref.kyoto.jp/nosoken/outcome/documents/22-08.pdf";
 
 export const metadata: Metadata = {
@@ -159,7 +159,7 @@ const data: KnowArticleData = {
   proHeading: "業者に頼む目安と依頼のポイント",
   proParas: [
     <p key="1">
-      <Hl>広い法面や斜面に植えたい、既存の雑草が多く植える前の除草が難しい、張り芝やほかのグランドカバーと比べて決めたい</Hl>といった場合は、造園業者に相談すると作業がまとまります。岡山県の試験成果では、既存の畦畔に導入する場合、定植までに既存雑草に2回以上除草剤を散布し、マルチを敷いてから定植すると、その後の雑草発生が少なくなるとしています（出典：<a href={OKAYAMA} className={A} target="_blank" rel="noopener noreferrer">岡山県「既存畦畔への効果的なセンチピードグラス導入法」（PDF）</a>、2026年11月21日確認）。
+      <Hl>広い法面や斜面に植えたい、既存の雑草が多く植える前の除草が難しい、張り芝やほかのグランドカバーと比べて決めたい</Hl>といった場合は、造園業者に相談すると作業がまとまります。岡山県の試験成果では、既存の畦畔に導入する場合、定植までに既存雑草に2回以上除草剤を散布し、マルチを敷いてから定植すると、その後の雑草発生が少なくなるとしています（出典：<a href={OKAYAMA} className={A} target="_blank" rel="noopener noreferrer">岡山県「既存畦畔への効果的なセンチピードグラス導入法」（PDF）</a>、2026年12月29日確認）。
     </p>,
     <p key="2">
       急な斜面では、京都府の試験成果が、マット苗の張付は育苗用土の経費が掛かるものの、急斜面や直播が難しい既存法面で早期の造成を図ることができるとしています（出典：<a href={KYOTO} className={A} target="_blank" rel="noopener noreferrer">京都府農林水産技術センター「景観に配慮した球根類を用いた水田畦畔づくり」（PDF）</a>、2026年11月21日確認）。ほかの地被植物は<Link href="/groundcover-erabikata/" className={A}>グランドカバープランツの選び方</Link>、芝生の種まきは<Link href="/shibafu-tanemaki/" className={A}>芝生の種まき</Link>にまとめています。

@@ -8,6 +8,9 @@ const KYOTO = "https://www.pref.kyoto.jp/yamashiro/jimotoyasai/documents/itijiku
 const KAGAWA = "https://www.pref.kagawa.lg.jp/noukei16300/gijutu-keiei/shitai/4-food/kazyu.html";
 const FUKUOKA = "https://www.farc.pref.fukuoka.jp/farc/seika/seikah2-6/4-56.pdf";
 
+const NCSU = "https://plants.ces.ncsu.edu/plants/ficus-carica/";
+const IOWA = "https://yardandgarden.extension.iastate.edu/how-to/growing-hardy-figs-iowa";
+
 export const metadata: Metadata = {
   title: {
     absolute: "いちじく（イチジク）の栽培は庭向き｜防除はほぼ不要、剪定は12〜2月、春先の霜に注意｜お庭のミカタ",
@@ -28,7 +31,7 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "ichijiku-saibai",
   published: "2026-11-19",
-  updatedLabel: "2026年11月19日",
+  updatedLabel: "2026年12月29日",
   h1: "いちじく（イチジク）の栽培は庭向き｜防除はほぼ不要、剪定は12〜2月、春先の霜に注意",
   breadcrumbLabel: "いちじく（イチジク）の栽培",
   tagChips: ["イチジク", "いちじく", "果樹", "家庭果樹", "剪定時期"],
@@ -79,6 +82,21 @@ const data: KnowArticleData = {
       desc: "福岡県の研究成果では、3月中旬の休眠枝は−10℃の低温でも発芽率が下がらない一方、4月上旬の発芽期の枝は−5℃以下で発芽障害を受け、低温のあと急に暖まる条件では障害が強まるとしています。",
     },
   ],
+  extraSections: [
+    {
+      heading: "いちじくの12月の手入れと冬囲い",
+      body: (
+        <>
+    <p className="mb-4">
+      12月は、京都府の資料が示す剪定の時期（12月〜2月）の始まりです。庭植えの木は、<Hl>根元を敷きわらなどで覆うと、冬の寒さから株を守れます</Hl>。米国の<a href={NCSU} className={A} target="_blank" rel="noopener noreferrer">ノースカロライナ州立大学エクステンション「Ficus carica」</a>は、土の湿り気を保ち、冬越しの間の株を守るために、特に秋に根元を覆うよう案内しています。寒い地域では、南側の壁際など、寒さを避けられる場所に植える方法も挙げています。
+    </p>
+    <p>
+      鉢植えは、庭植えより寒さに弱くなります。<a href={IOWA} className={A} target="_blank" rel="noopener noreferrer">アイオワ州立大学エクステンション「Growing Hardy Figs in Iowa」</a>は、強い凍結が来る前に、凍らない程度の涼しい屋内（車庫や地下室など）へ移し、冬の間も水を切らさず、与えすぎないように管理するとしています。どちらも米国の資料のため（2026年12月29日確認）、日本の暖かい地域では、冬の最低気温に合わせて加減してください。
+    </p>
+        </>
+      ),
+    },
+  ],
   stepsHeading: "庭のイチジクの1年の手入れ（4つの手順）",
   stepsIntro: (
     <p>
@@ -88,7 +106,7 @@ const data: KnowArticleData = {
   steps: [
     {
       title: "日当たりと広さのある場所に植える",
-      desc: "香川県の解説のとおり、イチジクはやや広いスペースが必要な果樹です。周りの木や建物と枝が重ならない場所を選びます。場所が限られる場合は、鉢植えで育てる方法もあります。",
+      desc: "香川県の解説のとおり、イチジクはやや広いスペースが必要な果樹です。アイオワ州立大学の資料は、1日8時間以上の日当たりが必要としています。周りの木や建物と枝が重ならない、日当たりのよい場所を選びます。場所が限られる場合は、鉢植えで育てる方法もあります。",
     },
     {
       title: "12月〜2月に、古い枝を切って更新する",
@@ -139,6 +157,14 @@ const data: KnowArticleData = {
     {
       q: "剪定はいつ行いますか？",
       a: "京都府山城広域振興局の資料では、毎年12月〜2月の冬季に古い枝を切りとるとしています。",
+    },
+    {
+      q: "剪定をしないとどうなりますか？",
+      a: "ノースカロライナ州立大学の資料では、いちじくは生長が早く、高さ・幅とも約3〜9mになり、根元から多くのひこばえが出るとしています。形を保つには毎冬の軽い剪定が必要になる場合があり、実は新しく伸びた枝に付くとしています。京都府の資料も、よい枝を出させ、よい果実を穫るために冬の剪定を行うとしています。",
+    },
+    {
+      q: "いちじくに冬囲いは必要ですか？",
+      a: "寒い地域では備えておくと安心です。ノースカロライナ州立大学の資料は、特に秋に根元を覆って冬の寒さから株を守るよう案内しています。福岡県の研究成果では、発芽前の3月下旬に主枝をわら巻きし、フィルムで覆う方法が、晩霜による発芽障害を防ぐのによいとしています。",
     },
     {
       q: "春に芽が枯れてしまいました。",
