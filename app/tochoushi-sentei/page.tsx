@@ -179,6 +179,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/zakuro-sentei/", label: "ザクロの剪定", desc: "春先と花後の間引き方" },
     { href: "/ringo-sentei/", label: "りんごの剪定", desc: "切る枝の見分け方と若い木の仕立て方" },
     { href: "/kiwi-sentei/", label: "キウイの剪定", desc: "実がなった部分の先で切る冬の剪定" },
     { href: "/imieda/", label: "忌み枝とは", desc: "剪定で取り除く不要枝9種類" },

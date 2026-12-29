@@ -155,6 +155,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/zakuro-sentei/", label: "ザクロの剪定", desc: "春先と花後の間引き方" },
     { href: "/iraga-yochu/", label: "イラガの幼虫", desc: "サルスベリにも付く、とげのある幼虫" },
     {
       href: "/mukuge-sentei/",

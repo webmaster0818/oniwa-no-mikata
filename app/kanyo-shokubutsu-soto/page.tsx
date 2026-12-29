@@ -154,6 +154,8 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/mandevilla-sodatekata/", label: "マンデビラの育て方", desc: "霜の前の切り戻しと冬越し" },
+    { href: "/bougainvillea-sentei/", label: "ブーゲンビリアの剪定", desc: "花後の切り戻しと花が咲かない原因" },
     {
       href: "/hachiue-jiue-uekae/",
       label: "鉢植えから地植えへの植え替え",

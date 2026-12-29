@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/mandevilla-sodatekata/", label: "マンデビラの育て方", desc: "霜の前の切り戻しと冬越し" },
     { href: "/clematis-sentei/", label: "クレマチスの剪定", desc: "咲く時期で変わる冬の切り方" },
     { href: "/teikakazura-green-curtain/", label: "テイカカズラのグリーンカーテン", desc: "支持材の間隔と手入れの時期" },
     {

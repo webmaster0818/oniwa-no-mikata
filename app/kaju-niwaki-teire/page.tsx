@@ -154,6 +154,8 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/zakuro-sentei/", label: "ザクロの剪定", desc: "春先と花後の間引き方" },
+    { href: "/blackberry-sentei/", label: "ブラックベリーの剪定", desc: "収穫後に切る枝と残す本数" },
     { href: "/biwa-sodatekata/", label: "びわの育て方", desc: "植える場所と年間の作業" },
     { href: "/momo-sentei/", label: "桃の剪定", desc: "冬の剪定と6月・9月の軽い剪定" },
     { href: "/ringo-sentei/", label: "りんごの剪定", desc: "切る枝の見分け方と若い木の仕立て方" },

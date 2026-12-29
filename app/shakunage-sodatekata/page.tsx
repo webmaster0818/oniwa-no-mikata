@@ -112,6 +112,7 @@ const data: KnowArticleData = {
     { q: "秋につぼみが色づいてきました。咲かせてもよいですか？", a: "同センターは、種ができると木が弱るおそれがあるため、色づいてきたつぼみは切り取るほうがよいとしています。まだ色づいていないつぼみは、そのまま残します。" },
   ],
   related: [
+    { href: "/kalmia-sodatekata/", label: "カルミアの育て方", desc: "酸性の土と花後の手入れ、毒性" },
     { href: "/shakunage-sentei/", label: "シャクナゲの剪定", desc: "花がら摘みと花後の手入れ" },
     { href: "/kaboku-tsubomi-ochiru/", label: "花木のつぼみが落ちる原因", desc: "虫・病気・水切れの見分け方" },
     { href: "/azalea-sodatekata/", label: "アザレアの育て方", desc: "鉢植えの植え替えと用土" },

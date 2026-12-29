@@ -106,6 +106,7 @@ const data: KnowArticleData = {
     { q: "鉢植えのぶどうも剪定しますか？", a: "行います。大和市の園芸相談は、鉢植えの寒さ対策として腐葉土を敷き、肥料と剪定を行うよう回答しています。" },
   ],
   related: [
+    { href: "/blackberry-sentei/", label: "ブラックベリーの剪定", desc: "収穫後に切る枝と残す本数" },
     { href: "/kaju-niwaki-teire/", label: "果樹の庭木の手入れ", desc: "実のなる木に共通する管理" },
     { href: "/kiwi-sentei/", label: "キウイの剪定", desc: "つる性の果樹の冬の切り方" },
     { href: "/tsuru-shokubutsu-kanri/", label: "ツル植物の管理の基本", desc: "棚・フェンスの誘引と繁茂対策" },
