@@ -9,12 +9,19 @@ const SETAGAYA_KANRI = "https://www.city.setagaya.lg.jp/documents/4728/29589_5.p
 const SETAGAYA_LIST = "https://www.city.setagaya.lg.jp/documents/4728/29589_6.pdf";
 const YAMATO = "https://www.city.yamato.lg.jp/material/files/group/26/000050757.pdf";
 
+const NODA = "https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/025/495/plantcard_1903-6_C.pdf";
+const NCSU = "https://plants.ces.ncsu.edu/plants/";
+const IOWA = "https://yardandgarden.extension.iastate.edu/how-to/browning-and-dieback-conifers";
+const ext = (href: string, text: string) => (
+  <a href={href} className={A} target="_blank" rel="noopener noreferrer">{text}</a>
+);
+
 export const metadata: Metadata = {
   title: {
-    absolute: "ヒバの剪定｜手入れは6〜7月上旬と冬。生育が遅く、葉の青い部分を残して切る｜お庭のミカタ",
+    absolute: "ヒバの剪定時期と方法｜手入れは6〜7月上旬と冬。芯止め・イトヒバ・枯れるときの見方｜お庭のミカタ",
   },
   description:
-    "ヒバ（アスナロ）の剪定の時期と方法を、林野庁東北森林管理局の樹木図鑑、世田谷区の植栽ガイドブック、大和市の園芸相談の事例をもとにまとめました。生垣のヒバが赤くなる・枯れるときの見方も整理しています。",
+    "ヒバ（アスナロ）の剪定の時期と方法を、林野庁東北森林管理局の樹木図鑑、世田谷区の植栽ガイドブック、大和市の園芸相談の事例をもとにまとめました。芯止めで高さを抑える位置、イトヒバの剪定時期、庭木のヒバの種類、赤くなる・枯れるときの見方も整理しています。",
   alternates: { canonical: `${SITE}${PATH}` },
   openGraph: {
     title: "ヒバの剪定",
@@ -84,7 +91,7 @@ const table = (
 const data: KnowArticleData = {
   slug: "hiba-sentei",
   published: "2026-11-23",
-  updatedLabel: "2026年11月23日",
+  updatedLabel: "2026年12月29日",
   h1: "ヒバの剪定｜手入れは6〜7月上旬と冬。生育が遅く、葉の青い部分を残して切る",
   breadcrumbLabel: "ヒバの剪定",
   tagChips: ["ヒバ", "アスナロ", "生垣", "針葉樹", "刈り込み"],
@@ -129,6 +136,102 @@ const data: KnowArticleData = {
     {
       title: "葉の青い部分を残す",
       desc: "大和市の事例では、葉に青い所がなければ枯れてしまっており修復の可能性はないとしています。緑の葉が残る位置で切ります。",
+    },
+  ],
+  extraSections: [
+    {
+      heading: "ヒバの芯止め｜緑の葉が付いた横枝を残して止める",
+      body: (
+        <>
+          <p className="mb-4">
+            アスナロは、放置すると大きくなる木です。米国ノースカロライナ州の大学の植物データベースは、植栽されたヒバ（アスナロ）の大きさを<Hl>高さ約9〜15m、幅約4.6〜7.6m</Hl>、生長は遅いとしています。庭で高さを抑えるには、目標の高さで幹の先を止める「芯止め」を行います。
+          </p>
+          <p className="mb-4">
+            アイオワ州立大学の資料によると、針葉樹は新しい枝を出せる予備の芽が少なく、その芽の多くは枝先側の若い部分にあります。葉のない太い幹だけを残すと、緑が戻りにくくなります。芯を止める位置は、<Hl>すぐ下に緑の葉が付いた横枝が残るところ</Hl>を選びます。背丈を大きく下げたい場合は、横枝の葉がどこまで残っているかを先に確かめてください。芯止めと切り下げの違いは<Link href="/niwaki-hikuku-suru/" className={A}>大きくなりすぎた庭木を低くする</Link>にまとめています。
+          </p>
+          <p className="text-xs text-gray-600">
+            出典：{ext(NCSU + "thujopsis-dolabrata/", "ノースカロライナ州立大学ほか「Thujopsis dolabrata」")}（英語。フィートを当サイトでメートルに換算）、{ext(IOWA, "アイオワ州立大学「Browning and Dieback on Conifers」")}（英語）。2026年12月29日確認。大きさは米国で植えられた木の目安で、日本の庭では気候や土によって変わります。
+          </p>
+        </>
+      ),
+    },
+    {
+      heading: "イトヒバの剪定時期｜枯れ枝を先に切り、春に整枝する",
+      body: (
+        <>
+          <p className="mb-4">
+            イトヒバは、<Hl>毎年春に整枝するのが普通</Hl>と、大和市の園芸相談の事例で回答されています。植えて30年の木を5月に剪定した翌年、枝が乱れて枯れ枝が増えたという相談への回答です。枯れ枝を先に切っておき、整枝は春になってから行うよう案内しています。
+          </p>
+          <p className="mb-4">
+            野田市の植物図鑑によると、イトヒバは「ヒヨクヒバ」ともいい、サワラの園芸品種です。枝葉が糸のように長く伸びて垂れ下がります。葉が黄色い小型の品種「ゴールデンモップ」は、高さ約60cmになるまでに10年かかることもある生長の遅い木で、剪定はほとんど要らないとされています（米国の大学の資料）。
+          </p>
+          <p className="text-xs text-gray-600">
+            出典：{ext(YAMATO, "大和市 園芸相談の事例《庭木》（PDF）")}、{ext(NODA, "野田市の植物図鑑「サワラ」（PDF）")}、{ext(NCSU + "chamaecyparis-pisifera-golden-mop/", "ノースカロライナ州立大学ほか「Golden Mop」")}（英語）。2026年12月29日確認。
+          </p>
+        </>
+      ),
+    },
+    {
+      heading: "庭木の「ヒバ」の種類と見分け方",
+      body: (
+        <>
+          <p className="mb-4">
+            「ヒバ」と呼ばれる庭木には、アスナロのほか、イトヒバのようなサワラの園芸品種があります。サワラとよく似たヒノキも、庭木や生垣に使われます。元の樹種が分かると、剪定の時期や大きさの目安を選びやすくなります。サワラとヒノキは、<Hl>枝葉を裏返したときの白い部分の形</Hl>で見分けられます。園芸品種でも同じ方法が使えます。
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border-collapse">
+              <thead>
+                <tr className="bg-[#f3f7f1]">
+                  <th className="border px-2 py-2 text-left">樹種</th>
+                  <th className="border px-2 py-2 text-left">見分けるところ</th>
+                  <th className="border px-2 py-2 text-left">庭木での呼び名</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td className="border px-2 py-2">アスナロ</td>
+                  <td className="border px-2 py-2">うろこ状の葉が厚く、つやのある緑色。裏に白い帯がある</td>
+                  <td className="border px-2 py-2">ヒバ（林業での呼び名）</td>
+                </tr>
+                <tr>
+                  <td className="border px-2 py-2">サワラ</td>
+                  <td className="border px-2 py-2">葉の裏の白い部分がX字の形</td>
+                  <td className="border px-2 py-2">イトヒバ（ヒヨクヒバ）</td>
+                </tr>
+                <tr>
+                  <td className="border px-2 py-2">ヒノキ</td>
+                  <td className="border px-2 py-2">葉の裏の白い部分がY字の形</td>
+                  <td className="border px-2 py-2">ヒノキ</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs mt-2 text-gray-600">
+            サワラとヒノキは{ext(NODA, "野田市の植物図鑑「サワラ」（PDF）")}、アスナロの葉は{ext(NCSU + "thujopsis-dolabrata/", "ノースカロライナ州立大学ほか「Thujopsis dolabrata」")}（英語）をもとに当サイトで整理しました。2026年12月29日確認。
+          </p>
+        </>
+      ),
+    },
+    {
+      heading: "ヒバが茶色くなる・枯れるときの見分け方",
+      body: (
+        <>
+          <p className="mb-4">
+            茶色くなった場所と時期で、様子を見てよい場合と手当てが要る場合に分かれます。
+          </p>
+          <ul className="list-disc pl-5 space-y-2 mb-4">
+            <li><Hl>秋に、内側の古い葉だけが茶色い</Hl>：針葉樹の自然な落葉の場合があります。枝先の緑が保たれていれば、特別な手当ては要らないとされています。</li>
+            <li><Hl>冬から春に、枝先が茶色い</Hl>：寒さと乾いた風で葉の水分が失われた場合があります。植えて5年以内の若い木に多い症状です。</li>
+            <li><Hl>夏に、若い木の枝先が茶色い</Hl>：水不足が考えられます。アスナロは乾燥に弱く、風が強く当たる場所も避けたい木です。</li>
+          </ul>
+          <p className="mb-4">
+            冬や春先に枝先が茶色くなっても、すぐには切らないでください。芽が生きていれば、春に新しい葉が出ます。新芽が出そろってから、芽の出なかった枝を生きている部分まで切り戻します。
+          </p>
+          <p className="text-xs text-gray-600">
+            出典：{ext(IOWA, "アイオワ州立大学「Browning and Dieback on Conifers」")}、{ext(NCSU + "thujopsis-dolabrata/", "ノースカロライナ州立大学ほか「Thujopsis dolabrata」")}（いずれも英語）。2026年12月29日確認。アイオワ州は冬に土が凍る寒冷な地域です。日本の暖かい地域では冬の乾燥害の出方が異なるため、水切れや根の傷みもあわせてご確認ください。
+          </p>
+        </>
+      ),
     },
   ],
   stepsHeading: "ヒバの生垣を整える4つの手順",
@@ -183,6 +286,14 @@ const data: KnowArticleData = {
     {
       q: "ヒバの剪定はいつがよいですか？",
       a: "世田谷区の植栽ガイドブックの特性表では、アスナロの手入時期を6〜7月上旬と11〜3月としています。大和市の園芸相談の事例では、ヒノキの垣根の普通の刈込みは古葉が落ちる11月頃、大きく切りつめるには春が良いとしています。",
+    },
+    {
+      q: "イトヒバの剪定時期はいつですか？",
+      a: "大和市の園芸相談の事例では、イトヒバは毎年春に整枝するのが普通としています。枯れ枝は先に切っておき、春になってから形を整えます。",
+    },
+    {
+      q: "ヒバは芯止めをして低くできますか？",
+      a: "幹の先を止めて高さを抑えることはできます。針葉樹は葉のない部分から新しい枝が出にくいため、すぐ下に緑の葉が付いた横枝が残る位置で止めます。背丈を大きく下げたい場合は、残る葉の量を業者に見てもらうと判断しやすくなります。",
     },
     {
       q: "ヒバとアスナロは同じ木ですか？",
