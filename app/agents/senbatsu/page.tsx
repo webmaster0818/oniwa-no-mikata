@@ -61,6 +61,13 @@ const d: IntroData = {
     { label: "madoguchi株式会社 会社概要", url: "https://madoguchi.inc/about/" },
     { label: "madoguchi株式会社 SENBATSU 業者向けページ", url: "https://madoguchi.inc/service/senbatsu/" },
   ],
+  related: [
+    { href: "/sentei-irai-junbi/", label: "庭木の剪定を依頼する前の準備", text: "木の本数・高さ・仕上がりの希望の伝え方" },
+    { href: "/aimitsumori-torikata/", label: "庭工事の相見積もりの取り方", text: "各社に同じ条件で頼むための伝え方" },
+    { href: "/niwa-mitsumori-mikata/", label: "剪定・伐採の見積もりの見方", text: "届いた見積もりの総額・処分費・追加条件の確かめ方" },
+    { href: "/silver-jinzai-sentei/", label: "シルバー人材センターに剪定を頼む", text: "一括見積もりを使わずに頼む場合の料金の目安" },
+    { href: "/kurashi-no-market-sentei/", label: "くらしのマーケットで庭木の剪定を頼む", text: "店舗を自分で選んで予約する場合の相場" },
+  ],
   summary: "SENBATSU（センバツ）は、madoguchi株式会社が運営する剪定・伐採業者の一括見積もりサイトです。見積もりの依頼は無料で、最大3社の業者から見積もりが届きます。SENBATSU自身は作業をしないため、料金・支払い・キャンセルの条件は業者ごとに確認し、総額と処分費の扱いを比べてから依頼先を決めてください。",
 };
 

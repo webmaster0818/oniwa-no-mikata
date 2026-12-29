@@ -33,6 +33,8 @@ export interface IntroData {
   summary: string;
   // 構造化データの公開日（未指定は 2026-12-10。2026-12-14 以降の新設ページで指定）
   publishedIso?: string;
+  // 本文の最後に置く関連ページ（内部リンク）。未指定なら出さない
+  related?: { href: string; label: string; text: string }[];
 }
 
 export function Cta({ d, label, variant = "button" }: { d: IntroData; label: string; variant?: "button" | "inline" }) {
@@ -172,6 +174,14 @@ export default function AgentIntro({ d, site, path }: { d: IntroData; site: stri
               ))}
             </div>
           </section>
+          {d.related && (
+            <section className="mb-14">
+              <h2 className="text-xl font-bold mb-3">あわせて確認したいページ</h2>
+              <ul className="list-disc pl-5 space-y-2 text-[#4a5443] leading-relaxed">
+                {d.related.map((r) => <li key={r.href}><Link href={r.href} className="text-[#2D7F3E] underline">{r.label}</Link>：{r.text}</li>)}
+              </ul>
+            </section>
+          )}
           <section className="my-10">
             <h2 className="text-xl font-bold mb-3">出典（{d.updated}確認）</h2>
             <ul className="text-sm text-[#4a5443] space-y-1.5 list-disc pl-5">
