@@ -5,14 +5,15 @@ import KnowArticle, { Hl, SITE, type KnowArticleData } from "../components/KnowA
 const PATH = "/nanten-sentei/";
 const A = "text-[#2D7F3E] underline";
 const TOSHIMA = "https://www.city.toshima.lg.jp/documents/8282/08nanten.pdf";
+const NIIGATA = "https://www.greenery-niigata.or.jp/useful/qa/system/detail.php?plant_id=464";
 const KANAGAWA = "https://www.pref.kanagawa.jp/documents/27268/714241.pdf";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "南天（ナンテン）の剪定は3〜4月に、幹を切り詰めるか地際で切る｜実がつかない原因と手入れ｜お庭のミカタ",
+    absolute: "南天（ナンテン）の剪定は3〜4月に｜伸びすぎた幹は好みの高さか根元で切る、実がならない原因と移植の時期｜お庭のミカタ",
   },
   description:
-    "南天（ナンテン）の剪定時期と切り方をまとめました。豊島区の資料では、剪定はほとんど必要ないが、茂りすぎ・間延びした場合は3〜4月に幹を切り詰めるか地際で切り落とすとしています。神奈川県農業技術センターの回答にある実つきが悪くなる理由もあわせて解説します。",
+    "南天（ナンテン）の剪定時期は3〜4月が目安です。伸びすぎて大きくなった幹は、好みの高さで切り戻すか根元から切ります。切り戻しの位置、藪のようになった株の小さくし方、実がならない理由、移植の時期を公的機関の資料と回答をもとに解説します。",
   alternates: { canonical: `${SITE}${PATH}` },
   openGraph: {
     title: "南天（ナンテン）の剪定は3〜4月に｜実がつかない原因と手入れ",
@@ -27,7 +28,7 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "nanten-sentei",
   published: "2026-11-18",
-  updatedLabel: "2026年11月18日",
+  updatedLabel: "2026年12月30日",
   h1: "南天（ナンテン）の剪定は3〜4月に、幹を切り詰めるか地際で切る｜実がつかない原因と手入れ",
   breadcrumbLabel: "南天（ナンテン）の剪定",
   tagChips: ["ナンテン", "南天", "剪定時期", "実がつかない", "常緑低木"],
@@ -80,6 +81,59 @@ const data: KnowArticleData = {
     {
       title: "病害虫は少ないが、カイガラムシに注意",
       desc: "豊島区の資料では、ナンテンはほとんど病害虫が発生しないものの、カイガラムシが発生することがあり、美観を損ねたり、すす病を誘発したりするとしています。対処として、歯ブラシでこすり落とす方法が挙げられています。",
+    },
+  ],
+  extraSections: [
+    {
+      heading: "伸びすぎた・大きくなりすぎた南天を小さくする",
+      body: (
+        <>
+          <p className="mb-4">
+            背が高くなりすぎた南天は、<Hl>どの位置で切り戻しても構いません</Hl>。新潟県都市緑花センターは、丈が高くなった株の相談に「どの位置から切りつめても良い」とし、好みの位置で切るよう答えています。10年以上たって藪のようになった株も、好みの高さまで切り詰めてよいとしています（出典：<a href={NIIGATA} className={A} target="_blank" rel="noopener noreferrer">新潟県都市緑花センター 植物Q&A「ナンテン」</a>、2026年12月30日確認）。
+          </p>
+          <p>
+            時期について同センターは、<Hl>春先か秋、切り詰めるなら春の方がよい</Hl>としています。豊島区の資料の3〜4月とも重なります。一方で、12月下旬の相談には「今切って、切ったものは飾りに使っても良い」と答えており、<Hl>正月飾りに使う枝を冬に切る</Hl>ことはできます。株全体を低くする作業は、春の方が適しています。
+          </p>
+        </>
+      ),
+    },
+    {
+      heading: "南天の移植の時期と、増やし方・葉先の枯れ",
+      body: (
+        <>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border-collapse">
+              <thead>
+                <tr className="bg-[#f3f7f1]">
+                  <th className="border px-2 py-2 text-left">知りたいこと</th>
+                  <th className="border px-2 py-2 text-left">公的機関の資料・回答</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td className="border px-2 py-2">移植・植え替えの時期</td>
+                  <td className="border px-2 py-2">おおむねいつでも可能だが、乾燥に注意する（新潟県都市緑花センター）。植え替えの適期は3〜4月と9〜10月（豊島区）</td>
+                </tr>
+                <tr>
+                  <td className="border px-2 py-2">株の増やし方</td>
+                  <td className="border px-2 py-2">挿し木が容易（新潟県都市緑花センター。種をまいた白ナンテンが発芽しないという相談への回答）</td>
+                </tr>
+                <tr>
+                  <td className="border px-2 py-2">葉先が枯れる</td>
+                  <td className="border px-2 py-2">コンクリートの上に置いた株では乾燥しすぎの可能性がある。水やりを見直す（同センター）</td>
+                </tr>
+                <tr>
+                  <td className="border px-2 py-2">実がよくつかない</td>
+                  <td className="border px-2 py-2">開花期に雨が多いと、虫による受粉がうまくいかない（同センター）</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs mt-2 text-gray-600">
+            出典：<a href={NIIGATA} className={A} target="_blank" rel="noopener noreferrer">新潟県都市緑花センター 植物Q&A「ナンテン」</a>（2026年12月30日確認）、豊島区「ナンテンの育て方」（2026年11月18日確認）
+          </p>
+        </>
+      ),
     },
   ],
   stepsHeading: "ナンテンを剪定する4つの手順",
@@ -141,7 +195,7 @@ const data: KnowArticleData = {
     },
     {
       q: "ナンテンはどこで切ればよいですか？",
-      a: "豊島区の資料では、幹を切り詰めるか、地際で切り落とす方法が示されています。高すぎる幹は低い位置で切り詰め、古い幹や枯れた幹は根元から切ります。",
+      a: "豊島区の資料では、幹を切り詰めるか、地際で切り落とす方法が示されています。新潟県都市緑花センターは、どの位置から切り詰めてもよいので好みの位置で切ればよいと答えています。古い幹や枯れた幹は根元から切ります。",
     },
     {
       q: "ナンテンに実がつきません。",

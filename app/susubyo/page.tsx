@@ -7,15 +7,18 @@ const A = "text-[#2D7F3E] underline";
 const CHIBA_MATSU = "https://www.pref.chiba.lg.jp/annou/shokubo/documents/r8shishin010542.pdf";
 const CHIBA_TSUBAKI = "https://www.pref.chiba.lg.jp/annou/shokubo/documents/r8shishin010537.pdf";
 const YAMATO = "https://www.city.yamato.lg.jp/material/files/group/26/000050751.pdf";
+const NIIGATA_TSUBAKI = "https://www.greenery-niigata.or.jp/useful/qa/system/detail.php?plant_id=413";
+const NIIGATA_YUZU = "https://www.greenery-niigata.or.jp/useful/qa/system/detail.php?plant_id=674";
+const YAMATO_NIWAKI = "https://www.city.yamato.lg.jp/material/files/group/26/000050757.pdf";
 const TOYAMA = "https://www.bgtym.org/fgbank/_wp/wp-content/uploads/2019/03/niwaki14.pdf";
 const SAITAMA = "https://www.pref.saitama.lg.jp/documents/289005/info_20261016.pdf";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "すす病とは？葉や枝が黒くなる原因は虫の排泄物｜先に虫を防除し、風通しを良くする｜お庭のミカタ",
+    absolute: "すす病の治し方と落とし方｜葉や枝が黒くなる原因は虫の排泄物、虫を防除して黒い汚れは水で洗い流す｜お庭のミカタ",
   },
   description:
-    "庭木の葉や枝がすすをかぶったように黒くなる「すす病」の原因と対処をまとめました。千葉県の病害虫防除指針では、病原菌はカイガラムシの分泌排泄物に繁殖して黒いカビをつけるとしています。虫の見つけ方と防除の順番を公的資料をもとに解説します。",
+    "庭木の葉や枝がすすをかぶったように黒くなる「すす病」は、カイガラムシやアブラムシの排泄物に生えたカビです。原因の虫の防除を先に行い、付いた黒い汚れは水の勢いで洗い流します。虫の見つけ方、薬剤を使う時期、木ごとの対処を公的資料をもとに解説します。",
   alternates: { canonical: `${SITE}${PATH}` },
   openGraph: {
     title: "すす病とは？葉や枝が黒くなる原因と対処",
@@ -30,7 +33,7 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "susubyo",
   published: "2026-11-19",
-  updatedLabel: "2026年11月19日",
+  updatedLabel: "2026年12月30日",
   h1: "すす病とは？葉や枝が黒くなる原因は虫の排泄物｜先に虫を防除し、風通しを良くする",
   breadcrumbLabel: "すす病",
   tagChips: ["すす病", "カイガラムシ", "アブラムシ", "病害虫", "庭木の病気"],
@@ -79,6 +82,68 @@ const data: KnowArticleData = {
     {
       title: "すす病は、虫を見つける手がかりになる",
       desc: "花と緑の銀行の会報に掲載された樹木医の記事では、葉にすす病が出て黒くなったり、アリが木に上がり始めたり、樹勢が何となく衰えたりしたら要注意で、枝や葉をよく観察するよう勧めています。小さな虫は10倍程度のルーペで確かめるとしています。",
+    },
+  ],
+  extraSections: [
+    {
+      heading: "葉に付いた黒い汚れの落とし方",
+      body: (
+        <>
+          <p className="mb-4">
+            すでに付いた黒い汚れは、<Hl>水の勢いで洗い流します</Hl>。新潟県都市緑花センターは、葉や幹が黒くなったツバキの相談に、カイガラムシやアブラムシなどの害虫を防いだうえで、付いたすすは水圧で洗い流すと答えています。葉がすすで覆われると<Hl>光合成がしにくくなり、木の元気がないように見える</Hl>とも説明しています（出典：<a href={NIIGATA_TSUBAKI} className={A} target="_blank" rel="noopener noreferrer">新潟県都市緑花センター 植物Q&A「ツバキ」</a>、2026年12月30日確認）。
+          </p>
+          <p>
+            <Hl>葉の裏だけにカビのようなものが付いている</Hl>場合は、別の病気の可能性があります。同センターは、すす病であれば葉の表に黒いすす状のカビが出ると答えています。
+          </p>
+        </>
+      ),
+    },
+    {
+      heading: "木の種類別に見る、すす病の原因と対処の時期",
+      body: (
+        <>
+          <p>公的な相談窓口の回答から、木ごとの原因と対処を整理すると次のとおりです。</p>
+          <div className="overflow-x-auto mt-4">
+            <table className="w-full text-sm border-collapse">
+              <thead>
+                <tr className="bg-[#f3f7f1]">
+                  <th className="border px-2 py-2 text-left">木</th>
+                  <th className="border px-2 py-2 text-left">原因とされた虫</th>
+                  <th className="border px-2 py-2 text-left">回答にある対処</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td className="border px-2 py-2">ユズ</td>
+                  <td className="border px-2 py-2">カイガラムシ、アブラムシ</td>
+                  <td className="border px-2 py-2">5月下旬〜6月上旬にカイガラムシを防除し、剪定で日当たりを良くする（大和市）。虫の駆除が基本（新潟県都市緑花センター）</td>
+                </tr>
+                <tr>
+                  <td className="border px-2 py-2">サルスベリ</td>
+                  <td className="border px-2 py-2">カイガラムシ</td>
+                  <td className="border px-2 py-2">冬にマシン油乳剤を散布する（大和市）</td>
+                </tr>
+                <tr>
+                  <td className="border px-2 py-2">モチノキ</td>
+                  <td className="border px-2 py-2">ルビーロウカイガラムシ</td>
+                  <td className="border px-2 py-2">年1回の発生で、幼虫がふ化した時期の薬剤が効く。成長した後は効く薬が限られる（大和市）</td>
+                </tr>
+                <tr>
+                  <td className="border px-2 py-2">ツバキ</td>
+                  <td className="border px-2 py-2">カイガラムシ、アブラムシなど</td>
+                  <td className="border px-2 py-2">害虫を防ぎ、付いたすすは水圧で洗い流す（新潟県都市緑花センター）</td>
+                </tr>
+              </tbody>
+            </table>
+            <p className="text-xs mt-2 text-gray-600">
+              出典：<a href={YAMATO} className={A} target="_blank" rel="noopener noreferrer">大和市 園芸相談の事例《果樹》（PDF）</a>、<a href={YAMATO_NIWAKI} className={A} target="_blank" rel="noopener noreferrer">大和市 園芸相談の事例《庭木》（PDF）</a>、新潟県都市緑花センター 植物Q&A「ツバキ」・<a href={NIIGATA_YUZU} className={A} target="_blank" rel="noopener noreferrer">「ユズ」</a>（いずれも2026年12月30日確認）。薬剤は、その木に登録のある製品をラベルで確認して使います。
+            </p>
+          </div>
+          <p className="mt-4">
+            長年放置した場合は手当てが難しくなります。大和市は、カイガラムシの駆除を長く行わず<Hl>木全体が黒くなったモチノキ</Hl>について、防除は難しい状態で、伐採して新しい苗を植えた方がよいと答えています。黒い汚れが一部の枝にとどまるうちに、虫を探して取り除きます。
+          </p>
+        </>
+      ),
     },
   ],
   stepsHeading: "すす病に気づいたときの4つの手順",
@@ -140,7 +205,7 @@ const data: KnowArticleData = {
     },
     {
       q: "黒い汚れを拭き取れば治りますか？",
-      a: "原因の虫が残っていれば、汚れは再び広がります。千葉県の指針は、すす病の予防をカイガラムシ類の防除にもとづいて行うとしています。大和市の園芸相談の回答でも「まずカイガラムシを防除する」としています。",
+      a: "原因の虫が残っていれば、汚れは再び広がります。千葉県の指針は、すす病の予防をカイガラムシ類の防除にもとづいて行うとしています。大和市の園芸相談の回答でも「まずカイガラムシを防除する」としています。虫を防除したうえで、付いたすすは水圧で洗い流すと新潟県都市緑花センターは答えています。",
     },
     {
       q: "どんな場所で出やすいですか？",

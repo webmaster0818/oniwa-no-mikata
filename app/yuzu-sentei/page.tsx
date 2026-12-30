@@ -5,6 +5,8 @@ import KnowArticle, { Hl, SITE, type KnowArticleData } from "../components/KnowA
 const PATH = "/yuzu-sentei/";
 const A = "text-[#2D7F3E] underline";
 const YAMATO = "https://www.city.yamato.lg.jp/material/files/group/26/000050751.pdf";
+const NIIGATA = "https://www.greenery-niigata.or.jp/useful/qa/system/detail.php?plant_id=674";
+const YAMAGUCHI = "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/207348.pdf";
 const IWATE = "https://www.pref.iwate.jp/agri/_res/projects/project_agri/_page_/002/004/375/04_yuzu.pdf";
 
 export const metadata: Metadata = {
@@ -27,7 +29,7 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "yuzu-sentei",
   published: "2026-11-20",
-  updatedLabel: "2026年12月2日",
+  updatedLabel: "2026年12月30日",
   h1: "柚子（ユズ）の剪定は3月の間引きが中心｜枝先を毎年切り詰めない、高い木は年1mずつ下げる",
   breadcrumbLabel: "柚子（ユズ）の剪定",
   tagChips: ["ユズ", "柚子", "果樹", "柑橘", "剪定時期"],
@@ -81,6 +83,68 @@ const data: KnowArticleData = {
     {
       title: "高い木は年1m程度ずつ下げ、大きな切り口は保護する",
       desc: "岩手県のマニュアルでは、強剪定を避けるため樹高は年1m程度を目安に段階的に下げ、目標樹高を3〜4mとしています。枯れ込みを防ぐため、大きな切り口には癒合促進剤を塗るとしています。",
+    },
+  ],
+  extraSections: [
+    {
+      heading: "ゆずのとげと徒長枝の扱い",
+      body: (
+        <>
+          <p className="mb-4">
+            ゆずのとげの出方は<Hl>品種によって違います</Hl>。山口県の果樹の栽培指針では、「多田錦」のとげは徒長枝や長く大きい枝だけに出る一方、「川上系」はとげが長く大きく、「木頭6・7号」はとげの数が多いとされています（出典：<a href={YAMAGUCHI} className={A} target="_blank" rel="noopener noreferrer">山口県 果樹栽培指導指針「香酸柑きつ（長門ゆずきち・ゆず）」（PDF）</a>、2026年12月30日確認）。
+          </p>
+          <p className="mb-4">
+            剪定で減らす枝は、<Hl>夏と秋に伸びた枝</Hl>です。同じ指針は、成木の夏秋の枝は10月上旬に付け根から取り除くとしています。新潟県都市緑花センターも、春に伸びた枝は大切にし、秋に出る枝は切り取ると答えています（出典：<a href={NIIGATA} className={A} target="_blank" rel="noopener noreferrer">新潟県都市緑花センター 植物Q&A「ユズ」</a>、同日確認）。
+          </p>
+          <p>
+            <Hl>徒長枝を途中で短く切ると、さらに多くの徒長枝が出る</Hl>ことがあります。同センターには、鉢から庭に下ろしたゆずで徒長枝を切り詰めたところ、一層たくさん出たという相談があります。回答では、地植えにした後の3〜5年くらいは株が若返って実がならないことが多く、強い剪定や枝先を立てる切り方でその傾向が強まるとしています。
+          </p>
+        </>
+      ),
+    },
+    {
+      heading: "実の多い年・少ない年で変える剪定の時期",
+      body: (
+        <>
+          <p>
+            山口県の指針は、花が多く付きそうな木から先に剪定し、実の少なくなりそうな木は遅らせるとしています。切り方も次のように分けています。
+          </p>
+          <div className="overflow-x-auto mt-4">
+            <table className="w-full text-sm border-collapse">
+              <thead>
+                <tr className="bg-[#f3f7f1]">
+                  <th className="border px-2 py-2 text-left">木の状態</th>
+                  <th className="border px-2 py-2 text-left">時期</th>
+                  <th className="border px-2 py-2 text-left">切り方の中心</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td className="border px-2 py-2">花が多く付きそうな木</td>
+                  <td className="border px-2 py-2">2月下旬</td>
+                  <td className="border px-2 py-2">切り返し</td>
+                </tr>
+                <tr>
+                  <td className="border px-2 py-2">実が少なくなりそうな木</td>
+                  <td className="border px-2 py-2">3月下旬</td>
+                  <td className="border px-2 py-2">間引き</td>
+                </tr>
+                <tr>
+                  <td className="border px-2 py-2">6〜7年生までの若い木</td>
+                  <td className="border px-2 py-2">3月</td>
+                  <td className="border px-2 py-2">軽い剪定にとどめる</td>
+                </tr>
+              </tbody>
+            </table>
+            <p className="text-xs mt-2 text-gray-600">
+              出典：山口県 果樹栽培指導指針（2026年12月30日確認）。生産者向けの指針です。
+            </p>
+          </div>
+          <p className="mt-4">
+            どちらの木も、切る量が多すぎると木の勢いが落ちるとしています。なお、大和市の回答は<Hl>たくさん実がなった年の冬に切り戻す</Hl>方法を勧めており、実の少なくなりそうな木は間引きを中心にする山口県の指針とは分け方が異なります。庭のゆずでは、両方の資料に共通する間引きを基本にし、切り戻しは少しずつ行います。
+          </p>
+        </>
+      ),
     },
   ],
   stepsHeading: "庭のユズを剪定する4つの手順",
@@ -147,6 +211,10 @@ const data: KnowArticleData = {
     {
       q: "高くなりすぎたユズは低くできますか？",
       a: "岩手県農業研究センターなどのマニュアルでは、主枝の切り下げと間引き剪定で樹形を改善する方法を紹介しています。強剪定を避けるため、樹高は年1m程度を目安に段階的に下げ、目標樹高を3〜4mとしています。",
+    },
+    {
+      q: "ゆずのとげを減らすには、どの枝を切ればよいですか？",
+      a: "山口県の栽培指針では、「多田錦」のとげは徒長枝や長く大きい枝だけに出るとされています。このような品種では、徒長枝を付け根から間引くと、とげのある枝が減ります。「木頭6・7号」のようにとげの数が多い品種もあるため、作業には厚手の手袋を使います。",
     },
     {
       q: "剪定すると実は増えますか？",

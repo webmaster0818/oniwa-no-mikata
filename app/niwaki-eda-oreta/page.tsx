@@ -3,6 +3,10 @@ import Link from "next/link";
 import KnowArticle, { Hl, SITE, type KnowArticleData } from "../components/KnowArticle";
 
 const PATH = "/niwaki-eda-oreta/";
+const A = "text-[#2D7F3E] underline";
+const STORM = "https://yardandgarden.extension.iastate.edu/how-to/how-manage-storm-damaged-trees";
+const SNOW = "https://yardandgarden.extension.iastate.edu/how-to/how-prevent-ice-and-snow-damage-trees-and-shrubs";
+const MLIT = "https://www.mlit.go.jp/toshi/park/content/001743004.pdf";
 
 export const metadata: Metadata = {
   title: {
@@ -24,10 +28,10 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "niwaki-eda-oreta",
   published: "2026-10-17",
-  updatedLabel: "2026年11月19日",
+  updatedLabel: "2026年12月30日",
   h1: "庭木の枝が折れたら、まず落下と電線を確認し、付け根の膨らみを残して切り直す｜枝が裂けたときの対処と原因",
   breadcrumbLabel: "枝が折れた・裂けた",
-  tagChips: ["枝折れ", "枝の裂け", "雪の重み", "切り直し"],
+  tagChips: ["枝折れ", "枝の裂け", "雪の重み", "切り直し", "修復"],
   ldHeadline: "庭木の枝が折れたら、まず落下と電線を確認し、付け根の膨らみを残して切り直す",
   ldDescription:
     "庭木の枝が折れたり裂けたりしたときの一般知識。雪・強風・実の重み・接触などの原因、折れた直後の確認、折れ口の切り直しの考え方、業者に相談する目安をまとめた記事です。",
@@ -48,7 +52,7 @@ const data: KnowArticleData = {
         <Hl>切り残しを切り取った切り口が直径3cm以上の場合は防菌及び癒合促進処理を施す</Hl>
         こと、先端に枝葉が偏って付いた枝は強風による枝折れの危険が高いため、枝抜き剪定などで混み合った枝を間引くこととされています（
         <a href="https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000056063" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">東京都建設局公園緑地部「街路樹維持管理計画書」令和3年12月</a>
-        ・2026年11月19日確認）。高い位置の枝、太い大枝、幹の分かれ目から大きく裂けた枝は、自分で切らずに業者に相談してください。
+        ・2026年11月19日確認）。折れた枝を元どおりにつなぐのではなく、<Hl>折れた部分を切り直して傷口を小さく整える</Hl>のが修復の中心です。雪で曲がっただけで折れていない枝は、切らずに様子を見ます。高い位置の枝、太い大枝、幹の分かれ目から大きく裂けた枝は、自分で切らずに業者に相談してください。
       </p>
       <p>
         枝が折れる原因は、雪の重み、強風、実の重み、人や物の接触、幹の分かれ目の付き方などです。同じ計画書は、
@@ -92,6 +96,68 @@ const data: KnowArticleData = {
       desc: "幹から同じくらいの太さの枝が二股、三股に分かれて立ち上がっている場合、分かれ目の内側に樹皮が挟み込まれ、つながりが弱くなっていることがあるとされます。こうした分かれ目は、風や雪の負担がかかったときに縦に裂けやすいといわれます。裂けが幹の中心近くまで達している場合は、残った部分の強度にも関わるため、早めに業者に確認を依頼してください。",
     },
   ],
+  extraSections: [
+    {
+      heading: "折れた枝・折れた木は修復できるか",
+      body: (
+        <>
+          <p>
+            木を残せるかどうかは、折れた場所と傷の大きさで変わります。アイオワ州立大学の普及部門は、傷んだ木の見方を次のように説明しています（出典：<a href={STORM} className={A} target="_blank" rel="noopener noreferrer">アイオワ州立大学「How to Manage Storm-Damaged Trees」</a>、2026年12月30日確認。アメリカ中西部の資料です）。
+          </p>
+          <div className="overflow-x-auto mt-4">
+            <table className="w-full text-sm border-collapse">
+              <thead>
+                <tr className="bg-[#f3f7f1]">
+                  <th className="border px-2 py-2 text-left">折れ方</th>
+                  <th className="border px-2 py-2 text-left">見通しと対処</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td className="border px-2 py-2">横枝が折れた、幹や先端の傷が軽い</td>
+                  <td className="border px-2 py-2">通常は木の存続に関わらない。安全に作業できるようになったら早めに切り直す</td>
+                </tr>
+                <tr>
+                  <td className="border px-2 py-2">太い枝の先が折れた</td>
+                  <td className="border px-2 py-2">傷んでいない最初の横枝の所まで切り戻す方法が適する場合がある</td>
+                </tr>
+                <tr>
+                  <td className="border px-2 py-2">幹が大きく裂けた、幹の周囲の3分の1を超えて樹皮がはがれた</td>
+                  <td className="border px-2 py-2">多くの場合、撤去が必要になる</td>
+                </tr>
+                <tr>
+                  <td className="border px-2 py-2">根ごと倒れた</td>
+                  <td className="border px-2 py-2">多くは助からない。高さ約3m以下で根が半分以上残る木は、起こして支柱で支えると助かる可能性がある</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-4">
+            太い枝を切り直すときは、樹皮が裂けないよう二段階に分けます。国土交通省の公園緑地工事共通仕様書は、<Hl>切る予定の位置より数十cm上で先に枝を切って軽くし、その後にブランチカラーを残して切る</Hl>としています（出典：<a href={MLIT} className={A} target="_blank" rel="noopener noreferrer">国土交通省「公園緑地工事共通仕様書」令和8年6月（PDF）</a>、同日確認）。
+          </p>
+          <p className="mt-4">
+            切り口に塗る薬剤については、資料によって考え方が異なります。東京都の計画書は直径3cm以上の切り口に防菌と癒合促進の処理をするとし、国土交通省の仕様書は必要に応じて防腐処理をするとしています。アイオワ州立大学は、塗ると傷がふさがるのを遅らせることがあるとして勧めていません。
+          </p>
+        </>
+      ),
+    },
+    {
+      heading: "雪で枝が折れた・曲がったときの対処",
+      body: (
+        <>
+          <p className="mb-4">
+            雪が積もって枝がしなっているときは、<Hl>枝を軽く揺するか、ほうきで下から上へ払います</Hl>。上から下へ払うと、曲がって力のかかった枝が折れるおそれがあります。凍りついた枝は、たたいたり、無理に押し上げたりせず、自然に解けるのを待ちます。
+          </p>
+          <p className="mb-4">
+            雪が解けた後も枝が垂れたままになることがありますが、<Hl>折れていなければ、数週間から数か月かけて元の位置に戻る</Hl>とされています。初夏になっても曲がったままの枝は、幅の広い柔らかいひもと支柱で形を直す方法があります。折れた枝は、安全に近づけるようになってから、冬の終わり頃に主な枝か幹の所まで切り戻します（出典：<a href={SNOW} className={A} target="_blank" rel="noopener noreferrer">アイオワ州立大学「How to Prevent Ice and Snow Damage on Trees and Shrubs」</a>、2026年12月30日確認。冬の寒さが厳しいアメリカ中西部の資料です）。
+          </p>
+          <p>
+            次の雪に備える方法として、国土交通省の仕様書は、高い木では<Hl>幹吊り・枝吊り</Hl>、中くらいから低い木では<Hl>縄巻き、竹囲い、屋根囲い、板囲い</Hl>を挙げています。取り付けの時期と方法は<Link href="/fuyugakoi-yukigakoi/" className={A}>庭木の冬囲い・雪囲い</Link>をご覧ください。除雪した重い雪を低木や小さな木の上に投げ入れると傷みの原因になると、アイオワ州立大学の同じ資料は注意しています。
+          </p>
+        </>
+      ),
+    },
+  ],
   stepsHeading: "枝が折れた・裂けたことに気づいたときの手順（4つの手順）",
   stepsIntro: (
     <p>
@@ -128,7 +194,7 @@ const data: KnowArticleData = {
     },
     {
       title: "雪で折れそうな枝を、強くたたいて雪を落とすことは避けます",
-      desc: "雪で枝が大きくしなっているときに、棒などで強くたたいて雪を落とすと、その衝撃で枝が折れることがあります。雪を落とす場合は、手の届く範囲で、枝を軽く揺らしたり下から静かに払ったりする程度にとどめる考え方が一般的です。屋根から落ちてくる雪や、凍った足元にも注意してください。高い位置の雪は、無理に落とそうとしないでください。",
+      desc: "雪で枝が大きくしなっているときに、棒などで強くたたいて雪を落とすと、その衝撃で枝が折れることがあります。雪を落とす場合は、手の届く範囲で、枝を軽く揺らすか、ほうきで下から上へ払います。屋根から落ちてくる雪や、凍った足元にも注意してください。高い位置の雪は、無理に落とそうとしないでください。",
     },
     {
       title: "脚立に乗って太い枝を切ることは避けます",
@@ -169,7 +235,7 @@ const data: KnowArticleData = {
     },
     {
       q: "雪で枝が折れるのを防ぐ方法はありますか？",
-      a: "枝が込み合っている木は、日頃の剪定で枝数を整えておくと、雪が乗りにくくなるとされます。雪の多い地域では、枝を支柱やなわで支える雪囲いや雪つりといった方法が用いられることがあります。積もった雪は、手の届く範囲で軽く払う程度にとどめ、強くたたいて落とすことは避けてください。具体的な方法は、地域の事情に詳しい業者に相談すると判断しやすくなります。",
+      a: "枝が込み合っている木は、日頃の剪定で枝数を整えておくと、雪が乗りにくくなるとされます。国土交通省の公園緑地工事共通仕様書は、雪による枝折れや倒伏を防ぐ方法として、高い木の幹吊り・枝吊り、低い木の縄巻きや竹囲いなどを挙げています。積もった雪は、手の届く範囲で下から上へ軽く払い、強くたたいて落とすことは避けてください。具体的な方法は、地域の事情に詳しい業者に相談すると判断しやすくなります。",
     },
     {
       q: "枝が折れたあと、木全体が弱ることはありますか？",
