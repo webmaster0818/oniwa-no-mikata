@@ -106,6 +106,7 @@ const data: KnowArticleData = {
     { q: "植え替えはできますか？", a: "移植は難しいとされています。最初に植える場所をよく選びます。" },
   ],
   related: [
+    { href: "/checkerberry-sodatekata/", label: "チェッカーベリーの育て方", desc: "酸性の土と日陰に向く、背の低い常緑の低木" },
     { href: "/haskap-sodatekata/", label: "ハスカップの育て方", desc: "2〜3系統を混ぜて植える" },
     { href: "/blackberry-sentei/", label: "ブラックベリーの剪定", desc: "収穫後・夏・早春に切る枝" },
     { href: "/raspberry-sodatekata/", label: "ラズベリーの育て方", desc: "収穫の季節で変わる冬の切り方" },

@@ -176,6 +176,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/kingusari-sodatekata/", label: "キングサリの育て方", desc: "寒風と夏の暑さを避ける場所、さやの毒への注意" },
     { href: "/smoketree-sentei/", label: "スモークツリーの剪定", desc: "落葉期に枝を整理する花木" },
     { href: "/kaboku-kaika-teire/", label: "花木の開花と手入れ", desc: "花芽と剪定時期の関係" },
     { href: "/sentei-jiki/", label: "庭木の剪定時期の基本", desc: "季節ごとの考え方" },

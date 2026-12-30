@@ -176,6 +176,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/kingusari-sodatekata/", label: "キングサリの育て方", desc: "寒風と夏の暑さを避ける場所、さやの毒への注意" },
     { href: "/kaboku-kaika-teire/", label: "花木の開花と手入れ", desc: "花芽と剪定時期の関係" },
     { href: "/imieda/", label: "忌み枝とは", desc: "切ってよい枝の種類" },
     { href: "/niwaki-byogaichu/", label: "庭木の病害虫", desc: "カイガラムシなどの見分け方" },

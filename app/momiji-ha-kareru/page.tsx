@@ -103,6 +103,7 @@ const data: KnowArticleData = {
     { q: "植えて数年のもみじに白い虫が付き、芽が出るのが遅れています。", a: "新潟県都市緑花センターは、弱ったところに虫が付いたとみて、冬の間の防除を勧めています。" },
   ],
   related: [
+    { href: "/momiji-hachiue/", label: "もみじの鉢植え", desc: "水やりの目安、剪定の時期、冬の根の守り方" },
     { href: "/momiji-koyo-shinai/", label: "もみじが紅葉しない原因", desc: "気温・日当たり・肥料の確認" },
     { href: "/momiji-kaede-teire/", label: "モミジ・カエデの手入れ", desc: "強い剪定を避ける理由" },
     { href: "/niwaki-kikuzu-ana/", label: "庭木の幹の木くず・穴の原因", desc: "穴の大きさと虫の見分け方" },

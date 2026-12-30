@@ -108,6 +108,7 @@ const data: KnowArticleData = {
     { q: "夏に伸びすぎたつるは切ってもよいですか？", a: "不要なつるはかき取って構いません。残すつるは重ならないように誘引します。実をならせる枝は7月ごろに10節ほどで先を止めます。" },
   ],
   related: [
+    { href: "/akebi-saibai/", label: "アケビの栽培", desc: "別の系統を近くに植える理由と、花後の剪定" },
     { href: "/popo-sodatekata/", label: "ポポーの育て方", desc: "違う品種を2本植える理由と人工授粉" },
     { href: "/budou-sentei/", label: "ぶどうの剪定", desc: "冬に2〜3芽残す切り方" },
     { href: "/sarunashi-sodatekata/", label: "サルナシの育て方", desc: "キウイと同じマタタビ科のつる性果樹" },

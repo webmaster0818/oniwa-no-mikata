@@ -177,6 +177,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/kingusari-sodatekata/", label: "キングサリの育て方", desc: "寒風と夏の暑さを避ける場所、さやの毒への注意" },
     { href: "/symboltree-teire/", label: "シンボルツリーの手入れ", desc: "庭の主木の管理" },
     { href: "/sentei-kirikuchi-yugozai/", label: "剪定の切り口と癒合剤", desc: "切り口の保護" },
     { href: "/niwaki-hikuku-suru/", label: "庭木を低くする", desc: "大きくなった木の高さ" },

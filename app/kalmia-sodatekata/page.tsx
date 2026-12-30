@@ -105,6 +105,7 @@ const data: KnowArticleData = {
     { q: "カルミアはどのくらいの大きさになりますか？", a: "高さ1.8〜3mほどです。成長はゆっくりで、小さく育つ品種もあります。" },
   ],
   related: [
+    { href: "/checkerberry-sodatekata/", label: "チェッカーベリーの育て方", desc: "酸性の土と日陰に向く、背の低い常緑の低木" },
     { href: "/cranberry-sodatekata/", label: "クランベリーの育て方", desc: "酸性の湿った土と、夏の暑さ・根の傷みへの備え" },
     { href: "/shakunage-sodatekata/", label: "シャクナゲの育て方", desc: "植え替えの時期と用土" },
     { href: "/asebi-sentei/", label: "アセビの剪定", desc: "花後の枝抜きと毒性" },

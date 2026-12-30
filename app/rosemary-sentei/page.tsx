@@ -109,6 +109,7 @@ const data: KnowArticleData = {
     { q: "円すい形に仕立てたローズマリーはいつ刈りますか？", a: "晩春と真夏の2回が基本です。伸びが目立つときは、生育期の間に随時整えます。" },
   ],
   related: [
+    { href: "/mint-sentei/", label: "ミントの剪定", desc: "芽先の摘み取りと切り戻し、広がりの抑え方" },
     { href: "/lavender-sentei/", label: "ラベンダーの剪定", desc: "花後と秋で変わる切る深さ" },
     { href: "/sashiki-yarikata/", label: "挿し木のやり方", desc: "若い株を育てる手順" },
     { href: "/teiboku-kanri/", label: "低木・植え込みの管理の基本", desc: "刈り込みの時期と頻度" },

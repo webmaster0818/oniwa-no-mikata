@@ -108,6 +108,7 @@ const data: KnowArticleData = {
     { q: "剪定しないとどうなりますか？", a: "枝が込んで株の内側が蒸れ、高温多湿の夏に傷みやすくなります。" },
   ],
   related: [
+    { href: "/mint-sentei/", label: "ミントの剪定", desc: "芽先の摘み取りと切り戻し、広がりの抑え方" },
     { href: "/rosemary-sentei/", label: "ローズマリーの剪定", desc: "花後に葉のある所で切る" },
     { href: "/sashiki-yarikata/", label: "挿し木のやり方", desc: "若い株を育てる手順" },
     { href: "/shukkonso-ichinenso/", label: "宿根草と一年草の違い", desc: "植え替えの手間と選び方" },
