@@ -183,6 +183,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/nouzenkazura-sentei/", label: "ノウゼンカズラの剪定", desc: "春に切る理由と、地下から出る芽の抑え方" },
     { href: "/tekishin/", label: "摘心とは", desc: "枝先を摘む時期と残す長さ" },
     {
       href: "/tsuru-shokubutsu-kanri/",

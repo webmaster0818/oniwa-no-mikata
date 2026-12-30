@@ -107,6 +107,7 @@ const data: KnowArticleData = {
     { q: "ラズベリーと同じ切り方でよいですか？", a: "2年目の枝に実がなる点は共通です。品種によって切り方が変わるため、いつ実がなるかを先に確かめます。" },
   ],
   related: [
+    { href: "/cranberry-sodatekata/", label: "クランベリーの育て方", desc: "酸性の湿った土と、夏の暑さ・根の傷みへの備え" },
     { href: "/raspberry-sodatekata/", label: "ラズベリーの育て方", desc: "収穫したい季節で変わる冬の切り方" },
     { href: "/kaju-niwaki-teire/", label: "庭の果樹の手入れの基本", desc: "実がならないときの見方" },
     { href: "/budou-sentei/", label: "ぶどうの剪定", desc: "冬に残す芽の数" },

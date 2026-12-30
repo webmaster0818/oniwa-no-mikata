@@ -107,6 +107,7 @@ const data: KnowArticleData = {
     { q: "鉢植えで小さく育てられますか？", a: "6号以上の大きな鉢に植え、実が終わった後に剪定します。" },
   ],
   related: [
+    { href: "/aronia-sodatekata/", label: "アロニアの育て方", desc: "1本でも実がなる低木の植え場所と枝の更新" },
     { href: "/kaju-niwaki-teire/", label: "果樹の庭木の手入れ", desc: "実のなる木に共通する管理" },
     { href: "/hikobae-dobukieda/", label: "ひこばえと胴吹き枝", desc: "株元や幹から出る芽の扱い" },
     { href: "/symboltree-teire/", label: "シンボルツリーの手入れ", desc: "大きくなりすぎを防ぐ管理" },

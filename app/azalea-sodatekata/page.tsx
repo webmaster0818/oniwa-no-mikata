@@ -200,6 +200,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/brush-no-ki-sentei/", label: "ブラシの木の剪定", desc: "花後の切り方と、寒さで傷んだ枝の扱い" },
     { href: "/kalmia-sodatekata/", label: "カルミアの育て方", desc: "酸性の土と花後の手入れ、毒性" },
     { href: "/shakunage-sodatekata/", label: "シャクナゲの育て方", desc: "植え替えの時期・用土・花が咲かない原因" },
     { href: "/calluna-sodatekata/", label: "カルーナの育て方", desc: "酸性土を好むツツジ科の低木" },

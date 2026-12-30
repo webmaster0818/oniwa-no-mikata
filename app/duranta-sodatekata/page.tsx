@@ -105,6 +105,7 @@ const data: KnowArticleData = {
     { q: "日陰でも育ちますか？", a: "1日2〜6時間ほど日が当たる半日陰でも育ちますが、日なたが向きます。" },
   ],
   related: [
+    { href: "/rurimatsuri-sentei/", label: "ルリマツリの剪定", desc: "冬の終わりの切り戻しと、かぶれを防ぐ手袋" },
     { href: "/lantana-sodatekata/", label: "ランタナの育て方", desc: "小さな苗の冬越しと種子の誤食" },
     { href: "/hibiscus-sentei/", label: "ハイビスカスの剪定", desc: "室内に取り込むときの切り詰め方" },
     { href: "/bougainvillea-sentei/", label: "ブーゲンビリアの剪定", desc: "花後の切り戻しと冬の水やり" },

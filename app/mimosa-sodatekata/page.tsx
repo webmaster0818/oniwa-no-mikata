@@ -206,6 +206,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/brush-no-ki-sentei/", label: "ブラシの木の剪定", desc: "花後の切り方と、寒さで傷んだ枝の扱い" },
     { href: "/niwaki-shichu/", label: "庭木の支柱の立て方", desc: "風で揺れる木の支え方と外す時期" },
     { href: "/symboltree-teire/", label: "シンボルツリーの手入れ", desc: "定番の樹種と管理の手間" },
     { href: "/kaboku-kaika-teire/", label: "花木の開花を良くする手入れ", desc: "花が咲かない原因の切り分け方" },

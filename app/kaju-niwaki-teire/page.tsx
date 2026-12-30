@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/aronia-sodatekata/", label: "アロニアの育て方", desc: "1本でも実がなる低木の植え場所と枝の更新" },
     { href: "/karin-sentei/", label: "カリンの剪定", desc: "花の咲く古い枝の残し方と鉢植えの切り詰め" },
     { href: "/prune-sentei/", label: "プルーンの剪定", desc: "短い枝の残し方と太い枝を切る位置" },
     { href: "/kuri-sentei/", label: "栗の剪定", desc: "12〜2月の切り方と高い木の下げ方" },

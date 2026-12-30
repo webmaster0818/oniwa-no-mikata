@@ -106,6 +106,7 @@ const data: KnowArticleData = {
     { q: "古い株は株元から切っても大丈夫ですか？", a: "地際に2〜3節を残して切ります。節を残さずに切ることは避けてください。" },
   ],
   related: [
+    { href: "/nouzenkazura-sentei/", label: "ノウゼンカズラの剪定", desc: "春に切る理由と、地下から出る芽の抑え方" },
     { href: "/mandevilla-sodatekata/", label: "マンデビラの育て方", desc: "霜の前の切り戻しと冬越し" },
     { href: "/tsuru-shokubutsu-kanri/", label: "ツル植物の管理の基本", desc: "フェンス・壁面の誘引と繁茂対策" },
     { href: "/tsuru-bara-sentei/", label: "つるバラの剪定", desc: "冬に残す枝と45度の誘引" },
