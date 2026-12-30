@@ -107,6 +107,7 @@ const data: KnowArticleData = {
     { q: "挿し木はいつできますか？", a: "6〜7月です。赤玉土に挿します。" },
   ],
   related: [
+    { href: "/duranta-sodatekata/", label: "デュランタの育て方", desc: "5℃以上の冬越しと花後の剪定、実の毒" },
     { href: "/hibiscus-sentei/", label: "ハイビスカスの剪定", desc: "室内に取り込むときの切り詰め方" },
     { href: "/bougainvillea-sentei/", label: "ブーゲンビリアの剪定", desc: "花後の切り戻しと冬の水やり" },
     { href: "/mandevilla-sodatekata/", label: "マンデビラの育て方", desc: "霜の前の切り戻しと冬越し" },

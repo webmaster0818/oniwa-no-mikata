@@ -102,6 +102,7 @@ const data: KnowArticleData = {
     { q: "徒長枝は切ってもよいですか？", a: "切ること自体は可能ですが、切るだけでは花をつける短い枝が増えません。3月頃の根の整理と組み合わせます。" },
   ],
   related: [
+    { href: "/pyracantha-sentei/", label: "ピラカンサの剪定", desc: "実を残す切り方とトゲ・鳥による広がり" },
     { href: "/himeringo-sentei/", label: "姫リンゴの剪定", desc: "実つきが落ちたときに残す枝" },
     { href: "/kaido-sentei/", label: "カイドウの剪定", desc: "同じバラ科の花木" },
     { href: "/kinenju-osusume/", label: "記念樹のおすすめ10種", desc: "庭で管理しやすい木の選び方" },

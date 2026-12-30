@@ -198,6 +198,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/tokiwamansaku-sentei/", label: "トキワマンサクの剪定", desc: "花後に切る手順と生垣の整え方" },
     {
       href: "/kaboku-kaika-teire/",
       label: "花木が咲かないときの手入れ",

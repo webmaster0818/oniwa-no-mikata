@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/pyracantha-sentei/", label: "ピラカンサの剪定", desc: "実を残す切り方とトゲ・鳥による広がり" },
     { href: "/kuri-sentei/", label: "栗の剪定", desc: "12〜2月の切り方と高い木の下げ方" },
     { href: "/goldcrest-sentei/", label: "ゴールドクレストの剪定", desc: "春に切る位置と枯れた枝の扱い" },
     {

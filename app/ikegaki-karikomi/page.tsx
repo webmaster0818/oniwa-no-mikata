@@ -157,6 +157,8 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/pyracantha-sentei/", label: "ピラカンサの剪定", desc: "実を残す切り方とトゲ・鳥による広がり" },
+    { href: "/tokiwamansaku-sentei/", label: "トキワマンサクの剪定", desc: "花後に切る手順と生垣の整え方" },
     { href: "/nezumimochi-sentei/", label: "ネズミモチの剪定", desc: "生垣に使われる常緑樹" },
     {
       href: "/sangoju-sentei/",

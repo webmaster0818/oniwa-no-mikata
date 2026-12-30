@@ -149,6 +149,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/duranta-sodatekata/", label: "デュランタの育て方", desc: "5℃以上の冬越しと花後の剪定、実の毒" },
     { href: "/nobotan-sodatekata/", label: "ノボタンの育て方", desc: "冬越しの温度と春の切り戻し" },
     { href: "/mandevilla-sodatekata/", label: "マンデビラの育て方", desc: "霜の前の切り戻しと冬越し" },
     { href: "/bougainvillea-sentei/", label: "ブーゲンビリアの剪定", desc: "花後の切り戻しと花が咲かない原因" },

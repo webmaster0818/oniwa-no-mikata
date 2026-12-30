@@ -134,6 +134,7 @@ const data: KnowArticleData = {
     { q: "植え替えた後の肥料はいつからですか？", a: "梅やサツキでは、約1か月後からです。椿のように、植えるときの用土にゆっくり効く肥料を混ぜる例もあります。" },
   ],
   related: [
+    { href: "/karin-sentei/", label: "カリンの剪定", desc: "花の咲く古い枝の残し方と鉢植えの切り詰め" },
     { href: "/shakuyaku-hachiue/", label: "芍薬の鉢植え", desc: "鉢の大きさ・植える深さ・肥料" },
     { href: "/ume-hachiue/", label: "梅の鉢植えと植え替え", desc: "花後の剪定・用土・肥料" },
     { href: "/bara-hachiue/", label: "バラの鉢植え・植え替え", desc: "時期と鉢の大きさ" },

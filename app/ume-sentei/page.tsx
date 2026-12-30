@@ -218,6 +218,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/anzu-sentei/", label: "杏（アンズ）の剪定", desc: "落葉期の切り方と7月の軽い整枝" },
     { href: "/ume-hiryo/", label: "梅の肥料", desc: "お礼肥と春の肥料の時期・樹齢別の割合" },
     { href: "/ume-hachiue/", label: "梅の鉢植えと植え替え", desc: "花後の剪定・用土・肥料" },
     { href: "/ume-mi-naranai/", label: "梅の実がならない原因", desc: "受粉と開花期の天気" },

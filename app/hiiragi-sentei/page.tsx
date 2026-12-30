@@ -174,6 +174,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/pyracantha-sentei/", label: "ピラカンサの剪定", desc: "実を残す切り方とトゲ・鳥による広がり" },
     { href: "/hiiragi-nanten-sentei/", label: "ヒイラギナンテンの剪定", desc: "名前の似たメギ科の低木" },
     { href: "/kyou-sentei/", label: "強剪定とは", desc: "木への負担と切った後3年の管理" },
     {

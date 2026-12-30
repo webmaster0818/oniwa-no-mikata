@@ -104,6 +104,7 @@ const data: KnowArticleData = {
     { q: "剪定ではどの枝を残しますか？", a: "日当たりのよい場所にある、充実した短い枝です。真上に伸びる枝は減らし、横に開く枝を残します。" },
   ],
   related: [
+    { href: "/karin-sentei/", label: "カリンの剪定", desc: "花の咲く古い枝の残し方と鉢植えの切り詰め" },
     { href: "/ringo-sentei/", label: "りんごの剪定", desc: "切る枝の見分け方と若い木の仕立て方" },
     { href: "/kaido-sentei/", label: "カイドウの剪定", desc: "同じバラ科の花木" },
     { href: "/kaju-niwaki-teire/", label: "庭の果樹の手入れの基本", desc: "実がならないときの見方" },

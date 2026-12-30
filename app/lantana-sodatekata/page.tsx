@@ -194,6 +194,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/duranta-sodatekata/", label: "デュランタの育て方", desc: "5℃以上の冬越しと花後の剪定、実の毒" },
     { href: "/kyochikuto-doku/", label: "キョウチクトウの毒", desc: "毒のある庭木の扱い" },
     { href: "/kodomo-niwa-anzen/", label: "子どもと庭遊びの安全対策", desc: "植物と設備の確認" },
     { href: "/sashiki-yarikata/", label: "挿し木のやり方", desc: "用土と挿した後の管理" },

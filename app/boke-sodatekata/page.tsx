@@ -178,6 +178,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/karin-sentei/", label: "カリンの剪定", desc: "花の咲く古い枝の残し方と鉢植えの切り詰め" },
     { href: "/sabibyo-taisaku/", label: "さび病の対策", desc: "赤星病とビャクシンの関係" },
     { href: "/monkuro-shachihoko/", label: "モンクロシャチホコ", desc: "ボケにも付く毛虫の時期と取り方" },
     { href: "/hanazuo-sentei/", label: "ハナズオウの剪定", desc: "春の花木の剪定時期" },
