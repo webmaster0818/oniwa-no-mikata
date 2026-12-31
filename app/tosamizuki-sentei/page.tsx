@@ -177,6 +177,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/sangomizuki-sodatekata/", label: "サンゴミズキの育て方", desc: "古い幹を毎年数本切って赤い枝を保つ" },
     { href: "/kaboku-kaika-teire/", label: "花木の開花と手入れ", desc: "花芽と剪定時期の関係" },
     { href: "/sentei-jiki/", label: "庭木の剪定時期の基本", desc: "落葉樹と常緑樹の時期の違い" },
     { href: "/imieda/", label: "忌み枝とは", desc: "枝抜きで切る枝の見分け方" },

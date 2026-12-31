@@ -106,6 +106,7 @@ const data: KnowArticleData = {
     { q: "ノウゼンカズラに毒はありますか？", a: "有毒とされますが、強さははっきりしていません。樹液で肌が赤くなることがあるため、手袋を着けて作業します。" },
   ],
   related: [
+    { href: "/jasmine-sentei/", label: "ジャスミンの剪定", desc: "花後に切る理由と、伸びが悪いときの土の見直し" },
     { href: "/fuji-sentei/", label: "藤の剪定", desc: "夏と冬の年2回の切り方" },
     { href: "/clematis-sentei/", label: "クレマチスの剪定", desc: "咲く時期で変わる冬の切り方" },
     { href: "/tsuru-shokubutsu-kanri/", label: "ツル植物の管理", desc: "フェンス・壁面の誘引と繁茂対策" },

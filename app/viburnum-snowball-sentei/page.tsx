@@ -109,6 +109,7 @@ const data: KnowArticleData = {
     { q: "大きくなりすぎた株は切り戻せますか？", a: "早春に切り戻して更新できます。古い幹から順に株元で切り、数年に分けると花を残しながら小さくできます。" },
   ],
   related: [
+    { href: "/viburnum-tinus-sentei/", label: "ビバーナム・ティヌスの剪定", desc: "常緑のビバーナム。花の直後に3分の1まで" },
     { href: "/oodemari-sentei/", label: "オオデマリの剪定", desc: "葉の形が異なる近縁の花木" },
     { href: "/kodemari-sentei/", label: "コデマリの剪定", desc: "古い枝を根元から抜く花木" },
     { href: "/kashiwaba-ajisai-sentei/", label: "カシワバアジサイの剪定", desc: "花後の7月中に切る" },

@@ -107,6 +107,7 @@ const data: KnowArticleData = {
     { q: "白花と黄花で剪定の時期は変わりますか？", a: "変わりません。どちらも花が終わった直後に切ります。" },
   ],
   related: [
+    { href: "/jasmine-sentei/", label: "ジャスミンの剪定", desc: "花後に切る理由と、伸びが悪いときの土の見直し" },
     { href: "/nouzenkazura-sentei/", label: "ノウゼンカズラの剪定", desc: "春に切る理由と、地下から出る芽の抑え方" },
     { href: "/tsuru-bara-sentei/", label: "つるバラの剪定", desc: "冬に古い枝を入れ替える切り方" },
     { href: "/bara-sashiki/", label: "バラの挿し木", desc: "モッコウバラの枝の選び方" },

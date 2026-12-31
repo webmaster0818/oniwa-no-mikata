@@ -198,6 +198,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/sangomizuki-sodatekata/", label: "サンゴミズキの育て方", desc: "古い幹を毎年数本切って赤い枝を保つ" },
     { href: "/taifu-niwaki-taisaku/", label: "台風前の庭木対策", desc: "枝を透かして備える方法" },
     { href: "/niwaki-kikuzu-ana/", label: "庭木の幹の木くずと穴", desc: "カミキリムシなどの見分け方" },
     { href: "/takagi-sentei-kiken/", label: "高い木の剪定の危険", desc: "自分で切れる高さの目安" },

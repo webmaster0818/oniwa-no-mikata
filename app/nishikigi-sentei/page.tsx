@@ -107,6 +107,7 @@ const data: KnowArticleData = {
     { q: "ニシキギとコマユミの違いは何ですか？", a: "コマユミは、枝にコルク質の翼が発達しない品種です。東北森林管理局の樹木図鑑による区別です。" },
   ],
   related: [
+    { href: "/sangomizuki-sodatekata/", label: "サンゴミズキの育て方", desc: "古い幹を毎年数本切って赤い枝を保つ" },
     { href: "/kohauchiwakaede-sodatekata/", label: "コハウチワカエデの育て方", desc: "落葉期に剪定する紅葉の木" },
     { href: "/nanakamado-niwaki/", label: "ナナカマドを庭木にする", desc: "紅葉と赤い実を楽しむ落葉樹" },
     { href: "/umemodoki-sodatekata/", label: "ウメモドキの育て方", desc: "秋の実を楽しむ落葉低木" },

@@ -178,6 +178,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/viburnum-tinus-sentei/", label: "ビバーナム・ティヌスの剪定", desc: "常緑のビバーナム。花の直後に3分の1まで" },
     { href: "/murasakishikibu-sentei/", label: "ムラサキシキブの剪定", desc: "実が終わった後の枝抜き" },
     { href: "/shimotsuke-sentei/", label: "シモツケの剪定", desc: "株立ちの花木" },
     { href: "/yukiyanagi-sentei/", label: "ユキヤナギの剪定", desc: "春の花木" },

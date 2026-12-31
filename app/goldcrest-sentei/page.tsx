@@ -107,6 +107,7 @@ const data: KnowArticleData = {
     { q: "剪定の後の水やりはどうしますか？", a: "土が乾いたときに、鉢の底から流れ出るまで与えます。受け皿の水は捨てます。" },
   ],
   related: [
+    { href: "/mominoki-sentei/", label: "もみの木の剪定", desc: "枯れ枝を取る程度にとどめる理由と、必要な広さ" },
     { href: "/goldcrest-kareru/", label: "ゴールドクレストが枯れる原因", desc: "水のやり過ぎ・乾燥・根の浅さ" },
     { href: "/conifer-teire/", label: "コニファーの剪定・手入れ", desc: "針葉樹に共通する時期と切り方" },
     { href: "/niwaki-hikuku-suru/", label: "庭木を低くする方法", desc: "芯止めと切り下げの限界" },

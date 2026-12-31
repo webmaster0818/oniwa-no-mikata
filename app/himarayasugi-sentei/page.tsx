@@ -106,6 +106,7 @@ const data: KnowArticleData = {
     { q: "ヒマラヤスギにつく害虫はありますか？", a: "熊本市のガイドラインは、マツカレハが発生しやすい樹木としてマツ類とヒマラヤスギを挙げています。発生時期は6〜7月頃です。" },
   ],
   related: [
+    { href: "/mominoki-sentei/", label: "もみの木の剪定", desc: "枯れ枝を取る程度にとどめる理由と、必要な広さ" },
     { href: "/conifer-teire/", label: "コニファーの手入れ", desc: "円錐形の針葉樹の剪定" },
     { href: "/kouyamaki-sentei/", label: "コウヤマキの剪定", desc: "生育が遅い円錐形の常緑高木" },
     { href: "/metasequoia-sentei/", label: "メタセコイアの剪定", desc: "円錐形の自然樹形を生かす" },

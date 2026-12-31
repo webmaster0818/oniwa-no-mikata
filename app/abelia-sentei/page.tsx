@@ -183,6 +183,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/viburnum-tinus-sentei/", label: "ビバーナム・ティヌスの剪定", desc: "常緑のビバーナム。花の直後に3分の1まで" },
     { href: "/kinshibai-sentei/", label: "キンシバイの剪定", desc: "花後の7月に軽く整える" },
     {
       href: "/ikegaki-karikomi/",

@@ -310,6 +310,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/mominoki-sentei/", label: "もみの木の剪定", desc: "枯れ枝を取る程度にとどめる理由と、必要な広さ" },
     {
       href: "/conifer-teire/",
       label: "コニファーの剪定・手入れ",

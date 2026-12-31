@@ -158,6 +158,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/sangomizuki-sodatekata/", label: "サンゴミズキの育て方", desc: "古い幹を毎年数本切って赤い枝を保つ" },
     { href: "/koganemushi-yochu-kujo/", label: "コガネムシの幼虫の駆除", desc: "根を食べる幼虫の取り方と予防" },
     { href: "/hitotsubatago-sodatekata/", label: "ヒトツバタゴ（なんじゃもんじゃ）の育て方", desc: "同じ表に載る花木" },
     {

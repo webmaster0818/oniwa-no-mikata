@@ -187,6 +187,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/viburnum-tinus-sentei/", label: "ビバーナム・ティヌスの剪定", desc: "常緑のビバーナム。花の直後に3分の1まで" },
     {
       href: "/ikegaki-karikomi/",
       label: "生垣の刈り込みの基礎知識",

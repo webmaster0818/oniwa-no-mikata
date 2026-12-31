@@ -106,6 +106,7 @@ const data: KnowArticleData = {
     { q: "剪定しないとどうなりますか？", a: "花は咲きますが、高さが2.4〜4.5mほどになります。枯れた枝は毎年取り除き、大きさは早春に枝を選んで抑えます。" },
   ],
   related: [
+    { href: "/yamaajisai-sentei/", label: "ヤマアジサイの剪定", desc: "花の下1節を切り、古い枝は株元から更新" },
     { href: "/annabelle-sentei/", label: "アナベルの剪定", desc: "冬の終わりに地際まで切れる種類" },
     { href: "/ajisai-sentei-kanri/", label: "アジサイの剪定と管理", desc: "花後の切り方と年間の手入れ" },
     { href: "/kashiwaba-ajisai-sentei/", label: "カシワバアジサイの剪定", desc: "花後に切る種類" },
