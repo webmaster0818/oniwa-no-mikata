@@ -4,7 +4,7 @@ import KnowArticle, { Hl, SITE, type KnowArticleData } from "../components/KnowA
 
 const PATH = "/ruby-rou-kaigaramushi/";
 const A = "text-[#2D7F3E] underline";
-const NILIM = "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0669pdf/ks066916.pdf";
+const NILIM = "https://www.nilim.go.jp/lab/ddg/seika/ks.html";
 const FUKUOKA = "https://www.pref.fukuoka.lg.jp/uploaded/life/805964_62798281_misc.pdf";
 const YAMATO = "https://www.city.yamato.lg.jp/material/files/group/26/000050757.pdf";
 
@@ -72,7 +72,7 @@ const data: KnowArticleData = {
   lead: (
     <>
       <p className="mb-4">
-        枝や幹に赤褐色のロウのような粒が付いていたら、ルビーロウカイガラムシ（ルビーロウムシ）の可能性があります。国土技術政策総合研究所は、成虫を<Hl>直径4〜5mm、中高で赤褐色のロウ状のかいがらに覆われる</Hl>とし、モチノキ、ウメ、ウメモドキ、ゲッケイジュ、ツバキ、モッコク、クチナシなどに付くとしています（出典：<a href={NILIM} className={A} target="_blank" rel="noopener noreferrer">国総研 資料第669号 街路樹に見られる害虫（PDF）</a>、2026年12月15日確認）。
+        枝や幹に赤褐色のロウのような粒が付いていたら、ルビーロウカイガラムシ（ルビーロウムシ）の可能性があります。国土技術政策総合研究所は、成虫を<Hl>直径4〜5mm、中高で赤褐色のロウ状のかいがらに覆われる</Hl>とし、モチノキ、ウメ、ウメモドキ、ゲッケイジュ、ツバキ、モッコク、クチナシなどに付くとしています（出典：<a href={NILIM} className={A} target="_blank" rel="noopener noreferrer">国総研 資料第669号 街路樹に見られる害虫（国総研資料の一覧ページ）</a>、2026年12月15日確認）。
       </p>
       <p>
         主な防除法として、同じ資料は<Hl>少ない発生の場合にはそぎ落とすこと、初期幼虫に農薬取締法に基づき登録された農薬を散布すること</Hl>を挙げています。本記事では、発生の時期と、時期ごとの対処を整理します。

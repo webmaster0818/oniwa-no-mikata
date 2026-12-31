@@ -5,14 +5,16 @@ import KnowArticle, { Hl, SITE, type KnowArticleData } from "../components/KnowA
 const PATH = "/hibiscus-sentei/";
 const A = "text-[#2D7F3E] underline";
 const OTA = "https://www.city.ota.tokyo.jp/seikatsu/sumaimachinami/green/18shokuno_midoridukuri/18c_hanamanual.files/hibiscus.pdf";
+const YAMATO = "https://www.city.yamato.lg.jp/material/files/group/26/000050752.pdf";
+const IOWA = "https://yardandgarden.extension.iastate.edu/how-to/hibiscus-iowa-gardens";
 const OTA_INDEX = "https://www.city.ota.tokyo.jp/seikatsu/sumaimachinami/green/18shokuno_midoridukuri/18c_hanamanual.html";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "ハイビスカスの剪定は室内に取り込むときに3分の1へ切り詰め、5月中旬に整える｜冬越しの手順｜お庭のミカタ",
+    absolute: "ハイビスカスの剪定時期と仕方｜冬越し前の11月に3分の1へ切り詰め、5月中旬に整える｜お庭のミカタ",
   },
   description:
-    "ハイビスカスの剪定時期と冬越しの手順をまとめました。大田区の「地域の花の育て方マニュアル」では、11月上旬までに室内に取り込んで全体を3分の1程度に切り詰め、翌年5月中旬に植替えと剪定をするとしています。開花期に剪定を控える理由もあわせて解説します。",
+    "ハイビスカスの剪定時期と冬越しの手順をまとめました。大田区の「地域の花の育て方マニュアル」では、11月上旬までに室内に取り込んで全体を3分の1程度に切り詰め、翌年5月中旬に植替えと剪定をするとしています。冬越しの温度、開花期に剪定を控える理由、挿し木もあわせて解説します。",
   alternates: { canonical: `${SITE}${PATH}` },
   openGraph: {
     title: "ハイビスカスの剪定と冬越しの手順",
@@ -27,7 +29,7 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "hibiscus-sentei",
   published: "2026-11-19",
-  updatedLabel: "2026年11月19日",
+  updatedLabel: "2026年12月31日",
   h1: "ハイビスカスの剪定は室内に取り込むときに3分の1へ切り詰め、5月中旬に整える｜冬越しの手順",
   breadcrumbLabel: "ハイビスカスの剪定",
   tagChips: ["ハイビスカス", "鉢植え", "冬越し", "剪定時期", "花木"],
@@ -76,6 +78,24 @@ const data: KnowArticleData = {
     {
       title: "暑すぎても花が減る",
       desc: "マニュアルでは、気温が30度以上になると成長が鈍って花が咲かなくなったり、花が小さくなったりするとしています。7〜8月は風通しのよい棚の上などに置くとよいとしています。",
+    },
+  ],
+  extraSections: [
+    {
+      heading: "ハイビスカスの冬越しの温度と置き場所",
+      body: (
+        <>
+          <p className="mb-4">
+            大和市の園芸相談の事例は、<Hl>ハイビスカスが冬を越せる温度を5℃</Hl>とし、それ以下になると葉が落ちて枯れるため、霜が降りる時期には室内の明るい所に置き、土が乾いたら水を与えるよう案内しています。外へ出すのは4月中旬ごろで、曇った日がよいとしています（出典：<a href={YAMATO} className={A} target="_blank" rel="noopener noreferrer">大和市 園芸相談の事例《観葉》（PDF）</a>、2026年12月31日確認）。
+          </p>
+          <p className="mb-4">
+            米国アイオワ州立大学は、<Hl>取り込む前に、コナジラミなどの虫が付いていないかを確かめる</Hl>よう案内しています。室内では、葉を保つために明るい直射光が必要としています。アイオワ州では、気温が4〜15℃ほどに下がり始める9月に取り込むのが普通です（出典：<a href={IOWA} className={A} target="_blank" rel="noopener noreferrer">アイオワ州立大学 Hibiscus for Iowa Gardens〔英語〕</a>、同日確認）。冬の寒さが日本の多くの地域と異なるため、取り込む時期は日本の資料とお住まいの地域の気温に合わせてください。
+          </p>
+          <p>
+            ハイビスカスの仲間には、秋に地上部が枯れて春の遅くにまた芽を出す、寒さに強い種類もあります。アイオワ州立大学は、これをハーディハイビスカス（ローズマロウ）として、鉢で室内に取り込むハイビスカスと分けて説明しています。買ったときのラベルで種類を確かめてください。
+          </p>
+        </>
+      ),
     },
   ],
   stepsHeading: "ハイビスカスの剪定と冬越しの4つの手順",
@@ -144,8 +164,12 @@ const data: KnowArticleData = {
       a: "マニュアルでは、室内の窓際で日光によく当て、水やりは控えめにし、肥料は与えないとしています。",
     },
     {
-      q: "切った枝は使えますか？",
-      a: "マニュアルでは、剪定した枝で挿し木ができるとしています。",
+      q: "冬越しは何度まで大丈夫ですか？",
+      a: "大和市の園芸相談の事例は、ハイビスカスが冬を越せる温度を5℃とし、それ以下になると葉が落ちて枯れるとしています。霜が降りる時期は、室内の明るい所に置きます。",
+    },
+    {
+      q: "切った枝は挿し木に使えますか？",
+      a: "大田区のマニュアルでは、剪定した枝で挿し木ができるとしています。同じマニュアルは、5月中旬に植替えと剪定をするとしています。",
     },
   ],
   related: [

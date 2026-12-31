@@ -38,7 +38,7 @@ const data: KnowArticleData = {
         国土技術政策総合研究所の資料は、イラガ（サクラ・ウメ・カエデなど）の孵化した幼虫は<Hl>葉に小さな穴をあけて食べ、成長すると葉の縁から食べる</Hl>ようになるとし、
         ヒロヘリアオイラガの若い幼虫は集団で葉の面を食べるため被害葉が透けたようになり、成長すると葉の縁から葉全体を食べるとしています。
         ツバキ・サザンカなどにつくチャドクガは、7〜9月に出る幼虫がはじめ<Hl>葉の表皮を残して葉肉だけを食べるため、円形の褐色の跡が残る</Hl>としています
-        （<a href="https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0669pdf/ks066916.pdf" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">国土技術政策総合研究所 資料第669号「街路樹の倒伏対策の手引き」参考資料「街路樹に見られる害虫」</a>・2026年11月28日確認）。
+        （<a href="https://www.nilim.go.jp/lab/ddg/seika/ks.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">国土技術政策総合研究所 資料第669号「街路樹の倒伏対策の手引き」参考資料「街路樹に見られる害虫」</a>・2026年11月28日確認）。
       </p>
       <p className="mb-4">
         同じ資料は、イラガ類の幼虫は刺毛に触れると激痛が走る、チャドクガの幼虫は毒毛をもち人体への被害に注意が必要としています。

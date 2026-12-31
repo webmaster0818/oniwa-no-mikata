@@ -6,14 +6,16 @@ const PATH = "/clover-zasso-taisaku/";
 const A = "text-[#2D7F3E] underline";
 const TOKYO = "https://www.kyoiku.metro.tokyo.lg.jp/documents/d/kyoiku/manual06";
 const SAITAMA5 = "https://www.pref.saitama.lg.jp/documents/4745/shibamanual20206.pdf";
+const IOWA = "https://yardandgarden.extension.iastate.edu/faq/how-do-i-control-white-clover-my-lawn";
+const MAFF = "https://www.maff.go.jp/j/nouyaku/n_tekisei/jutakuti/20130426tuchi.html";
 const SHIZUOKA = "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/016/967/turfmaintenancemanual.pdf";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "クローバー（シロツメクサ）の雑草対策｜ほふく茎の根元から抜き、肥料不足と芝の薄さを見直す｜お庭のミカタ",
+    absolute: "クローバー（シロツメクサ）の雑草対策｜芝生・庭での根の抜き方、熱湯と除草剤の注意点｜お庭のミカタ",
   },
   description:
-    "庭や芝生に広がるクローバー（シロツメクサ）の対策を、東京都教育委員会・埼玉県・静岡県の芝生管理マニュアルをもとに整理しました。ほふく茎の基部の根を残すと再生し、肥料が少ない目印にもなります。",
+    "庭や芝生に広がるクローバー（シロツメクサ）の対策を、東京都教育委員会・埼玉県・静岡県の芝生管理マニュアルをもとに整理しました。ほふく茎の基部の根を残すと再生し、肥料が少ない目印にもなります。熱湯と除草剤を使うときの注意点もまとめています。",
   alternates: { canonical: `${SITE}${PATH}` },
   openGraph: {
     title: "クローバー（シロツメクサ）の雑草対策",
@@ -63,7 +65,7 @@ const table = (
 const data: KnowArticleData = {
   slug: "clover-zasso-taisaku",
   published: "2026-11-25",
-  updatedLabel: "2026年11月25日",
+  updatedLabel: "2026年12月31日",
   h1: "クローバー（シロツメクサ）の雑草対策｜ほふく茎の根元から抜き、肥料不足と芝の薄さを見直す",
   breadcrumbLabel: "クローバーの雑草対策",
   tagChips: ["クローバー", "シロツメクサ", "芝生の雑草", "多年草", "草取り"],
@@ -111,6 +113,21 @@ const data: KnowArticleData = {
     {
       title: "一年中葉があり、春から初夏に花",
       desc: "東京都教育委員会は、生育期間を通年、花期を4月〜7月としています。埼玉県の資料は3〜4月に見られる雑草として挙げています。",
+    },
+  ],
+  extraSections: [
+    {
+      heading: "クローバーに除草剤を使う場合の注意点",
+      body: (
+        <>
+          <p className="mb-4">
+            米国アイオワ州立大学は、芝生のクローバーは、適切な施肥と広葉雑草用の除草剤で抑えられるとしています。2,4-D、MCPP、ジカンバ、トリクロピルのいずれかを含む製品を挙げ、<Hl>春の終わりや夏より、秋（9月中旬〜11月初め）にまくほうが効果が高い</Hl>としています（出典：<a href={IOWA} className={A} target="_blank" rel="noopener noreferrer">アイオワ州立大学 How do I control white clover in my lawn?〔英語〕</a>、2026年12月31日確認）。アイオワ州の気候と芝（ケンタッキーブルーグラス）を前提にした案内のため、日本の芝生にそのまま当てはめず、時期と使える芝の種類は国内の製品ラベルで確かめてください。
+          </p>
+          <p>
+            農林水産省と環境省の通知は、公園など人が訪れる場所の植栽について、雑草を早く見つけて機械除草などで対応するよう最大限努めるとしています。やむを得ず農薬をまく場合は、範囲を最小限にし、風の弱いときに行い、事前に周辺の住民へ知らせるよう求めています（出典：<a href={MAFF} className={A} target="_blank" rel="noopener noreferrer">農林水産省「住宅地等における農薬使用について」</a>、同日確認。当サイトで要約）。庭の芝生でも、抜き取りで減らせる広さなら抜き取りを先に行ってください。
+          </p>
+        </>
+      ),
     },
   ],
   stepsHeading: "クローバーを減らす4つの手順",
@@ -170,12 +187,16 @@ const data: KnowArticleData = {
       a: "静岡県のマニュアルは、クローバーは空気中の窒素を利用して生育できるマメ科の植物で、生えていれば施肥量が少ないとの指標になるとしています。芝生の状態が良くなると自然に少なくなるとしています。",
     },
     {
+      q: "芝生のクローバーに熱湯をかけてもよいですか？",
+      a: "埼玉県のマニュアルは、シロツメクサの対処として熱湯をかけて枯らす方法を挙げています。まわりの芝にかかれば芝も傷むため、芝生の中では株の部分だけにとどめ、広い範囲には使わないでください。やけどにも注意してください。",
+    },
+    {
       q: "クローバーが目立つのはいつごろですか？",
       a: "東京都教育委員会はシロツメクサの生育期間を通年、花期を4月〜7月としています。埼玉県は3〜4月に見られる雑草として挙げています。",
     },
     {
       q: "除草剤は使えますか？",
-      a: "3つのマニュアルは、抜き取りと芝生の管理を中心に書いており、薬剤名は挙げていません。使う場合は、芝生に使えると製品ラベルに書かれたものを、ラベルどおりに使います。",
+      a: "3つのマニュアルは、抜き取りと芝生の管理を中心に書いており、薬剤名は挙げていません。使う場合は、お使いの芝の種類とクローバー（シロツメクサ）の両方がラベルに書かれた製品を、ラベルどおりに使います。",
     },
   ],
   related: [

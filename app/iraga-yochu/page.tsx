@@ -5,7 +5,7 @@ import KnowArticle, { Hl, SITE, type KnowArticleData } from "../components/KnowA
 const PATH = "/iraga-yochu/";
 const A = "text-[#2D7F3E] underline";
 const FUKUOKA = "https://www.pref.fukuoka.lg.jp/uploaded/life/805964_62798281_misc.pdf";
-const NILIM = "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0669pdf/ks066916.pdf";
+const NILIM = "https://www.nilim.go.jp/lab/ddg/seika/ks.html";
 const KUMAMOTO = "https://www.city.kumamoto.jp/kiji00350660/5_50660_362740_up_KSOTQ8RX.pdf";
 const TOKYO = "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/150_200_000_ueki_r8-pdf";
 const YAMATO = "https://www.city.yamato.lg.jp/material/files/group/26/000050757.pdf";
@@ -91,7 +91,7 @@ const data: KnowArticleData = {
       <p>イラガとヒロヘリアオイラガの違いは、次のとおりです。</p>
       {table}
       <p className="mt-4">
-        ヒロヘリアオイラガは外来種で、国土技術政策総合研究所は西日本での被害が多く、関東まで広がりつつあるとしています（出典：<a href={NILIM} className={A} target="_blank" rel="noopener noreferrer">国総研 資料第669号 街路樹に見られる害虫（PDF）</a>、2026年12月13日確認）。1本の木の<Hl>狭い範囲に何匹も固まっている場合はヒロヘリアオイラガの若い幼虫</Hl>の可能性があり、散らばる前に枝ごと切り取ると作業が少なく済みます。
+        ヒロヘリアオイラガは外来種で、国土技術政策総合研究所は西日本での被害が多く、関東まで広がりつつあるとしています（出典：<a href={NILIM} className={A} target="_blank" rel="noopener noreferrer">国総研 資料第669号 街路樹に見られる害虫（国総研資料の一覧ページ）</a>、2026年12月13日確認）。1本の木の<Hl>狭い範囲に何匹も固まっている場合はヒロヘリアオイラガの若い幼虫</Hl>の可能性があり、散らばる前に枝ごと切り取ると作業が少なく済みます。
       </p>
     </>
   ),

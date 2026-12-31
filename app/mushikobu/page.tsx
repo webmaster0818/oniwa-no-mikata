@@ -5,8 +5,8 @@ import KnowArticle, { Hl, SITE, type KnowArticleData } from "../components/KnowA
 const PATH = "/mushikobu/";
 const A = "text-[#2D7F3E] underline";
 const NAGANO = "https://www.pref.nagano.lg.jp/ringyosogo/joho/minigijutsu/documents/mini25.pdf";
-const NILIM566 = "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0566pdf/ks056608.pdf";
-const NILIM669 = "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0669pdf/ks066916.pdf";
+const NILIM566 = "https://www.nilim.go.jp/lab/ddg/seika/ks.html";
+const NILIM669 = "https://www.nilim.go.jp/lab/ddg/seika/ks.html";
 
 export const metadata: Metadata = {
   title: {
@@ -76,7 +76,7 @@ const data: KnowArticleData = {
         葉や枝に、つぶつぶ・袋のようなこぶができている場合は、虫こぶ（虫えい）の可能性があります。長野県林業総合センターは、虫えいを<Hl>昆虫（タマバエ、タマバチ、アブラムシなど）やダニ類が植物に寄生することで、葉、茎、芽、花、実などが異常に肥大、または縮小しコブ状、袋状などになったもの</Hl>と説明しています（出典：<a href={NAGANO} className={A} target="_blank" rel="noopener noreferrer">長野県林業総合センター ミニ技術情報 No.25 ケヤキハフクロフシ（PDF）</a>、2026年12月14日確認）。
       </p>
       <p>
-        国土技術政策総合研究所は、虫えい形成害虫を、寄生した周辺の細胞が異常に増殖や肥大して奇形となることで<Hl>美観を損ねる</Hl>害虫に分類しています（出典：<a href={NILIM566} className={A} target="_blank" rel="noopener noreferrer">国総研 資料第566号 樹木が受ける障害（PDF）</a>、同日確認）。本記事では、庭木で見られる例と対処を整理します。
+        国土技術政策総合研究所は、虫えい形成害虫を、寄生した周辺の細胞が異常に増殖や肥大して奇形となることで<Hl>美観を損ねる</Hl>害虫に分類しています（出典：<a href={NILIM566} className={A} target="_blank" rel="noopener noreferrer">国総研 資料第566号 樹木が受ける障害（国総研資料の一覧ページ）</a>、同日確認）。本記事では、庭木で見られる例と対処を整理します。
       </p>
     </>
   ),
@@ -153,7 +153,7 @@ const data: KnowArticleData = {
   proHeading: "業者に頼む目安",
   proParas: [
     <p key="1">
-      木全体にこぶが広がっている場合、高い枝に多い場合、枝先が枯れ始めている場合は、庭木の消毒や剪定を行う業者に相談してください。クリの新芽の虫こぶのように枝を枯らす例もあるため、「木の種類」「こぶの場所と形」を先に伝えると、作業方法を確認しやすくなります。クスノキ・カシ類の例は<a href={NILIM669} className={A} target="_blank" rel="noopener noreferrer">国総研 資料第669号 街路樹に見られる害虫（PDF）</a>によります（2026年12月14日確認）。
+      木全体にこぶが広がっている場合、高い枝に多い場合、枝先が枯れ始めている場合は、庭木の消毒や剪定を行う業者に相談してください。クリの新芽の虫こぶのように枝を枯らす例もあるため、「木の種類」「こぶの場所と形」を先に伝えると、作業方法を確認しやすくなります。クスノキ・カシ類の例は<a href={NILIM669} className={A} target="_blank" rel="noopener noreferrer">国総研 資料第669号 街路樹に見られる害虫（国総研資料の一覧ページ）</a>によります（2026年12月14日確認）。
     </p>,
     <p key="2">
       葉の色や形の異常は<Link href="/niwaki-ha-henshoku/" className={A}>庭木の葉が黄色・茶色になる</Link>と<Link href="/niwaki-ha-makuru/" className={A}>庭木の葉が丸まる・縮れる</Link>に、幹に付くものは<Link href="/niwaki-miki-fuchakubutsu/" className={A}>幹や枝の付着物</Link>にまとめています。

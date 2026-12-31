@@ -6,7 +6,7 @@ const PATH = "/chadokuga-kujo/";
 const A = "text-[#2D7F3E] underline";
 const YOKOHAMA = "https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/kenko-iryo/eiken/kankyoeisei/gaichu/niwaki.html";
 const FUKUOKA = "https://www.pref.fukuoka.lg.jp/uploaded/life/805964_62798281_misc.pdf";
-const NILIM = "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0669pdf/ks066916.pdf";
+const NILIM = "https://www.nilim.go.jp/lab/ddg/seika/ks.html";
 const KUMAMOTO = "https://www.city.kumamoto.jp/kiji00350660/5_50660_362740_up_KSOTQ8RX.pdf";
 const SETAGAYA = "https://www.city.setagaya.lg.jp/documents/4728/29589_5.pdf";
 const YAMATO = "https://www.city.yamato.lg.jp/material/files/group/26/000050757.pdf";
@@ -168,7 +168,7 @@ const data: KnowArticleData = {
       世田谷区は、幼虫が木全体に分散すると個人での駆除は難しくなるとしています（出典：<a href={SETAGAYA} className={A} target="_blank" rel="noopener noreferrer">世田谷区 植栽ガイドブック「3 維持・管理」（PDF）</a>、2026年12月13日確認）。木全体に広がっている場合、2mを超える高さに付いている場合、生垣の長い区間に出ている場合は、業者への相談が目安です。見積もりでは、切り取りと薬剤散布のどちらで行うか、落ちた幼虫の回収まで含むかを確認してください。
     </p>,
     <p key="2">
-      時期と生態の出典は<a href={NILIM} className={A} target="_blank" rel="noopener noreferrer">国総研 資料第669号 街路樹に見られる害虫（PDF）</a>、<a href={FUKUOKA} className={A} target="_blank" rel="noopener noreferrer">福岡県 花き花木の病害虫・雑草の発生生態と防除（PDF）</a>、<a href={KUMAMOTO} className={A} target="_blank" rel="noopener noreferrer">熊本市 公共施設樹木の維持管理ガイドライン（PDF）</a>、<a href={YAMATO} className={A} target="_blank" rel="noopener noreferrer">大和市 園芸相談の事例《庭木》（PDF）</a>です（いずれも同日確認）。
+      時期と生態の出典は<a href={NILIM} className={A} target="_blank" rel="noopener noreferrer">国総研 資料第669号 街路樹に見られる害虫（国総研資料の一覧ページ）</a>、<a href={FUKUOKA} className={A} target="_blank" rel="noopener noreferrer">福岡県 花き花木の病害虫・雑草の発生生態と防除（PDF）</a>、<a href={KUMAMOTO} className={A} target="_blank" rel="noopener noreferrer">熊本市 公共施設樹木の維持管理ガイドライン（PDF）</a>、<a href={YAMATO} className={A} target="_blank" rel="noopener noreferrer">大和市 園芸相談の事例《庭木》（PDF）</a>です（いずれも同日確認）。
     </p>,
     <p key="3">
       世田谷区は、枝を剪定しておくと駆除しやすく、発生の予防にもなるとしています。剪定の時期は<Link href="/tsubaki-sazanka-teire/" className={A}>ツバキ・サザンカの手入れ</Link>、触れてしまったときの対応は<Link href="/kemushi-chui/" className={A}>毛虫に触れたときの注意と予防</Link>で確認できます。

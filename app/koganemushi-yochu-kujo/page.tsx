@@ -5,7 +5,7 @@ import KnowArticle, { Hl, SITE, type KnowArticleData } from "../components/KnowA
 const PATH = "/koganemushi-yochu-kujo/";
 const A = "text-[#2D7F3E] underline";
 const FUKUOKA = "https://www.pref.fukuoka.lg.jp/uploaded/life/805964_62798281_misc.pdf";
-const NILIM = "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0669pdf/ks066916.pdf";
+const NILIM = "https://www.nilim.go.jp/lab/ddg/seika/ks.html";
 const TOKYO = "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/150_200_000_ueki_r8-pdf";
 const KUMAMOTO = "https://www.city.kumamoto.jp/kiji00350660/5_50660_362740_up_KSOTQ8RX.pdf";
 
@@ -96,7 +96,7 @@ const data: KnowArticleData = {
         2026年12月14日に、福岡県「【花き花木】病害虫・雑草の発生生態と防除」（PDF）の共通害虫「コガネムシ類」の項と、国土技術政策総合研究所 資料第669号の参考資料「街路樹に見られる害虫」（PDF）のドウガネブイブイの項を開き、時期の順に当サイトで並べました。種類や地域によって時期は前後します。
       </p>
       <p className="mt-4">
-        国土技術政策総合研究所は、ドウガネブイブイの幼虫は<Hl>成熟すると体長40mm程度で体は乳白色</Hl>、堆肥などの腐熟した有機物を食べるが植物の根なども食害するとしています（出典：<a href={NILIM} className={A} target="_blank" rel="noopener noreferrer">国総研 資料第669号 街路樹に見られる害虫（PDF）</a>、2026年12月14日確認）。
+        国土技術政策総合研究所は、ドウガネブイブイの幼虫は<Hl>成熟すると体長40mm程度で体は乳白色</Hl>、堆肥などの腐熟した有機物を食べるが植物の根なども食害するとしています（出典：<a href={NILIM} className={A} target="_blank" rel="noopener noreferrer">国総研 資料第669号 街路樹に見られる害虫（国総研資料の一覧ページ）</a>、2026年12月14日確認）。
       </p>
     </>
   ),

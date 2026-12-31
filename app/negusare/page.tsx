@@ -6,9 +6,9 @@ const PATH = "/negusare/";
 const A = "text-[#2D7F3E] underline";
 const KUSA = "https://www.city.yamato.lg.jp/material/files/group/26/000050753.pdf";
 const KANYO = "https://www.city.yamato.lg.jp/material/files/group/26/000050752.pdf";
-const JIREI = "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0566pdf/ks056607.pdf";
-const KOHO = "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0566pdf/ks056605.pdf";
-const SHOGAI = "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0566pdf/ks056608.pdf";
+const JIREI = "https://www.nilim.go.jp/lab/ddg/seika/ks.html";
+const KOHO = "https://www.nilim.go.jp/lab/ddg/seika/ks.html";
+const SHOGAI = "https://www.nilim.go.jp/lab/ddg/seika/ks.html";
 const FUKU = "https://www.pref.fukuoka.lg.jp/uploaded/life/805964_62798281_misc.pdf";
 
 export const metadata: Metadata = {
@@ -150,19 +150,19 @@ const data: KnowArticleData = {
   proHeading: "庭木の根腐れと、業者に相談する目安",
   proParas: [
     <p key="1">
-      地面に植えた木は、掘り上げて根を洗うことが難しいため、水を抜く方法を考えます。国土技術政策総合研究所の資料は、土の表面の水を溝で流す方法、地中に管を埋めて余分な水を流す方法、水を通さない層に縦穴を開けて下へ抜く方法の3つを示しています（出典：<a href={KOHO} className={A} target="_blank" rel="noopener noreferrer">国総研資料 第566号 保全対策の方法（PDF）</a>、2026年12月16日確認）。庭の水たまりの原因の調べ方は<Link href="/niwa-mizuhake/" className={A}>庭の水はけ改善</Link>で説明しています。
+      地面に植えた木は、掘り上げて根を洗うことが難しいため、水を抜く方法を考えます。国土技術政策総合研究所の資料は、土の表面の水を溝で流す方法、地中に管を埋めて余分な水を流す方法、水を通さない層に縦穴を開けて下へ抜く方法の3つを示しています（出典：<a href={KOHO} className={A} target="_blank" rel="noopener noreferrer">国総研資料 第566号 保全対策の方法（国総研資料の一覧ページ）</a>、2026年12月16日確認）。庭の水たまりの原因の調べ方は<Link href="/niwa-mizuhake/" className={A}>庭の水はけ改善</Link>で説明しています。
     </p>,
     <p key="2">
-      葉が小さくなる、枝先から枯れる、根元にコケが増えるといった変化が木全体に及ぶ場合は、根の範囲を掘って確かめる必要があります。サワラの事例でも、根腐れに加えて根元の空洞の腐朽が進んでいました（出典：<a href={JIREI} className={A} target="_blank" rel="noopener noreferrer">国総研資料 第566号 保全対策事例（PDF）</a>、2026年12月16日確認）。大きな木は倒れるおそれもあるため、自分で掘らずに業者へ相談してください。
+      葉が小さくなる、枝先から枯れる、根元にコケが増えるといった変化が木全体に及ぶ場合は、根の範囲を掘って確かめる必要があります。サワラの事例でも、根腐れに加えて根元の空洞の腐朽が進んでいました（出典：<a href={JIREI} className={A} target="_blank" rel="noopener noreferrer">国総研資料 第566号 保全対策事例（国総研資料の一覧ページ）</a>、2026年12月16日確認）。大きな木は倒れるおそれもあるため、自分で掘らずに業者へ相談してください。
     </p>,
     <div key="s" className="text-sm">
       <p className="font-bold mb-1">出典一覧（いずれも2026年12月16日確認）</p>
       <ul className="list-disc pl-5 space-y-1">
         <li><a href={KUSA} className={A} target="_blank" rel="noopener noreferrer">大和市 園芸相談の事例《草花》（PDF）</a></li>
         <li><a href={KANYO} className={A} target="_blank" rel="noopener noreferrer">大和市 園芸相談の事例《観葉》（PDF）</a></li>
-        <li><a href={KOHO} className={A} target="_blank" rel="noopener noreferrer">国土技術政策総合研究所 国総研資料 第566号 保全対策の方法（PDF）</a></li>
-        <li><a href={JIREI} className={A} target="_blank" rel="noopener noreferrer">同 保全対策事例（PDF）</a></li>
-        <li><a href={SHOGAI} className={A} target="_blank" rel="noopener noreferrer">同「樹木が受ける障害」（PDF）</a></li>
+        <li><a href={KOHO} className={A} target="_blank" rel="noopener noreferrer">国土技術政策総合研究所 国総研資料 第566号 保全対策の方法（国総研資料の一覧ページ）</a></li>
+        <li><a href={JIREI} className={A} target="_blank" rel="noopener noreferrer">同 保全対策事例（国総研資料の一覧ページ）</a></li>
+        <li><a href={SHOGAI} className={A} target="_blank" rel="noopener noreferrer">同「樹木が受ける障害」（国総研資料の一覧ページ）</a></li>
         <li><a href={FUKU} className={A} target="_blank" rel="noopener noreferrer">福岡県 花き花木の病害虫・雑草の発生生態と防除（PDF）</a></li>
       </ul>
     </div>,

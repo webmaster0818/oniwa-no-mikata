@@ -6,7 +6,7 @@ const PATH = "/tamaryu-uekata/";
 const A = "text-[#2D7F3E] underline";
 const SETA = "https://www.city.setagaya.lg.jp/documents/4728/29589_7.pdf";
 const LEGEND = "https://www.city.setagaya.lg.jp/documents/4728/29589_6.pdf";
-const JIREI = "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0566pdf/ks056607.pdf";
+const JIREI = "https://www.nilim.go.jp/lab/ddg/seika/ks.html";
 
 export const metadata: Metadata = {
   title: {
@@ -164,14 +164,14 @@ const data: KnowArticleData = {
       手入れの時期は5〜6月です。傷んだ葉を整理し、株の間に生えた雑草を抜きます。表の記号の意味は、同じ冊子の凡例で確認できます（出典：<a href={LEGEND} className={A} target="_blank" rel="noopener noreferrer">世田谷区 掲載樹種特性表の見方（PDF）</a>、2026年12月16日確認）。踏まれる場所や日当たりから植物を選び直したい場合は、<Link href="/groundcover-erabikata/" className={A}>グランドカバーの選び方</Link>をご覧ください。
     </p>,
     <p key="2">
-      庭木の根元を舗装で覆っている場合は、舗装を外して下草に替える方法もあります。国土技術政策総合研究所の事例集には、根元のアスファルトを撤去して土を入れ替え、石畳とタマリュウにしたヒノキで、樹勢の回復が確認された例があります（出典：<a href={JIREI} className={A} target="_blank" rel="noopener noreferrer">国総研資料 第566号 保全対策事例（PDF）</a>、2026年12月16日確認）。舗装の撤去や土の入れ替えを伴う場合は、業者に相談してください。
+      庭木の根元を舗装で覆っている場合は、舗装を外して下草に替える方法もあります。国土技術政策総合研究所の事例集には、根元のアスファルトを撤去して土を入れ替え、石畳とタマリュウにしたヒノキで、樹勢の回復が確認された例があります（出典：<a href={JIREI} className={A} target="_blank" rel="noopener noreferrer">国総研資料 第566号 保全対策事例（国総研資料の一覧ページ）</a>、2026年12月16日確認）。舗装の撤去や土の入れ替えを伴う場合は、業者に相談してください。
     </p>,
     <div key="s" className="text-sm">
       <p className="font-bold mb-1">出典一覧（いずれも2026年12月16日確認）</p>
       <ul className="list-disc pl-5 space-y-1">
         <li><a href={SETA} className={A} target="_blank" rel="noopener noreferrer">世田谷区 地被類の特性表（PDF）</a></li>
         <li><a href={LEGEND} className={A} target="_blank" rel="noopener noreferrer">世田谷区 掲載樹種特性表の見方（PDF）</a></li>
-        <li><a href={JIREI} className={A} target="_blank" rel="noopener noreferrer">国土技術政策総合研究所 国総研資料 第566号 保全対策事例（PDF）</a></li>
+        <li><a href={JIREI} className={A} target="_blank" rel="noopener noreferrer">国土技術政策総合研究所 国総研資料 第566号 保全対策事例（国総研資料の一覧ページ）</a></li>
       </ul>
     </div>,
   ],

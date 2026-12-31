@@ -96,7 +96,7 @@ const data: KnowArticleData = {
   basicsHeading: "葉が白くなる原因の基礎知識（5つの項目）",
   basicsIntro: (
     <p>
-      国土技術政策総合研究所（国総研）の<a href={KOKUSOKEN} className={A} target="_blank" rel="noopener noreferrer">「景観重要樹木の保全対策の手引き」（資料第566号）</a>、<a href={YAMATO} className={A} target="_blank" rel="noopener noreferrer">大和市 園芸相談の事例《庭木》（PDF）</a>、新潟県都市緑花センターの植物Q&amp;A（<a href={NIIGATA_HANAMIZUKI} className={A} target="_blank" rel="noopener noreferrer">ハナミズキ</a>・<a href={NIIGATA_SARUSUBERI} className={A} target="_blank" rel="noopener noreferrer">サルスベリ</a>）、米国の<a href={IOWA_MILDEW} className={A} target="_blank" rel="noopener noreferrer">アイオワ州立大学</a>と<a href={CLEMSON_MITE} className={A} target="_blank" rel="noopener noreferrer">クレムソン大学</a>の資料をもとに整理しました（いずれも2026年12月31日確認）。
+      国土技術政策総合研究所（国総研）の<a href={KOKUSOKEN} className={A} target="_blank" rel="noopener noreferrer">「巨樹・老樹の保全対策事例集」（資料第566号）</a>、<a href={YAMATO} className={A} target="_blank" rel="noopener noreferrer">大和市 園芸相談の事例《庭木》（PDF）</a>、新潟県都市緑花センターの植物Q&amp;A（<a href={NIIGATA_HANAMIZUKI} className={A} target="_blank" rel="noopener noreferrer">ハナミズキ</a>・<a href={NIIGATA_SARUSUBERI} className={A} target="_blank" rel="noopener noreferrer">サルスベリ</a>）、米国の<a href={IOWA_MILDEW} className={A} target="_blank" rel="noopener noreferrer">アイオワ州立大学</a>と<a href={CLEMSON_MITE} className={A} target="_blank" rel="noopener noreferrer">クレムソン大学</a>の資料をもとに整理しました（いずれも2026年12月31日確認）。
     </p>
   ),
   basicsLabel: "基本",

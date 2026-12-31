@@ -5,7 +5,7 @@ import KnowArticle, { Hl, SITE, type KnowArticleData } from "../components/KnowA
 const PATH = "/churenji-habachi/";
 const A = "text-[#2D7F3E] underline";
 const FUKUOKA = "https://www.pref.fukuoka.lg.jp/uploaded/life/805964_62798281_misc.pdf";
-const NILIM = "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0669pdf/ks066916.pdf";
+const NILIM = "https://www.nilim.go.jp/lab/ddg/seika/ks.html";
 const TOKYO = "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/150_200_000_ueki_r8-pdf";
 
 export const metadata: Metadata = {
@@ -89,7 +89,7 @@ const data: KnowArticleData = {
       <p>資料に載っている3種の違いは、次のとおりです。</p>
       {table}
       <p className="mt-4">
-        3種とも<Hl>幼虫は若いうちに群れ、成長とともに分散し、冬は土の中で越す</Hl>点が共通しています。国土技術政策総合研究所は、ニレチュウレンジについて大量発生で食害が激しくなると樹勢が低下するとしています（出典：<a href={NILIM} className={A} target="_blank" rel="noopener noreferrer">国総研 資料第669号 街路樹に見られる害虫（PDF）</a>、2026年12月14日確認）。
+        3種とも<Hl>幼虫は若いうちに群れ、成長とともに分散し、冬は土の中で越す</Hl>点が共通しています。国土技術政策総合研究所は、ニレチュウレンジについて大量発生で食害が激しくなると樹勢が低下するとしています（出典：<a href={NILIM} className={A} target="_blank" rel="noopener noreferrer">国総研 資料第669号 街路樹に見られる害虫（国総研資料の一覧ページ）</a>、2026年12月14日確認）。
       </p>
     </>
   ),

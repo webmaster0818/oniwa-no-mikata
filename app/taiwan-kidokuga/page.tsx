@@ -7,6 +7,7 @@ const A = "text-[#2D7F3E] underline";
 const EIKEN = "https://www.pref.okinawa.jp/kurashikankyo/petgaiju/1018721/1005045.html";
 const EIKEN_NEWS = "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/006/578/28page2.pdf";
 const DEIGO = "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/004/677/deigomanual.pdf";
+const MAFF = "https://www.maff.go.jp/j/nouyaku/n_tekisei/jutakuti/20130426tuchi.html";
 const YAEYAMA = "https://www.pref.okinawa.jp/shigoto/shinkooroshi/1011448/1024245/1011460/1022285/1011462.html";
 
 export const metadata: Metadata = {
@@ -63,7 +64,7 @@ const table = (
 const data: KnowArticleData = {
   slug: "taiwan-kidokuga",
   published: "2026-12-15",
-  updatedLabel: "2026年12月15日",
+  updatedLabel: "2026年12月31日",
   h1: "タイワンキドクガの毛虫に注意｜毒針毛は卵・繭・成虫にもあり、沖縄県では4〜6月に被害報告が多い",
   breadcrumbLabel: "タイワンキドクガ",
   tagChips: ["タイワンキドクガ", "毛虫", "毒針毛", "沖縄", "デイゴ"],
@@ -105,6 +106,25 @@ const data: KnowArticleData = {
     {
       title: "冬にも見られることがある",
       desc: "防除マニュアルは、被害報告は4〜6月に多いものの、冬（12月〜3月）でも個体数は少ないものの発生を確認しているとしています。",
+    },
+  ],
+  extraSections: [
+    {
+      heading: "タイワンキドクガに農薬を使うときの注意",
+      body: (
+        <>
+          <p className="mb-4">
+            農林水産省と環境省は、住宅地などでの農薬の使い方についての通知で、公園や街路樹など人が訪れる場所の植栽について、<Hl>まず被害を受けた部分の剪定や捕殺で対応するよう最大限努める</Hl>としています（出典：<a href={MAFF} className={A} target="_blank" rel="noopener noreferrer">農林水産省「住宅地等における農薬使用について」</a>、2026年12月31日確認。当サイトで要約）。庭木でも、毛虫が付いた枝を袋に入れて切り取れる範囲であれば、切り取りを先に考えてください。
+          </p>
+          <p className="mb-3">やむを得ず薬剤をまく場合について、通知は次の点を挙げています。</p>
+          <ul className="list-disc pl-5 space-y-1">
+            <li>その植物に使えると登録された農薬を、ラベルに書かれた回数・量・濃度と注意事項を守って使う</li>
+            <li>まく範囲は最小限にし、虫の発生前に予防としてまくために数種類を混ぜることはしない</li>
+            <li>無風か風の弱いときに行い、風向きとノズルの向きに注意する</li>
+            <li>事前に、目的・日時・農薬の種類・連絡先を周辺の住民に知らせる。近くに学校や通学路がある場合は、子どもが浴びないよう時間帯に配慮する</li>
+          </ul>
+        </>
+      ),
     },
   ],
   stepsHeading: "庭木で見つけたときの取り除き方",
@@ -151,12 +171,13 @@ const data: KnowArticleData = {
       症状が軽ければ市販の抗ヒスタミン軟膏を塗り、かゆみや紅斑がひどければ皮膚科で診てもらうよう衛生環境研究所は案内しています。本州などで多いチャドクガは<Link href="/chadokuga-kujo/" className={A}>チャドクガの駆除</Link>に、毛虫全般の注意は<Link href="/kemushi-chui/" className={A}>毛虫に触れたときの注意と予防</Link>にまとめています。
     </p>,
     <div key="3" className="text-sm">
-      <p className="font-bold mb-1">出典一覧（いずれも2026年12月15日確認）</p>
+      <p className="font-bold mb-1">出典一覧（農林水産省は2026年12月31日、ほかは2026年12月15日確認）</p>
       <ul className="list-disc pl-5 space-y-1">
         <li><a href={EIKEN} className={A} target="_blank" rel="noopener noreferrer">沖縄県衛生環境研究所 タイワンキドクガに注意!!</a></li>
         <li><a href={EIKEN_NEWS} className={A} target="_blank" rel="noopener noreferrer">沖縄県衛生環境研究所 衛環研ニュース第28号 タイワンキドクガによる皮ふ炎（PDF）</a></li>
         <li><a href={DEIGO} className={A} target="_blank" rel="noopener noreferrer">沖縄県 デイゴおよびホウオウボクの主要病害虫診断防除マニュアル（PDF）</a></li>
         <li><a href={YAEYAMA} className={A} target="_blank" rel="noopener noreferrer">沖縄県 デイゴにおけるベニモンノメイガ、タイワンキドクガの食害</a></li>
+        <li><a href={MAFF} className={A} target="_blank" rel="noopener noreferrer">農林水産省 住宅地等における農薬使用について</a></li>
       </ul>
     </div>,
   ],
@@ -171,6 +192,10 @@ const data: KnowArticleData = {
     {
       q: "タイワンキドクガが多い時期はいつですか？",
       a: "沖縄県の防除マニュアルは、沖縄県内では4〜6月に被害報告が多いとし、冬（12月〜3月）でも少数の発生を確認しているとしています。",
+    },
+    {
+      q: "タイワンキドクガに農薬は使えますか？",
+      a: "沖縄県の防除マニュアルは、樹木類のケムシ類に適用のある農薬が使えるとし、防除時期は3〜4月と思われるとしています。使う前に、ラベルで対象の樹木と使い方を確かめてください。住宅地では、事前に近隣へ知らせ、風の弱いときに最小限の範囲にまきます。",
     },
     {
       q: "触れてしまったらどうすればよいですか？",

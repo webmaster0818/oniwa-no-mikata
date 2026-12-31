@@ -4,7 +4,7 @@ import KnowArticle, { Hl, SITE, type KnowArticleData } from "../components/KnowA
 
 const PATH = "/monkuro-shachihoko/";
 const A = "text-[#2D7F3E] underline";
-const NILIM = "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0669pdf/ks066916.pdf";
+const NILIM = "https://www.nilim.go.jp/lab/ddg/seika/ks.html";
 const KUMAMOTO = "https://www.city.kumamoto.jp/kiji00350660/5_50660_362740_up_KSOTQ8RX.pdf";
 const FUKUOKA = "https://www.pref.fukuoka.lg.jp/uploaded/life/805964_62798281_misc.pdf";
 
@@ -87,7 +87,7 @@ const data: KnowArticleData = {
       <p>サクラの葉を食べる主な毛虫の違いは、次のとおりです。</p>
       {table}
       <p className="mt-4">
-        国土技術政策総合研究所は、モンクロシャチホコは<Hl>サクラにときどき異常発生し、葉を食い尽くすことがある</Hl>としています（出典：<a href={NILIM} className={A} target="_blank" rel="noopener noreferrer">国総研 資料第669号 街路樹に見られる害虫（PDF）</a>、2026年12月14日確認）。8〜9月は、サクラやウメの枝先の葉裏をこまめに確かめてください。
+        国土技術政策総合研究所は、モンクロシャチホコは<Hl>サクラにときどき異常発生し、葉を食い尽くすことがある</Hl>としています（出典：<a href={NILIM} className={A} target="_blank" rel="noopener noreferrer">国総研 資料第669号 街路樹に見られる害虫（国総研資料の一覧ページ）</a>、2026年12月14日確認）。8〜9月は、サクラやウメの枝先の葉裏をこまめに確かめてください。
       </p>
     </>
   ),

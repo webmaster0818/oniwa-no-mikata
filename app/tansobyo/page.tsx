@@ -5,7 +5,7 @@ import KnowArticle, { Hl, SITE, type KnowArticleData } from "../components/KnowA
 const PATH = "/tansobyo/";
 const A = "text-[#2D7F3E] underline";
 const FUKU = "https://www.pref.fukuoka.lg.jp/uploaded/life/805964_62798281_misc.pdf";
-const NILIM = "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0566pdf/ks056608.pdf";
+const NILIM = "https://www.nilim.go.jp/lab/ddg/seika/ks.html";
 const TOKU = "https://www.pref.tokushima.lg.jp/file/attachment/436108.pdf";
 const ISHI = "https://www.pref.ishikawa.lg.jp/noken/noushi/sindanzirei/kensakuitiran/kakitanso_eda.html";
 const TOKYO = "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/150_200_000_ueki_r8-pdf";
@@ -73,7 +73,7 @@ const data: KnowArticleData = {
         炭疽病（たんそびょう）は、コレトトリカム属などのカビが原因で起こる植物の病気です。福岡県の資料は、<Hl>はじめ黒褐色の小さな斑点が生じ、やがてつながって大きくなる</Hl>と説明しています。斑点の内側が淡い褐色や灰白色になり、葉に穴が開くこともあります（出典：<a href={FUKU} className={A} target="_blank" rel="noopener noreferrer">福岡県 花き花木の病害虫・雑草の発生生態と防除（PDF）</a>、2026年12月16日確認）。
       </p>
       <p>
-        対処の中心は、菌が残る葉と枝を減らすことです。国土技術政策総合研究所の資料は、病気の葉や枝の上で冬を越した菌が翌春に胞子を作り、風・雨滴・昆虫で移るとし、<Hl>冬の間に病葉や病枝を切り取って処分する</Hl>方法を挙げています（出典：<a href={NILIM} className={A} target="_blank" rel="noopener noreferrer">国総研資料 第566号「樹木が受ける障害」（PDF）</a>、2026年12月16日確認）。
+        対処の中心は、菌が残る葉と枝を減らすことです。国土技術政策総合研究所の資料は、病気の葉や枝の上で冬を越した菌が翌春に胞子を作り、風・雨滴・昆虫で移るとし、<Hl>冬の間に病葉や病枝を切り取って処分する</Hl>方法を挙げています（出典：<a href={NILIM} className={A} target="_blank" rel="noopener noreferrer">国総研資料 第566号「樹木が受ける障害」（国総研資料の一覧ページ）</a>、2026年12月16日確認）。
       </p>
     </>
   ),
@@ -160,7 +160,7 @@ const data: KnowArticleData = {
       <p className="font-bold mb-1">出典一覧（いずれも2026年12月16日確認）</p>
       <ul className="list-disc pl-5 space-y-1">
         <li><a href={FUKU} className={A} target="_blank" rel="noopener noreferrer">福岡県 花き花木の病害虫・雑草の発生生態と防除（PDF）</a></li>
-        <li><a href={NILIM} className={A} target="_blank" rel="noopener noreferrer">国土技術政策総合研究所 国総研資料 第566号「樹木が受ける障害」（PDF）</a></li>
+        <li><a href={NILIM} className={A} target="_blank" rel="noopener noreferrer">国土技術政策総合研究所 国総研資料 第566号「樹木が受ける障害」（国総研資料の一覧ページ）</a></li>
         <li><a href={TOKU} className={A} target="_blank" rel="noopener noreferrer">徳島県 緑化木の病害虫の資料（PDF）</a></li>
         <li><a href={ISHI} className={A} target="_blank" rel="noopener noreferrer">石川県 病害虫診断事例集 カキ炭疽病（枝の症状）</a></li>
         <li><a href={TOKYO} className={A} target="_blank" rel="noopener noreferrer">東京都 樹種別の病害虫と主な登録農薬（PDF）</a></li>

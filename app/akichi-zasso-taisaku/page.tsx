@@ -5,6 +5,9 @@ import KnowArticle, { Hl, SITE, type KnowArticleData } from "../components/KnowA
 const PATH = "/akichi-zasso-taisaku/";
 const A = "text-[#2D7F3E] underline";
 const KANAZAWA = "https://www4.city.kanazawa.lg.jp/material/files/group/67/akiti.pdf";
+const FDMA = "https://www.fdma.go.jp/singi_kento/kento/items/post-186/02/shiryou2.pdf";
+const TOCHI = "https://laws.e-gov.go.jp/law/401AC0000000084";
+const AKIYA = "https://laws.e-gov.go.jp/law/426AC1000000127";
 const SAKAI = "https://www.city.sakai.lg.jp/kurashi/gomi/gomi_recy/torikumi/akichikannri.html";
 const OTA = "https://www.city.ota.tokyo.jp/seikatsu/sumaimachinami/kankyou/kogai_hunso/akichinozasso.html";
 const ICHINOMIYA = "https://www.city.ichinomiya.aichi.jp/_res/projects/default_project/_page_/001/039/374/jourei.pdf";
@@ -12,10 +15,10 @@ const IZUMISANO = "https://www.city.izumisano.lg.jp/material/files/group/3/akich
 
 export const metadata: Metadata = {
   title: {
-    absolute: "空き地の雑草対策｜管理は所有者の責任、除草は年2回以上が目安。放置すると市の指導・勧告の対象に｜お庭のミカタ",
+    absolute: "空き地・空き家の雑草対策｜除草は年2回以上が目安。放置すると市の指導・勧告の対象に｜お庭のミカタ",
   },
   description:
-    "空き地の雑草は所有者等が管理するものとされ、金沢市・堺市は年2回以上の除草を求めています。大田区・一宮市・泉佐野市の条例や案内をもとに、除草の回数、遠方の場合の頼み先、放置したときの流れをまとめました。",
+    "空き地の雑草は所有者等が管理するものとされ、金沢市・堺市は年2回以上の除草を求めています。大田区・一宮市・泉佐野市の条例や案内をもとに、除草の回数、遠方の場合の頼み先、放置したときの流れをまとめました。空き家の庭に関わる法律と、枯草の火災予防も解説します。",
   alternates: { canonical: `${SITE}${PATH}` },
   openGraph: {
     title: "空き地の雑草対策",
@@ -89,7 +92,7 @@ const table = (
 const data: KnowArticleData = {
   slug: "akichi-zasso-taisaku",
   published: "2026-11-25",
-  updatedLabel: "2026年11月25日",
+  updatedLabel: "2026年12月31日",
   h1: "空き地の雑草対策｜管理は所有者の責任、除草は年2回以上が目安。放置すると市の指導・勧告の対象に",
   breadcrumbLabel: "空き地の雑草対策",
   tagChips: ["空き地", "雑草対策", "草刈り", "条例", "土地の管理"],
@@ -134,6 +137,32 @@ const data: KnowArticleData = {
     {
       title: "市が代わりに刈るとは限らない",
       desc: "堺市は、個人所有の土地の樹木や雑草等を市で切ることはできないとしています。大田区は、所有者を調べて管理を依頼するが、日数がかかることがあるとしています。",
+    },
+  ],
+  extraSections: [
+    {
+      heading: "空き家の庭の雑草に関わる法律",
+      body: (
+        <>
+          <p className="mb-4">
+            空家等対策の推進に関する特別措置法は、「空家等」に<Hl>敷地と、立木など敷地に定着しているものを含めて</Hl>います（第2条）。所有者や管理者には、周辺の生活環境に悪影響を及ぼさないよう、適切な管理に努めることを求めています（第5条）。
+          </p>
+          <p className="mb-4">
+            管理が行き届かず、そのまま放置すれば「特定空家等」になるおそれがある空き家は、市町村長が「管理不全空家等」として指導できます。指導しても改善されず、おそれが大きいと認めるときは、<Hl>修繕や立木竹の伐採などの具体的な措置を勧告</Hl>できます（第13条。出典：<a href={AKIYA} className={A} target="_blank" rel="noopener noreferrer">空家等対策の推進に関する特別措置法（e-Gov法令検索）</a>、条文は2026年12月31日に法令APIで確認）。
+          </p>
+          <p>
+            建物のない空き地については、土地基本法が、土地所有者等は基本理念にのっとって土地の利用と管理を行う責務を有すると定めています（第6条。出典：<a href={TOCHI} className={A} target="_blank" rel="noopener noreferrer">土地基本法（e-Gov法令検索）</a>、同日確認）。雑草の刈り取りの基準や指導の流れは、市区町村の条例で確かめてください。
+          </p>
+        </>
+      ),
+    },
+    {
+      heading: "枯草は火災予防の面からも取り除く",
+      body: (
+        <p>
+          消防庁が市町村の条例の例として示す火災予防条例（例）第24条は、空地の所有者・管理者・占有者に、<Hl>枯草など燃えるおそれのあるものを取り除くこと</Hl>などを求めています。空き家の所有者・管理者にも、侵入の防止と、周囲の燃えるおそれのあるものの除去などを求めています。消防庁の調査では、これに相当する規定を条例に定めている消防本部等は約92％でした（出典：<a href={FDMA} className={A} target="_blank" rel="noopener noreferrer">消防庁「密集住宅市街地における防火安全対策の検討」（PDF）</a>、2026年12月31日確認。当サイトで要約）。秋に刈った草や冬に枯れた草も、敷地に積んだままにしないでください。
+        </p>
+      ),
     },
   ],
   stepsHeading: "空き地の雑草対策の4つの手順",
@@ -191,6 +220,10 @@ const data: KnowArticleData = {
     {
       q: "空き地の雑草を放置するとどうなりますか？",
       a: "条例を定めている市では、指導・助言、勧告、命令、公表と進むことがあります。泉佐野市の条例は代執行と、命令に違反した者への5万円以下の過料も定めています。内容は市区町村ごとに異なります。",
+    },
+    {
+      q: "空き家の庭の雑草も指導の対象になりますか？",
+      a: "空家等対策の推進に関する特別措置法は、敷地とそこに定着している立木なども「空家等」に含めています。放置すれば特定空家等になるおそれがある状態と認められると、市町村長の指導や勧告の対象になります。雑草だけで対象になるかどうかは状態によるため、市区町村の空き家担当に確かめてください。",
     },
     {
       q: "遠方に住んでいて自分で草刈りができません。",

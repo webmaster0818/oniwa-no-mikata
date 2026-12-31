@@ -6,6 +6,7 @@ const PATH = "/imieda/";
 const A = "text-[#2D7F3E] underline";
 const KUMAMOTO = "https://www.city.kumamoto.jp/kiji00350660/5_50660_362740_up_KSOTQ8RX.pdf";
 const ASHIYA = "https://www.city.ashiya.lg.jp/gairoju/documents/gairojyu_kihonsyo.pdf";
+const KOEN = "https://www.mlit.go.jp/toshi/park/content/001742862.pdf";
 const SETAGAYA = "https://www.city.setagaya.lg.jp/documents/4728/29589_5.pdf";
 
 export const metadata: Metadata = {
@@ -68,7 +69,7 @@ const table = (
 const data: KnowArticleData = {
   slug: "imieda",
   published: "2026-11-26",
-  updatedLabel: "2026年11月26日",
+  updatedLabel: "2026年12月31日",
   h1: "忌み枝とは｜徒長枝・からみ枝・さかさ枝など剪定で取り除く「不要枝」9種類と別名の一覧",
   breadcrumbLabel: "忌み枝とは",
   tagChips: ["忌み枝", "不要枝", "徒長枝", "剪定", "枝抜き"],
@@ -81,7 +82,7 @@ const data: KnowArticleData = {
         忌み枝とは、<Hl>樹形を乱す枝や、木の生育にとって不要な枝</Hl>のことで、剪定で優先して取り除く対象です。熊本市のガイドラインはこれを「不要枝」と呼び、生理面から徒長枝・土用枝・ひこばえ・胴吹き枝、形態面からからみ枝・さかさ枝・ふところ枝・平行枝・立枝の<Hl>9種類</Hl>を挙げています（出典：<a href={KUMAMOTO} className={A} target="_blank" rel="noopener noreferrer">熊本市 公共施設樹木の維持管理ガイドライン（PDF）</a>、2026年11月26日確認）。
       </p>
       <p>
-        同じ枝でも資料によって呼び方が異なります。芦屋市の基本書は、ふところ枝を「こみ枝」、さかさ枝を「下り枝」、徒長枝を「とび枝」、からみ枝を「交差枝」とも呼んでいます（出典：<a href={ASHIYA} className={A} target="_blank" rel="noopener noreferrer">芦屋市 街路樹等維持管理基本書（PDF）</a>、同日確認）。
+        同じ枝でも資料によって呼び方が異なります。芦屋市の基本書は、ふところ枝を「こみ枝」、さかさ枝を「下り枝」、徒長枝を「とび枝」、からみ枝を「交差枝」とも呼んでいます。国土交通省の公園緑地工事共通仕様書では「冗枝」という語も使われています（出典：<a href={ASHIYA} className={A} target="_blank" rel="noopener noreferrer">芦屋市 街路樹等維持管理基本書（PDF）</a>、2026年11月26日確認、<a href={KOEN} className={A} target="_blank" rel="noopener noreferrer">国土交通省 公園緑地工事共通仕様書（PDF）</a>、2026年12月31日確認）。
       </p>
     </>
   ),
@@ -114,6 +115,32 @@ const data: KnowArticleData = {
     {
       title: "ふところ枝は風通しを悪くする",
       desc: "芦屋市は、ふところ枝（こみ枝）は樹枝の内部にある弱小の枝で、日当たりや風通しを悪くするほか、生長の見込みがないものが多く、整理を必要とするとしています。",
+    },
+  ],
+  extraSections: [
+    {
+      heading: "国の公園工事の仕様書にある「剪定すべき枝」と切り方",
+      body: (
+        <>
+          <p className="mb-4">
+            国土交通省の<a href={KOEN} className={A} target="_blank" rel="noopener noreferrer">公園緑地工事共通仕様書（令和6年5月・PDF）</a>は、公園の高木・中木で主として剪定すべき枝を6つに分けています（2026年12月31日確認。当サイトで要約）。忌み枝にあたるのは最後の区分です。
+          </p>
+          <ul className="list-disc pl-5 space-y-1 mb-4">
+            <li>枯枝</li>
+            <li>弱小枝：成長の止まった弱小な枝</li>
+            <li>病虫害枝：病虫害が著しい枝</li>
+            <li>障害枝：通風、採光、架線、人や車の通行の障害となる枝</li>
+            <li>危険枝：折れて危険をきたすおそれのある枝</li>
+            <li>樹形や生育のうえで不必要な枝：冗枝、ヤゴ、胴ブキ、徒長枝、カラミ枝、フトコロ枝、立枝</li>
+          </ul>
+          <p className="mb-4">
+            切り方は、<Hl>込みすぎた部分の枝抜きでは、不必要な枝をその枝の付け根から切り取る</Hl>としています。太い枝は、切る位置の数十cm上であらかじめ切って軽くしてから切り直し、樹皮がはがれないようにします。
+          </p>
+          <p>
+            切る強さについては、樹勢が盛んな上方や南側は強く、樹勢が弱い下方や北側は弱く剪定するとしています。花木は、花芽ができる時期と付く位置に注意します。
+          </p>
+        </>
+      ),
     },
   ],
   stepsHeading: "忌み枝を整理する4つの手順",
@@ -169,8 +196,12 @@ const data: KnowArticleData = {
       a: "樹形を乱す枝や生育上不要な枝のことです。熊本市のガイドラインは「不要枝」と呼び、徒長枝・土用枝・ひこばえ・胴吹き枝・からみ枝・さかさ枝・ふところ枝・平行枝・立枝の9種類を挙げています。",
     },
     {
+      q: "忌み枝はどこで切りますか？",
+      a: "国土交通省の公園緑地工事共通仕様書は、枝が込みすぎた部分の枝抜きでは、不必要な枝をその枝の付け根から切り取るとしています。",
+    },
+    {
       q: "平行枝はどちらを切ればよいですか？",
-      a: "熊本市は平行枝を同じ方向に伸びる上下2つの枝としています。どちらを残すかは、本日確認した3つの資料には記載がありません。迷う場合は、剪定を依頼する業者に残す枝を確認してください。",
+      a: "熊本市は平行枝を同じ方向に伸びる上下2つの枝としています。どちらを残すかは、熊本市・芦屋市・世田谷区の資料には記載がありません。迷う場合は、剪定を依頼する業者に残す枝を確認してください。",
     },
     {
       q: "さかさ枝と下り枝は同じですか？",

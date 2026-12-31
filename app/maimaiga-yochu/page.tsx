@@ -4,7 +4,7 @@ import KnowArticle, { Hl, SITE, type KnowArticleData } from "../components/KnowA
 
 const PATH = "/maimaiga-yochu/";
 const A = "text-[#2D7F3E] underline";
-const NILIM = "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0669pdf/ks066916.pdf";
+const NILIM = "https://www.nilim.go.jp/lab/ddg/seika/ks.html";
 const SAPPORO = "https://www.city.sapporo.jp/hokenjo/f3seikatu/f80mushi/3_okugai/maimaiga.html";
 const GIFU = "https://www.pref.gifu.lg.jp/uploaded/attachment/75442.pdf";
 const KITAAKITA = "https://www.city.kitaakita.akita.jp/uploads/public/archive_0000007372_00/004_ga.pdf";
@@ -88,7 +88,7 @@ const data: KnowArticleData = {
       <p>各資料に書かれている時期は、次のとおりです。</p>
       {table}
       <p className="mt-4">
-        国土技術政策総合研究所は、マイマイガを<Hl>広葉樹から針葉樹まで300種以上を食べる雑食性</Hl>の害虫とし、主な加害樹にサクラ類、コナラ、ハンノキ、クリ、カラマツを挙げています（出典：<a href={NILIM} className={A} target="_blank" rel="noopener noreferrer">国総研 資料第669号 街路樹に見られる害虫（PDF）</a>、2026年12月14日確認）。庭木の種類を問わず付くため、葉が急に減った木があれば枝先と幹を確かめてください。
+        国土技術政策総合研究所は、マイマイガを<Hl>広葉樹から針葉樹まで300種以上を食べる雑食性</Hl>の害虫とし、主な加害樹にサクラ類、コナラ、ハンノキ、クリ、カラマツを挙げています（出典：<a href={NILIM} className={A} target="_blank" rel="noopener noreferrer">国総研 資料第669号 街路樹に見られる害虫（国総研資料の一覧ページ）</a>、2026年12月14日確認）。庭木の種類を問わず付くため、葉が急に減った木があれば枝先と幹を確かめてください。
       </p>
     </>
   ),
