@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/hypericum-sodatekata/", label: "ヒペリカムの育て方", desc: "春の切り戻しと、樹液への注意" },
     { href: "/mint-sentei/", label: "ミントの剪定", desc: "芽先の摘み取りと切り戻し、広がりの抑え方" },
     { href: "/lamium-sodatekata/", label: "ラミウムの育て方", desc: "半日陰を覆う斑入りの多年草" },
     { href: "/tamaryu-uekata/", label: "タマリュウの植え方", desc: "時期・1㎡当たりの本数・手順" },

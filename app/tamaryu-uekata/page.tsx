@@ -201,6 +201,8 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/yaburan-sodatekata/", label: "ヤブランの育て方", desc: "2月の葉刈りと、植えた年の水やり" },
+    { href: "/fukkiso-sodatekata/", label: "フッキソウの育て方", desc: "日陰に15〜30cm間隔で植える下草" },
     { href: "/checkerberry-sodatekata/", label: "チェッカーベリーの育て方", desc: "酸性の土と日陰に向く、背の低い常緑の低木" },
     { href: "/lamium-sodatekata/", label: "ラミウムの育て方", desc: "半日陰を覆う斑入りの多年草" },
     { href: "/groundcover-erabikata/", label: "グランドカバーの選び方", desc: "日当たりと踏まれ方で選ぶ基本" },

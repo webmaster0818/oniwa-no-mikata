@@ -177,6 +177,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/hakoneutsugi-sentei/", label: "ハコネウツギの剪定", desc: "花の直後の軽い剪定と、古い枝の抜き方" },
     { href: "/yukiyanagi-sentei/", label: "ユキヤナギの剪定", desc: "同じ春の花木" },
     { href: "/kaboku-kaika-teire/", label: "花木の開花と手入れ", desc: "花芽と剪定時期の関係" },
     { href: "/sentei-jiki/", label: "庭木の剪定時期の基本", desc: "常緑樹と落葉樹の違い" },

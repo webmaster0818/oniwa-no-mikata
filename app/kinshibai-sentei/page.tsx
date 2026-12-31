@@ -104,6 +104,7 @@ const data: KnowArticleData = {
     { q: "キンシバイが大きくなりすぎたらどうすればよいですか？", a: "新潟県都市緑花センターは、大きくなり過ぎたら剪定、刈り込みをすればよいと回答しています。花後の7月に、強く切りすぎないように整えます。" },
   ],
   related: [
+    { href: "/hypericum-sodatekata/", label: "ヒペリカムの育て方", desc: "春の切り戻しと、樹液への注意" },
     { href: "/abelia-sentei/", label: "アベリアの剪定", desc: "刈り込みに耐える夏の花木" },
     { href: "/kaboku-kaika-teire/", label: "花木の開花を良くする手入れ", desc: "花が咲かない原因と剪定" },
     { href: "/kodemari-sentei/", label: "コデマリの剪定", desc: "花後に古い枝を抜く花木" },

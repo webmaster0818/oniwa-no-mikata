@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/yaburan-sodatekata/", label: "ヤブランの育て方", desc: "2月の葉刈りと、植えた年の水やり" },
     { href: "/lavender-sentei/", label: "ラベンダーの剪定", desc: "花後の切り戻しと切ってはいけない位置" },
     { href: "/pampasgrass-sodatekata/", label: "パンパスグラスの育て方", desc: "株の間隔・刈り戻し・種の管理" },
     {

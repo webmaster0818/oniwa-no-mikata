@@ -182,6 +182,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/hypericum-sodatekata/", label: "ヒペリカムの育て方", desc: "春の切り戻しと、樹液への注意" },
     { href: "/smoketree-sentei/", label: "スモークツリーの剪定", desc: "落葉期に枝を整理する花木" },
     { href: "/sentei-jiki/", label: "庭木の剪定時期の基本", desc: "季節ごとの考え方と樹種による違い" },
     { href: "/edaoroshi/", label: "枝下ろし", desc: "太い枝を幹の近くで切るとき" },

@@ -217,6 +217,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/privet-sentei/", label: "プリペットの剪定", desc: "生垣を刈る時期と回数、下枝を残す形" },
     { href: "/tokiwamansaku-sentei/", label: "トキワマンサクの剪定", desc: "花後に切る手順と生垣の整え方" },
     { href: "/takegaki-tsukurikata/", label: "竹垣の作り方", desc: "苗木の支えにもなる四つ目垣" },
     { href: "/kantsubaki-ikegaki/", label: "寒椿（カンツバキ）の生垣", desc: "冬に咲く花木の生垣の刈り込み" },

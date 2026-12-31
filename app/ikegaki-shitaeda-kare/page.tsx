@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/privet-sentei/", label: "プリペットの剪定", desc: "生垣を刈る時期と回数、下枝を残す形" },
     {
       href: "/kanamemochi-sentei/",
       label: "カナメモチ（レッドロビン）の剪定",

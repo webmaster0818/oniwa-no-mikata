@@ -178,6 +178,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/privet-sentei/", label: "プリペットの剪定", desc: "生垣を刈る時期と回数、下枝を残す形" },
     { href: "/sentei-jiki/", label: "庭木の剪定時期の基本", desc: "常緑樹の剪定時期の考え方" },
     { href: "/ikegaki-karikomi/", label: "生垣の刈り込みの基礎知識", desc: "刈り込みの時期と頻度" },
     { href: "/niwaki-byogaichu/", label: "庭木の病害虫", desc: "葉の食害の見分け方" },

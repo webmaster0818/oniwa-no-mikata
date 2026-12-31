@@ -104,6 +104,7 @@ const data: KnowArticleData = {
     { q: "ラミウムは踏んでも大丈夫ですか？", a: "踏まれる場所には向きません。人の通りが少ない場所に植えることが勧められています。" },
   ],
   related: [
+    { href: "/fukkiso-sodatekata/", label: "フッキソウの育て方", desc: "日陰に15〜30cm間隔で植える下草" },
     { href: "/mint-sentei/", label: "ミントの剪定", desc: "芽先の摘み取りと切り戻し、広がりの抑え方" },
     { href: "/groundcover-erabikata/", label: "グランドカバープランツの選び方", desc: "場所に合う地被植物の考え方" },
     { href: "/hikage-niwa-shokusai/", label: "日陰の庭の植栽", desc: "日当たりの少ない庭の植物選び" },

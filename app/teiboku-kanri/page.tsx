@@ -153,6 +153,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/hypericum-sodatekata/", label: "ヒペリカムの育て方", desc: "春の切り戻しと、樹液への注意" },
     { href: "/rosemary-sentei/", label: "ローズマリーの剪定", desc: "花後に葉のある所で切る" },
     {
       href: "/nanten-sentei/",

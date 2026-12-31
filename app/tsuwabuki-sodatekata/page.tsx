@@ -103,6 +103,8 @@ const data: KnowArticleData = {
     { q: "ツワブキは何株植えればよいですか？", a: "地面を覆う場合は、1㎡に20〜30株が目安です。" },
   ],
   related: [
+    { href: "/yaburan-sodatekata/", label: "ヤブランの育て方", desc: "2月の葉刈りと、植えた年の水やり" },
+    { href: "/fukkiso-sodatekata/", label: "フッキソウの育て方", desc: "日陰に15〜30cm間隔で植える下草" },
     { href: "/hikage-niwa-shokusai/", label: "日陰の庭の植栽の考え方", desc: "日当たりが少ない場所の植物" },
     { href: "/groundcover-erabikata/", label: "グランドカバープランツの選び方", desc: "地面を覆う植物の比較" },
     { href: "/tamaryu-uekata/", label: "タマリュウの植え方", desc: "日陰にも使える細葉の下草" },
