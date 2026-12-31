@@ -206,7 +206,7 @@ const data: KnowArticleData = {
       <Hl>空き地から離れて住んでいる、面積が広い、草が背丈ほどに伸びている</Hl>場合は、業者に任せることを考えてください。金沢市は、自分で除草できない場合は専門の業者などへの委託を、大田区は業者やシルバー人材センターへの依頼を挙げています。依頼するときは、土地の面積、草の高さ、刈った草の処分を含めるか、年何回来てもらうかを伝えると見積もりを比べやすくなります。
     </p>,
     <p key="2">
-      シルバー人材センターへの依頼は<Link href="/kusakari-silver-jinzai/" className={A}>草刈りをシルバー人材センターに頼む</Link>、草刈りの時期は<Link href="/kusakari-jiki/" className={A}>草刈りの時期</Link>、防草シートは<Link href="/bousou-sheet/" className={A}>防草シート</Link>、方法の比べ方は<Link href="/zasso-taisaku/" className={A}>雑草対策の方法比較</Link>、業者ごとの料金の出し方は<Link href="/agents/" className={A}>庭業者の一覧・比較</Link>にまとめています。
+      シルバー人材センターへの依頼は<Link href="/kusakari-silver-jinzai/" className={A}>草刈りをシルバー人材センターに頼む</Link>、草刈りの時期は<Link href="/kusakari-jiki/" className={A}>草刈りの時期</Link>、防草シートは<Link href="/bousou-sheet/" className={A}>防草シート</Link>、方法の比べ方は<Link href="/zasso-taisaku/" className={A}>雑草対策の方法比較</Link>、遠方の実家や空き家の庭の管理は<Link href="/akiya-niwa-kanri/" className={A}>空き家の庭の管理</Link>、業者ごとの料金の出し方は<Link href="/agents/" className={A}>庭業者の一覧・比較</Link>にまとめています。
     </p>,
   ],
   ctaHeading: "空き地の草刈りを業者に相談する",
