@@ -197,6 +197,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/baikautsugi-sentei/", label: "バイカウツギの剪定", desc: "花の直後の剪定と、古い枝の入れ替え" },
     { href: "/smoketree-sentei/", label: "スモークツリーの剪定", desc: "落葉期に枝を整理する花木" },
     {
       href: "/kaboku-kaika-teire/",

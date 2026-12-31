@@ -103,6 +103,8 @@ const data: KnowArticleData = {
     { q: "スモークツリーの伸びすぎた枝はどこで切りますか？", a: "枝分かれしている位置までさかのぼって切ります。新潟県都市緑花センターの回答による方法です。" },
   ],
   related: [
+    { href: "/hakuronishiki-sentei/", label: "ハクロニシキの剪定", desc: "冬の終わりの切り戻しと、春の葉色" },
+    { href: "/temarishimotsuke-sentei/", label: "アメリカテマリシモツケの剪定", desc: "花後の剪定と、株の若返らせ方" },
     { href: "/lilac-sentei/", label: "ライラックの剪定", desc: "同じく花芽の位置に注意する落葉花木" },
     { href: "/kaboku-kaika-teire/", label: "花木の開花を良くする手入れ", desc: "花が咲かない原因と剪定" },
     { href: "/kyou-sentei/", label: "強剪定とは", desc: "木への負担と切った後の管理" },

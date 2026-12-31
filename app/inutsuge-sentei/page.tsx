@@ -198,6 +198,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/boxwood-sodatekata/", label: "ボックスウッドの育て方", desc: "浅い根の守り方と、刈り込みの時期" },
     {
       href: "/ikegaki-karikomi/",
       label: "生垣の刈り込み",

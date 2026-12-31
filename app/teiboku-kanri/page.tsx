@@ -153,6 +153,8 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/hakuronishiki-sentei/", label: "ハクロニシキの剪定", desc: "冬の終わりの切り戻しと、春の葉色" },
+    { href: "/temarishimotsuke-sentei/", label: "アメリカテマリシモツケの剪定", desc: "花後の剪定と、株の若返らせ方" },
     { href: "/hypericum-sodatekata/", label: "ヒペリカムの育て方", desc: "春の切り戻しと、樹液への注意" },
     { href: "/rosemary-sentei/", label: "ローズマリーの剪定", desc: "花後に葉のある所で切る" },
     {

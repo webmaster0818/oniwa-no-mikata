@@ -105,6 +105,7 @@ const data: KnowArticleData = {
     { q: "サンゴミズキは広がりますか？", a: "根元から芽が出て、大きな群れになることがあります。範囲の外に出た芽は早めに取ります。" },
   ],
   related: [
+    { href: "/hakuronishiki-sentei/", label: "ハクロニシキの剪定", desc: "冬の終わりの切り戻しと、春の葉色" },
     { href: "/hanamizuki-teire/", label: "ハナミズキの剪定時期", desc: "花芽を残す切り方" },
     { href: "/nishikigi-sentei/", label: "ニシキギの剪定", desc: "落葉期の枝の整理" },
     { href: "/tosamizuki-sentei/", label: "トサミズキの剪定", desc: "花後の枝抜き" },

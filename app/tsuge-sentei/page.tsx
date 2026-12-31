@@ -177,6 +177,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/boxwood-sodatekata/", label: "ボックスウッドの育て方", desc: "浅い根の守り方と、刈り込みの時期" },
     { href: "/inutsuge-sentei/", label: "イヌツゲの剪定", desc: "名前の似たモチノキ科の木" },
     { href: "/ikegaki-karikomi/", label: "生垣の刈り込みの基礎知識", desc: "刈り込みの時期と回数" },
     { href: "/niwaki-byogaichu/", label: "庭木の病害虫", desc: "害虫の見つけ方と対処" },

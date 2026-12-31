@@ -106,6 +106,7 @@ const data: KnowArticleData = {
     { q: "枯れた枝はいつ切ればよいですか？", a: "冬の終わりから春先に株を見て、枯れた部分を切り落とします。" },
   ],
   related: [
+    { href: "/baikautsugi-sentei/", label: "バイカウツギの剪定", desc: "花の直後の剪定と、古い枝の入れ替え" },
     { href: "/utsugi-sentei/", label: "ウツギの剪定", desc: "名前の似た別の花木" },
     { href: "/abelia-sentei/", label: "アベリアの剪定", desc: "刈り込みに強い低木" },
     { href: "/rengyo-sentei/", label: "レンギョウの剪定", desc: "花後すぐに切る低木" },

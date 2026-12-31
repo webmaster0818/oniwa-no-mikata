@@ -175,6 +175,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/temarishimotsuke-sentei/", label: "アメリカテマリシモツケの剪定", desc: "花後の剪定と、株の若返らせ方" },
     { href: "/tosamizuki-sentei/", label: "トサミズキの剪定", desc: "枝抜き程度で整える株立ちの花木" },
     {
       href: "/utsugi-sentei/",

@@ -158,6 +158,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/nioihiba-sentei/", label: "ニオイヒバの剪定", desc: "葉のある位置で切る、生垣の刈り方" },
     { href: "/mominoki-sentei/", label: "もみの木の剪定", desc: "枯れ枝を取る程度にとどめる理由と、必要な広さ" },
     { href: "/goldcrest-sentei/", label: "ゴールドクレストの剪定", desc: "春に切る位置と枯れた枝の扱い" },
     { href: "/kaizukaibuki-sentei/", label: "カイヅカイブキの剪定", desc: "強く切らずに芽摘みで保つ針葉樹" },

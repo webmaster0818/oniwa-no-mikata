@@ -106,6 +106,7 @@ const data: KnowArticleData = {
     { q: "プリペットを増やさないようにするには？", a: "花の後に刈り込んで実を減らし、根元から出る芽を早めに切ります。" },
   ],
   related: [
+    { href: "/boxwood-sodatekata/", label: "ボックスウッドの育て方", desc: "浅い根の守り方と、刈り込みの時期" },
     { href: "/ikegaki-karikomi/", label: "生垣の刈り込みの基礎知識", desc: "時期・頻度・道具" },
     { href: "/ikegaki-shurui/", label: "生垣に向く木の種類", desc: "目的別の選び方" },
     { href: "/nezumimochi-sentei/", label: "ネズミモチの剪定", desc: "同じ仲間の常緑樹" },

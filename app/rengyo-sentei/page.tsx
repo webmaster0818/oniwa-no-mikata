@@ -177,6 +177,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/baikautsugi-sentei/", label: "バイカウツギの剪定", desc: "花の直後の剪定と、古い枝の入れ替え" },
     { href: "/hakoneutsugi-sentei/", label: "ハコネウツギの剪定", desc: "花の直後の軽い剪定と、古い枝の抜き方" },
     { href: "/yukiyanagi-sentei/", label: "ユキヤナギの剪定", desc: "同じ春の花木" },
     { href: "/kaboku-kaika-teire/", label: "花木の開花と手入れ", desc: "花芽と剪定時期の関係" },

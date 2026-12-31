@@ -179,6 +179,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/nioihiba-sentei/", label: "ニオイヒバの剪定", desc: "葉のある位置で切る、生垣の刈り方" },
     { href: "/kaizukaibuki-sentei/", label: "カイヅカイブキの剪定", desc: "強く切らずに芽摘みで保つ針葉樹" },
     { href: "/conifer-teire/", label: "コニファーの剪定・手入れ", desc: "針葉樹の手入れ全般" },
     { href: "/ikegaki-karikomi/", label: "生垣の刈り込みの基礎知識", desc: "刈り込みの時期と回数" },

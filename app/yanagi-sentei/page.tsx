@@ -198,6 +198,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/hakuronishiki-sentei/", label: "ハクロニシキの剪定", desc: "冬の終わりの切り戻しと、春の葉色" },
     { href: "/sangomizuki-sodatekata/", label: "サンゴミズキの育て方", desc: "古い幹を毎年数本切って赤い枝を保つ" },
     { href: "/taifu-niwaki-taisaku/", label: "台風前の庭木対策", desc: "枝を透かして備える方法" },
     { href: "/niwaki-kikuzu-ana/", label: "庭木の幹の木くずと穴", desc: "カミキリムシなどの見分け方" },

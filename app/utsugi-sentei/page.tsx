@@ -178,6 +178,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/baikautsugi-sentei/", label: "バイカウツギの剪定", desc: "花の直後の剪定と、古い枝の入れ替え" },
     { href: "/hakoneutsugi-sentei/", label: "ハコネウツギの剪定", desc: "花の直後の軽い剪定と、古い枝の抜き方" },
     { href: "/viburnum-tinus-sentei/", label: "ビバーナム・ティヌスの剪定", desc: "常緑のビバーナム。花の直後に3分の1まで" },
     { href: "/murasakishikibu-sentei/", label: "ムラサキシキブの剪定", desc: "実が終わった後の枝抜き" },
