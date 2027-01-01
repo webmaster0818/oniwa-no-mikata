@@ -188,6 +188,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shio-josou/", label: "塩での除草", desc: "土と植木に残る害と、代わりの方法" },
     { href: "/niwa-namekuji/", label: "庭のナメクジ対策", desc: "隠れ場所の片付けと捕まえ方" },
     { href: "/niwaki-byogaichu/", label: "庭木の病害虫対策の基本", desc: "異変のサインと対処の考え方" },
     { href: "/niwaki-shodoku-gyosha-handan/", label: "庭木の消毒を業者に頼む判断", desc: "時期・回数・自分で行う範囲" },

@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shio-josou/", label: "塩での除草", desc: "土と植木に残る害と、代わりの方法" },
     {
       href: "/warunasubi-kujo/",
       label: "ワルナスビの駆除",

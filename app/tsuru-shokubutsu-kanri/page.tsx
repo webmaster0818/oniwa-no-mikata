@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/yabugarashi-kujo/", label: "ヤブガラシの駆除", desc: "地下茎で再生するつる草の減らし方" },
     { href: "/jasmine-sentei/", label: "ジャスミンの剪定", desc: "花後に切る理由と、伸びが悪いときの土の見直し" },
     { href: "/akebi-saibai/", label: "アケビの栽培", desc: "別の系統を近くに植える理由と、花後の剪定" },
     { href: "/nouzenkazura-sentei/", label: "ノウゼンカズラの剪定", desc: "春に切る理由と、地下から出る芽の抑え方" },

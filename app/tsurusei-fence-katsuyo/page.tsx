@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/yabugarashi-kujo/", label: "ヤブガラシの駆除", desc: "地下茎で再生するつる草の減らし方" },
     { href: "/carolina-jasmine-sodatekata/", label: "カロライナジャスミンの育て方", desc: "花後の剪定と毒性の注意" },
     { href: "/mandevilla-sodatekata/", label: "マンデビラの育て方", desc: "霜の前の切り戻しと冬越し" },
     { href: "/clematis-sentei/", label: "クレマチスの剪定", desc: "咲く時期で変わる冬の切り方" },

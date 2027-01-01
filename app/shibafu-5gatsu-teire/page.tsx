@@ -178,6 +178,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/hamasuge-kujo/", label: "ハマスゲの駆除", desc: "塊茎ごと掘り取る手順" },
     { href: "/shibafu-4gatsu-teire/", label: "芝生の4月の手入れ", desc: "芝刈り・肥料を始める時期" },
     { href: "/shibakari-jiki/", label: "芝刈りの時期", desc: "月ごとの回数と刈る高さ" },
     { href: "/shibafu-hiryo/", label: "芝生の肥料", desc: "量と時期の目安" },

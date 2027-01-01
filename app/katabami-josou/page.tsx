@@ -176,6 +176,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/konishikisou-kujo/", label: "コニシキソウの駆除", desc: "白い汁に触れない抜き方" },
     { href: "/clover-zasso-taisaku/", label: "クローバー（シロツメクサ）の雑草対策", desc: "同じくほふくして広がる多年草" },
     { href: "/shibafu-zasso/", label: "芝生に雑草が増える", desc: "増える理由と対処" },
     { href: "/josozai-anzen/", label: "庭で除草剤を安全に使うには", desc: "登録表示とラベルの確認" },

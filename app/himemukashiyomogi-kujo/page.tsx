@@ -180,6 +180,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/mehishiba-kujo/", label: "メヒシバの駆除", desc: "種を付ける前に抜く時期と芝生の予防" },
     { href: "/americasendangusa-kujo/", label: "アメリカセンダングサの駆除", desc: "同じキク科の外来の雑草" },
     { href: "/seitakaawadachiso-kujo/", label: "セイタカアワダチソウの駆除", desc: "背が高くなるキク科の外来種" },
     { href: "/zasso-taisaku/", label: "雑草対策", desc: "庭の雑草対策の基本" },

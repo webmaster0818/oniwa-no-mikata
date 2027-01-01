@@ -182,6 +182,8 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/mehishiba-kujo/", label: "メヒシバの駆除", desc: "種を付ける前に抜く時期と芝生の予防" },
+    { href: "/hamasuge-kujo/", label: "ハマスゲの駆除", desc: "塊茎ごと掘り取る手順" },
     { href: "/shibafu-5gatsu-teire/", label: "芝生の5月の手入れ", desc: "芝刈り・水やり・肥料" },
     { href: "/josozai-sanpu-jiki/", label: "除草剤の散布時期", desc: "雑草が生える前と小さいうち" },
     { href: "/shibafu-zasso/", label: "芝生に雑草が増える", desc: "増える理由と対処" },

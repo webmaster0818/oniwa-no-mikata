@@ -204,6 +204,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/konishikisou-kujo/", label: "コニシキソウの駆除", desc: "白い汁に触れない抜き方" },
     {
       href: "/warunasubi-kujo/",
       label: "ワルナスビの駆除",

@@ -178,6 +178,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/hamasuge-kujo/", label: "ハマスゲの駆除", desc: "塊茎ごと掘り取る手順" },
     { href: "/dokudami-sugina-taisaku/", label: "ドクダミ・スギナなどしつこい雑草の対策", desc: "地下で広がる草の考え方" },
     { href: "/himemukashiyomogi-kujo/", label: "ヒメムカシヨモギの駆除", desc: "同じ環境省の資料で整理した外来の雑草" },
     { href: "/shibafu-zasso/", label: "芝生に雑草が増える", desc: "芝地に入り込んだ草の対処" },

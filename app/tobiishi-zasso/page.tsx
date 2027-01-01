@@ -153,6 +153,8 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/konishikisou-kujo/", label: "コニシキソウの駆除", desc: "白い汁に触れない抜き方" },
+    { href: "/shio-josou/", label: "塩での除草", desc: "土と植木に残る害と、代わりの方法" },
     {
       href: "/zasso-taisaku/",
       label: "雑草対策の方法比較",

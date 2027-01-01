@@ -187,6 +187,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/yabugarashi-kujo/", label: "ヤブガラシの駆除", desc: "地下茎で再生するつる草の減らし方" },
     {
       href: "/nagamihinageshi-kujo/",
       label: "ナガミヒナゲシの駆除",

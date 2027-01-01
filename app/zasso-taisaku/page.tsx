@@ -153,6 +153,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shio-josou/", label: "塩での除草", desc: "土と植木に残る害と、代わりの方法" },
     { href: "/himeiwadaresou/", label: "ヒメイワダレソウ", desc: "地面を覆う外来の植物の扱い" },
     {
       href: "/akichi-zasso-taisaku/",
