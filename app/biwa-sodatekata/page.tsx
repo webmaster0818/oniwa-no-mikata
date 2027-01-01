@@ -107,6 +107,7 @@ const data: KnowArticleData = {
     { q: "びわの剪定時期はいつですか？", a: "9月に、込んだ所を間引く程度に行います。冬は花が咲いているため、強い剪定を避けます。" },
   ],
   related: [
+    { href: "/lychee-sodatekata/", label: "ライチの育て方", desc: "冬越しの温度と、実がなるまでの年数" },
     { href: "/popo-sodatekata/", label: "ポポーの育て方", desc: "違う品種を2本植える理由と人工授粉" },
     { href: "/biwa-kiru/", label: "びわの木を切る", desc: "大きくなった木を低くする方法" },
     { href: "/kaju-niwaki-teire/", label: "庭の果樹の手入れの基本", desc: "実がならないときの見方" },

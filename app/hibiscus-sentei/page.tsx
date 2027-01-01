@@ -173,6 +173,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/jacaranda-sodatekata/", label: "ジャカランダの育て方", desc: "若木の剪定と、花が咲くまでの年数" },
     { href: "/brush-no-ki-sentei/", label: "ブラシの木の剪定", desc: "花後の切り方と、寒さで傷んだ枝の扱い" },
     { href: "/duranta-sodatekata/", label: "デュランタの育て方", desc: "5℃以上の冬越しと花後の剪定、実の毒" },
     { href: "/nobotan-sodatekata/", label: "ノボタンの育て方", desc: "冬越しの温度と春の切り戻し" },

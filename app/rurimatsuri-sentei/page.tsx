@@ -105,6 +105,7 @@ const data: KnowArticleData = {
     { q: "フェンスにはわせられますか？", a: "枝を結びつければ、つる植物のように仕立てられます。自分では巻きつきません。" },
   ],
   related: [
+    { href: "/pentas-sodatekata/", label: "ペンタスの育て方", desc: "晩春の植え付けと冬越し" },
     { href: "/duranta-sodatekata/", label: "デュランタの育て方", desc: "5℃以上の冬越しと花後の剪定" },
     { href: "/lantana-sodatekata/", label: "ランタナの育て方", desc: "冬の管理と種子の誤食への注意" },
     { href: "/bougainvillea-sentei/", label: "ブーゲンビリアの剪定", desc: "花後の切り戻しと仕立て直し" },

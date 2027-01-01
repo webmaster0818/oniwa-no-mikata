@@ -260,6 +260,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/lychee-sodatekata/", label: "ライチの育て方", desc: "冬越しの温度と、実がなるまでの年数" },
     { href: "/biwa-sodatekata/", label: "びわの育て方", desc: "植える場所と年間の作業" },
     { href: "/kaju-niwaki-teire/", label: "庭の果樹の手入れの基本", desc: "実がならないときの見方" },
     { href: "/yuzu-sentei/", label: "柚子（ユズ）の剪定", desc: "3月の間引きと高さの下げ方" },

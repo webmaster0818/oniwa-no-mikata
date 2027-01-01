@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/kurumi-sodatekata/", label: "くるみの木の育て方", desc: "必要な広さと、収穫までの年数" },
     {
       href: "/chainsaw-shikaku/",
       label: "チェーンソーの資格（特別教育）",

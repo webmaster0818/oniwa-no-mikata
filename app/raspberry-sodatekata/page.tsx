@@ -104,6 +104,7 @@ const data: KnowArticleData = {
     { q: "ラズベリーとキイチゴは違う植物ですか？", a: "ラズベリーは、バラ科キイチゴ属に含まれる低木です。ブラックベリーも同じ属の植物です。" },
   ],
   related: [
+    { href: "/mulberry-sodatekata/", label: "マルベリーの育て方", desc: "植え場所と、1本で実がなる品種" },
     { href: "/cranberry-sodatekata/", label: "クランベリーの育て方", desc: "酸性の湿った土と、夏の暑さ・根の傷みへの備え" },
     { href: "/blackberry-sentei/", label: "ブラックベリーの剪定", desc: "収穫後に切る枝と残す本数" },
     { href: "/elderflower-sodatekata/", label: "エルダーフラワーの育て方", desc: "植える場所・剪定・毒性の注意" },

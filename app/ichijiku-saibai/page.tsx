@@ -176,6 +176,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/mulberry-sodatekata/", label: "マルベリーの育て方", desc: "植え場所と、1本で実がなる品種" },
     {
       href: "/kaju-niwaki-teire/",
       label: "庭の果樹の手入れの基本",

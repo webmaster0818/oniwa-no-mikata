@@ -105,6 +105,7 @@ const data: KnowArticleData = {
     { q: "8月に実が落ちるのはなぜですか？", a: "実の中に入る虫の被害が考えられます。落ちた実は集めて処分します。" },
   ],
   related: [
+    { href: "/kurumi-sodatekata/", label: "くるみの木の育て方", desc: "必要な広さと、収穫までの年数" },
     { href: "/kaju-niwaki-teire/", label: "庭の果樹の手入れの基本", desc: "実がならないときの見方" },
     { href: "/niwaki-hikuku-suru/", label: "庭木を低くする方法", desc: "芯止めと切り下げの限界" },
     { href: "/tochoushi-sentei/", label: "徒長枝の剪定", desc: "勢いよく伸びた枝の切り方" },

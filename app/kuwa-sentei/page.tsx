@@ -106,6 +106,7 @@ const data: KnowArticleData = {
     { q: "クワを低く切ってもよいですか？", a: "春の芽吹き前であれば低く切り戻せます。秋に50cm以下まで切った試験区では枝枯れが増えました。" },
   ],
   related: [
+    { href: "/mulberry-sodatekata/", label: "マルベリーの育て方", desc: "植え場所と、1本で実がなる品種" },
     { href: "/ichijiku-saibai/", label: "いちじくの栽培", desc: "同じクワ科の果樹" },
     { href: "/kaju-niwaki-teire/", label: "庭の果樹の手入れの基本", desc: "実がならないときの見方" },
     { href: "/sentei-jiki/", label: "庭木の剪定時期の基本", desc: "落葉樹と常緑樹の違い" },

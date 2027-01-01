@@ -108,6 +108,7 @@ const data: KnowArticleData = {
     { q: "種や皮は食べられますか？", a: "食べません。胃や腸の痛みの原因になることがあります。葉と茎も同じです。" },
   ],
   related: [
+    { href: "/kurumi-sodatekata/", label: "くるみの木の育て方", desc: "必要な広さと、収穫までの年数" },
     { href: "/kaju-niwaki-teire/", label: "庭の果樹の手入れの基本", desc: "実がならないときの見方" },
     { href: "/hikobae-dobukieda/", label: "ひこばえと胴吹き枝", desc: "根元から出る芽の処理" },
     { href: "/plum-sodatekata/", label: "プラムの育て方", desc: "受粉の相手が必要な果樹" },

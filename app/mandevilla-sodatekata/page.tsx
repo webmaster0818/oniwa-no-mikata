@@ -105,6 +105,7 @@ const data: KnowArticleData = {
     { q: "サンパラソルはマンデビラと同じですか？", a: "サンパラソルはマンデビラの園芸品種のグループ名です。育て方の基本は同じです。" },
   ],
   related: [
+    { href: "/pentas-sodatekata/", label: "ペンタスの育て方", desc: "晩春の植え付けと冬越し" },
     { href: "/jasmine-sentei/", label: "ジャスミンの剪定", desc: "花後に切る理由と、伸びが悪いときの土の見直し" },
     { href: "/rurimatsuri-sentei/", label: "ルリマツリの剪定", desc: "冬の終わりの切り戻しと、かぶれを防ぐ手袋" },
     { href: "/nobotan-sodatekata/", label: "ノボタンの育て方", desc: "冬越しの温度と春の切り戻し" },
