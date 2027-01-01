@@ -9,10 +9,10 @@ const NARO = "https://www.naro.go.jp/org/iam/anzenweb/poster/poster_A4/poster_22
 
 export const metadata: Metadata = {
   title: {
-    absolute: "刈払機（草刈り機）のメンテナンス｜使用後の清掃・定期点検・長期保管前の燃料抜き｜お庭のミカタ",
+    absolute: "草刈機（刈払機・草刈り機）のメンテナンス｜使用後の清掃・点検と保管、症状別に見る箇所｜お庭のミカタ",
   },
   description:
-    "刈払機（肩掛け式の草刈り機）のメンテナンスを、国土交通省近畿地方整備局の安全対策マニュアルと農研機構の安全資料をもとにまとめました。使用後の清掃と点検、定期的なグリスアップや点火プラグの清掃、長期保管前の燃料の抜き取り、刈刃の点検を解説します。",
+    "刈払機（肩掛け式の草刈り機）のメンテナンスを、国土交通省近畿地方整備局の安全対策マニュアルと農研機構の安全資料をもとにまとめました。使用後の清掃と点検、定期的なグリスアップや点火プラグの清掃、長期保管前の燃料の抜き取り、エンジンがかからないときなど症状別に見る箇所を解説します。",
   alternates: { canonical: `${SITE}${PATH}` },
   openGraph: {
     title: "刈払機（草刈り機）のメンテナンス",
@@ -67,7 +67,7 @@ const table = (
 const data: KnowArticleData = {
   slug: "karibarai-maintenance",
   published: "2026-11-21",
-  updatedLabel: "2026年11月21日",
+  updatedLabel: "2027年1月1日",
   h1: "刈払機（草刈り機）のメンテナンス｜使用後の清掃・定期点検・長期保管前の燃料抜き",
   breadcrumbLabel: "刈払機のメンテナンス",
   tagChips: ["刈払機", "草刈り機", "メンテナンス", "点検", "保管"],
@@ -77,7 +77,7 @@ const data: KnowArticleData = {
   lead: (
     <>
       <p className="mb-4">
-        刈払機のメンテナンスは、<Hl>使い終わるたびの清掃と点検</Hl>が基本です。国土交通省近畿地方整備局 近畿技術事務所の「肩掛け式草刈機の安全対策マニュアル（案）」は、使用後に刈草やホコリなどを清掃し、簡単な点検や整備を行うことで、<Hl>故障や事故を防ぎ、安定した草刈性能が確保される</Hl>としています。長期間保管する場合は、各部の点検・整備の後、燃料の劣化やエンジンへの影響を考慮して<Hl>燃料を抜き取ってから保管する</Hl>としています（出典：<a href={KINKI} className={A} target="_blank" rel="noopener noreferrer">国土交通省 近畿地方整備局「肩掛け式草刈機の安全対策マニュアル（案）」（PDF）</a>、2026年11月21日確認）。
+        草刈機（刈払機）のメンテナンスは、<Hl>使い終わるたびの清掃と点検</Hl>が基本です。国土交通省近畿地方整備局 近畿技術事務所の「肩掛け式草刈機の安全対策マニュアル（案）」は、使用後に刈草やホコリなどを清掃し、簡単な点検や整備を行うことで、<Hl>故障や事故を防ぎ、安定した草刈性能が確保される</Hl>としています。長期間保管する場合は、各部の点検・整備の後、燃料の劣化やエンジンへの影響を考慮して<Hl>燃料を抜き取ってから保管する</Hl>としています（出典：<a href={KINKI} className={A} target="_blank" rel="noopener noreferrer">国土交通省 近畿地方整備局「肩掛け式草刈機の安全対策マニュアル（案）」（PDF）</a>、2027年1月1日確認）。
       </p>
       <p>
         刈刃の点検については、農研機構が<Hl>刈刃の取付けネジは左ネジが多く、締め付けたつもりが緩めてしまうことがある</Hl>と注意を促しています（出典：<a href={NARO} className={A} target="_blank" rel="noopener noreferrer">農研機構「刈払機の事故を防止するために」（PDF）</a>、2026年11月21日確認）。本記事では、2つの資料の記載を手入れの時期ごとに並べ替えて整理します。
@@ -116,6 +116,64 @@ const data: KnowArticleData = {
     {
       title: "刈刃のひびや欠けは破片が飛ぶ原因になる",
       desc: "農研機構の資料では、刈刃にヒビが入ったり欠けたまま使用すると破片が飛んできて危険とし、異常があるときは新しい刈刃と交換するとしています。",
+    },
+  ],
+  extraSections: [
+    {
+      heading: "草刈機の調子が悪いときに見る箇所（症状別）",
+      body: (
+        <>
+        <p className="mt-4">
+          次の表は、近畿地方整備局のマニュアルに載っている代表的なトラブルシューティングの例です（出典：<a href={KINKI} className={A} target="_blank" rel="noopener noreferrer">国土交通省 近畿地方整備局「肩掛け式草刈機の安全対策マニュアル（案）」（PDF）</a>を加工して作成、2027年1月1日確認）。点検は、<Hl>エンジンを止め、冷えてから</Hl>行ってください。
+        </p>
+        <div className="overflow-x-auto mt-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr className="bg-[#f3f7f1]">
+                <th className="border px-2 py-2 text-left">症状</th>
+                <th className="border px-2 py-2 text-left">主に見る箇所</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td className="border px-2 py-2">エンジンが始動しない</td>
+                <td className="border px-2 py-2">燃料系統、点火プラグ関連、エアクリーナ</td>
+              </tr>
+              <tr>
+                <td className="border px-2 py-2">エンジンの回転が上がらない・安定しない</td>
+                <td className="border px-2 py-2">暖機不足、燃料フィルタ、エアクリーナ、オーバーヒート、マフラー関連、水の混入</td>
+              </tr>
+              <tr>
+                <td className="border px-2 py-2">刈刃が回転しない</td>
+                <td className="border px-2 py-2">刈刃の締め付け、刈草の詰まり、駆動系</td>
+              </tr>
+              <tr>
+                <td className="border px-2 py-2">刈刃の回転を調整できない</td>
+                <td className="border px-2 py-2">スロットルレバー、ワイヤー、燃料系統</td>
+              </tr>
+              <tr>
+                <td className="border px-2 py-2">エンジンが停止しない</td>
+                <td className="border px-2 py-2">停止スイッチ、電気系統</td>
+              </tr>
+              <tr>
+                <td className="border px-2 py-2">異音や振動がある</td>
+                <td className="border px-2 py-2">各部の締め付け・グリスアップ、刈刃の損傷、異物の付着、本体の歪み</td>
+              </tr>
+              <tr>
+                <td className="border px-2 py-2">異臭や煙が出る</td>
+                <td className="border px-2 py-2">油脂類の不足・漏れ、刈草の焦げ・燃焼、エンジン不良</td>
+              </tr>
+            </tbody>
+          </table>
+          <p className="text-xs mt-2 text-gray-600">
+            機種ごとの詳しい手順は、取扱説明書のトラブルシューティングで確かめてください。
+          </p>
+        </div>
+        <p className="mt-4">
+          同マニュアルは、取扱説明書を見ても原因が分からず解決しない場合は、必ずサービス工場などに修理を依頼し、<Hl>故障した状態で作業を続けない</Hl>よう求めています。
+        </p>
+        </>
+      ),
     },
   ],
   stepsHeading: "使用後に行う4つの手入れの手順",
@@ -174,6 +232,10 @@ const data: KnowArticleData = {
     {
       q: "冬の間しまっておくときはどうすればよいですか？",
       a: "近畿地方整備局のマニュアルでは、使用後に長期間保管する場合は、各部の点検・整備の後、燃料の劣化やエンジンへの影響を考慮して燃料を抜き取ってから保管するとしています。",
+    },
+    {
+      q: "草刈機の回転が上がらないときは、どこを見ればよいですか？",
+      a: "近畿地方整備局のマニュアルでは、主な箇所として、暖機不足、燃料フィルタ、エアクリーナ、オーバーヒート、マフラー関連、水の混入を挙げています。燃料フィルタは使用時間により汚れやホコリで詰まることがあるため、燃料タンクの内部から引き出して確認し、清掃します。",
     },
     {
       q: "刈刃の目立ては自分でできますか？",

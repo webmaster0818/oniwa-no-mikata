@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "hanamizuki-teire",
   published: "2026-11-01",
-  updatedLabel: "2026年11月1日",
+  updatedLabel: "2027年1月1日",
   h1: "ハナミズキの剪定時期は1月下旬〜3月｜花芽を残す切り方と夏の乾燥・枯れ込みへの注意",
   breadcrumbLabel: "ハナミズキの剪定と手入れ",
   tagChips: ["ハナミズキ", "花木", "落葉樹", "剪定時期", "花芽"],
@@ -41,7 +41,7 @@ const data: KnowArticleData = {
         花芽が枝先に付くということは、<Hl>冬に枝先を切りそろえると、その分の花が咲かなくなる</Hl>ということです。冬の剪定は、枝先を切り詰めるのではなく、不要な枝を付け根から抜く作業が中心になります。
       </p>
       <p>
-        また、埼玉県の街路樹剪定マニュアルでは、ハナミズキの特性として「夏の高温乾燥に注意、枯れやすい」と書かれています（出典：<a href="https://www.pref.saitama.lg.jp/documents/4144/gairozyusenntei2.pdf" className={A} target="_blank" rel="noopener noreferrer">埼玉県「街路樹剪定マニュアル 7. 主要街路樹の管理・剪定方法等」（PDF）</a>、2026年11月1日確認）。本記事では、剪定の時期と切り方に加えて、夏の乾燥への備えや施肥の時期など、ハナミズキを弱らせないための手入れを整理します。
+        また、埼玉県の街路樹剪定マニュアルでは、ハナミズキの特性として「夏の高温乾燥に注意、枯れやすい」と書かれています（出典：<a href="https://www.pref.saitama.lg.jp/documents/4144/gairozyusenntei2.pdf" className={A} target="_blank" rel="noopener noreferrer">埼玉県「街路樹剪定マニュアル 7. 主要街路樹の管理・剪定方法等」（PDF）</a>、2026年11月1日確認）。植える時期は、大和市の園芸相談の事例では<Hl>葉の落ちている12月〜3月上旬頃まで</Hl>としています（出典：<a href="https://www.city.yamato.lg.jp/material/files/group/26/000050757.pdf" className={A} target="_blank" rel="noopener noreferrer">大和市 園芸相談の事例《庭木》（PDF）</a>、2027年1月1日確認）。本記事では、剪定の時期と切り方に加えて、夏の乾燥への備えや施肥の時期など、ハナミズキを弱らせないための手入れを整理します。
       </p>
     </>
   ),
@@ -78,6 +78,95 @@ const data: KnowArticleData = {
     {
       title: "肥料は3〜4月に、根元にドーナツ状に",
       desc: "福井県の「緑と花のQ＆A」では、ハナミズキの施肥について、3〜4月に根元へドーナツ状にばら撒き、撒いた所を耕して土と混ぜると良いと回答しています。幹のすぐ近くではなく、枝が広がる範囲の下あたりに撒くイメージです。肥料の量は製品の表示に従ってください。",
+    },
+  ],
+  extraSections: [
+    {
+      heading: "ハナミズキを植える時期と、花が咲くまでの年数",
+      body: (
+        <>
+        <p className="mt-4">
+          大和市の園芸相談の事例では、ハナミズキの植える時期を<Hl>葉の落ちている12月〜3月上旬頃まで</Hl>としています。植え穴は鉢の3倍以上の大きさに掘り、下に堆肥・化成肥料・油粕を混ぜて入れ、その上に土を6cmくらいかぶせてから苗を植え、盛り土を少し高めにして支柱を立てると回答しています（出典：<a href="https://www.city.yamato.lg.jp/material/files/group/26/000050757.pdf" className={A} target="_blank" rel="noopener noreferrer">大和市 園芸相談の事例《庭木》（PDF）</a>、2027年1月1日確認）。
+        </p>
+        <p className="mt-4">
+          同じ資料では、<Hl>地植えの場合、4〜5年は花が咲かず、根張りが安定してから咲く</Hl>とし、咲き出す大きさの目安を、地植えで高さ1.5〜2mくらい、鉢植えで50〜60cmとしています。植えて数年で花がなくても、すぐに失敗とは考えず、冬の剪定で枝先を切っていないかを先に確かめてください。
+        </p>
+        <p className="mt-4">
+          鉢植えは、8〜10号くらいの深い鉢を使い、鉢土の表面が乾いたらたっぷり水を与え、3〜5年に一度植え替えるとしています。
+        </p>
+        </>
+      ),
+    },
+    {
+      heading: "花が咲かない・枯れる・大きくなりすぎたときの対処",
+      body: (
+        <>
+        <p className="mt-4">
+          次の表は、大和市と新潟県都市緑花センターの相談への回答を、困りごとごとに並べ替えたものです（出典：<a href="https://www.city.yamato.lg.jp/material/files/group/26/000050757.pdf" className={A} target="_blank" rel="noopener noreferrer">大和市 園芸相談の事例《庭木》（PDF）</a>、<a href="https://www.greenery-niigata.or.jp/useful/qa/system/detail.php?plant_id=503" className={A} target="_blank" rel="noopener noreferrer">新潟県都市緑花センター「植物Q&amp;Aシステム ハナミズキ」</a>、いずれも2027年1月1日確認）。
+        </p>
+        <div className="overflow-x-auto mt-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr className="bg-[#f3f7f1]">
+                <th className="border px-2 py-2 text-left">困りごと</th>
+                <th className="border px-2 py-2 text-left">回答の内容</th>
+                <th className="border px-2 py-2 text-left">出典</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td className="border px-2 py-2">花が咲かない（剪定）</td>
+                <td className="border px-2 py-2">冬の剪定で先端を切らない。剪定はあまりせず、込んでいる所を抜く程度にし、伸び過ぎる場合は切り戻す</td>
+                <td className="border px-2 py-2">大和市</td>
+              </tr>
+              <tr>
+                <td className="border px-2 py-2">花が咲かない（肥料）</td>
+                <td className="border px-2 py-2">栄養が良すぎても悪すぎても花付きは悪くなる。肥料の多い場所では、根元のまわり70〜80cmくらいにシャベルを挿し、軽く根を切る</td>
+                <td className="border px-2 py-2">緑花センター</td>
+              </tr>
+              <tr>
+                <td className="border px-2 py-2">花が咲かない（植えて4〜5年たった庭植え）</td>
+                <td className="border px-2 py-2">6〜7月頃に根切りをすると、開花を促す</td>
+                <td className="border px-2 py-2">大和市</td>
+              </tr>
+              <tr>
+                <td className="border px-2 py-2">10年以上たった木が枯れた</td>
+                <td className="border px-2 py-2">根の病気、夏の乾燥、排水不良が考えられる。枯れた木の根を掘り上げると分かる</td>
+                <td className="border px-2 py-2">大和市</td>
+              </tr>
+              <tr>
+                <td className="border px-2 py-2">弱って枯れが目立つ</td>
+                <td className="border px-2 py-2">風と乾燥が主な原因と判断。砂だけの土で風当たりの強い場所は植栽に向かない</td>
+                <td className="border px-2 py-2">緑花センター</td>
+              </tr>
+              <tr>
+                <td className="border px-2 py-2">葉に白い粉が付く</td>
+                <td className="border px-2 py-2">うどんこ病。殺菌剤をまんべんなく散布し、落葉後の葉は片付ける</td>
+                <td className="border px-2 py-2">緑花センター</td>
+              </tr>
+              <tr>
+                <td className="border px-2 py-2">大きくしたくない</td>
+                <td className="border px-2 py-2">毎年少しずつ剪定すれば、コンパクトに仕立てられる</td>
+                <td className="border px-2 py-2">大和市</td>
+              </tr>
+              <tr>
+                <td className="border px-2 py-2">高さ2mくらいで幹を切った（強剪定・芯止め）</td>
+                <td className="border px-2 py-2">太い枝と向きの良い枝を5〜6本残し、ほかの新芽は切る。花が付くまで時間がかかる</td>
+                <td className="border px-2 py-2">緑花センター</td>
+              </tr>
+              <tr>
+                <td className="border px-2 py-2">夏前に枝が屋根にかかった</td>
+                <td className="border px-2 py-2">剪定は落葉している休眠期がよいが、少しばかりの枝先ならいつでもよい。秋になると花芽がよく分かる</td>
+                <td className="border px-2 py-2">緑花センター</td>
+              </tr>
+            </tbody>
+          </table>
+          <p className="text-xs mt-2 text-gray-600">
+            出典欄の「緑花センター」は新潟県都市緑花センターです。それぞれの相談者の庭の状態に対する回答です。薬剤は、ハナミズキに使えるものを製品ラベルで確かめてください。
+          </p>
+        </div>
+        </>
+      ),
     },
   ],
   stepsHeading: "ハナミズキの年間の手入れ（4つの手順）",
@@ -151,6 +240,10 @@ const data: KnowArticleData = {
     {
       q: "夏に葉が縮れて、枝先が枯れてきました。",
       a: "埼玉県の街路樹剪定マニュアルでは、ハナミズキの特性として「夏の高温乾燥に注意、枯れやすい」とされています。雨が少ない時期が続いた場合は乾燥の影響が考えられます。水やりをして様子を見て、枯れた枝は冬の剪定で生きている部分との分かれ目から取り除いてください。",
+    },
+    {
+      q: "ハナミズキを植える時期はいつですか？",
+      a: "大和市の園芸相談の事例では、葉の落ちている12月〜3月上旬頃までに植えるとしています。適期の前に苗を買った場合は、鉢を崩さずに少し大きめの鉢へ植え替えておき、葉が落ちてから地植えにするとよいと回答しています。",
     },
     {
       q: "肥料はいつあげればよいですか？",

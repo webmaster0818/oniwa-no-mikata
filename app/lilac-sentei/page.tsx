@@ -83,7 +83,7 @@ const table = (
 const data: KnowArticleData = {
   slug: "lilac-sentei",
   published: "2026-11-22",
-  updatedLabel: "2026年11月22日",
+  updatedLabel: "2027年1月1日",
   h1: "ライラックの剪定｜冬に花芽を確かめて不要枝を整理し、強い剪定は花の後に。若木は強く切らない",
   breadcrumbLabel: "ライラックの剪定",
   tagChips: ["ライラック", "ムラサキハシドイ", "花木", "剪定時期", "花芽"],
@@ -93,7 +93,7 @@ const data: KnowArticleData = {
   lead: (
     <>
       <p className="mb-4">
-        ライラックの剪定について、大和市の園芸相談の事例では、<Hl>冬の間に花芽を確認して不要枝を整理し、花後に強い剪定をする</Hl>と回答しています。あわせて、普通は2〜3本植えにして、剪定は自然な感じで仕立てるとしています（出典：<a href={YAMATO} className={A} target="_blank" rel="noopener noreferrer">大和市 園芸相談の事例《庭木》（PDF）</a>、2026年11月22日確認）。
+        ライラックの剪定について、大和市の園芸相談の事例では、<Hl>冬の間に花芽を確認して不要枝を整理し、花後に強い剪定をする</Hl>と回答しています。あわせて、普通は2〜3本植えにして、剪定は自然な感じで仕立てるとしています（出典：<a href={YAMATO} className={A} target="_blank" rel="noopener noreferrer">大和市 園芸相談の事例《庭木》（PDF）</a>、2026年11月22日確認）。新潟県都市緑花センターも、木をあまり大きくしたくないという相談に、<Hl>花が咲いた後に、葉の出ている部分から切る</Hl>と回答しています（出典：<a href="https://www.greenery-niigata.or.jp/useful/qa/system/detail.php?plant_id=684" className={A} target="_blank" rel="noopener noreferrer">新潟県都市緑花センター「植物Q&amp;Aシステム ライラック」</a>、2027年1月1日確認）。
       </p>
       <p>
         本記事では、この回答に、札幌市博物館活動センターによるライラックの解説と、山形県園芸試験場の試験報告を照合し、庭のライラックの剪定を整理します。
@@ -128,6 +128,64 @@ const data: KnowArticleData = {
     {
       title: "若木は樹勢を育てる",
       desc: "山形県園芸試験場の報告では、幼木時は樹勢が弱く、定植後2年間は放任し、3年目に弱枝を整理する程度にとどめて樹勢を強めることが重要としています。",
+    },
+  ],
+  extraSections: [
+    {
+      heading: "花の直後に切る理由と、古い枝・枯れ枝の切り方",
+      body: (
+        <>
+        <p className="mt-4">
+          アイオワ州立大学の解説では、ライラックは<Hl>春の花が終わって間もない夏の半ばに、翌年の花芽を作る</Hl>ため、花の直後が剪定に最もよい時期だとしています。枝先を刈りそろえるのではなく、選んだ枝を付け根から、または株元から抜く切り方が向くとしています（出典：<a href="https://yardandgarden.extension.iastate.edu/how-to/growing-lilacs-home-garden" className={A} target="_blank" rel="noopener noreferrer">アイオワ州立大学「Growing Lilacs in the Home Garden」（英語）</a>、2027年1月1日確認）。同大学の資料はアメリカ・アイオワ州の気候を前提にしたものです。日本では月の目安をそのまま当てはめず、花が終わった時期を基準にしてください。
+        </p>
+        <div className="overflow-x-auto mt-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr className="bg-[#f3f7f1]">
+                <th className="border px-2 py-2 text-left">困りごと</th>
+                <th className="border px-2 py-2 text-left">切り方</th>
+                <th className="border px-2 py-2 text-left">出典</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td className="border px-2 py-2">花付きが良くない</td>
+                <td className="border px-2 py-2">花は新しく出た枝の先端に付く。新芽が育たない、または切り落とした場合に花付きが悪くなる</td>
+                <td className="border px-2 py-2">緑花センター</td>
+              </tr>
+              <tr>
+                <td className="border px-2 py-2">咲き終わった花が残っている</td>
+                <td className="border px-2 py-2">花房の付け根、いちばん上の葉のすぐ上で切り取る。種を作らせず、翌年の花芽に養分を回せる</td>
+                <td className="border px-2 py-2">アイオワ州立大学</td>
+              </tr>
+              <tr>
+                <td className="border px-2 py-2">木が大きくなり、古い枝が増えた</td>
+                <td className="border px-2 py-2">3〜5年ごとに、いちばん古く太い枝を株元から15〜20cmくらいの位置で切る。花の直後か冬の終わりに行う。冬の終わりに切ると、その春の花の一部は減る</td>
+                <td className="border px-2 py-2">アイオワ州立大学</td>
+              </tr>
+              <tr>
+                <td className="border px-2 py-2">細い枝の枯れ込みが多い</td>
+                <td className="border px-2 py-2">葉が付いていない枝は、分かれ目まで戻った位置で切ってよい</td>
+                <td className="border px-2 py-2">緑花センター</td>
+              </tr>
+              <tr>
+                <td className="border px-2 py-2">根元から新芽が出ている</td>
+                <td className="border px-2 py-2">次の幹にするため、大切に育てておくほうがよい</td>
+                <td className="border px-2 py-2">緑花センター</td>
+              </tr>
+              <tr>
+                <td className="border px-2 py-2">毎年同じ大きさに保ちたい</td>
+                <td className="border px-2 py-2">花の後に剪定するが、毎年同じ大きさにすることはできない</td>
+                <td className="border px-2 py-2">緑花センター</td>
+              </tr>
+            </tbody>
+          </table>
+          <p className="text-xs mt-2 text-gray-600">
+            出典欄の「緑花センター」は新潟県都市緑花センターです。株元からの位置は、原文の6〜8インチをセンチに直した値です。
+          </p>
+        </div>
+        </>
+      ),
     },
   ],
   stepsHeading: "ライラックを剪定する4つの手順",
@@ -190,6 +248,10 @@ const data: KnowArticleData = {
     {
       q: "植えたばかりのライラックは剪定したほうがよいですか？",
       a: "山形県園芸試験場の報告では、幼木時は樹勢が弱いため、定植後2年間は放任し、3年目に弱枝を整理する程度にとどめて樹勢を強めることが重要としています。",
+    },
+    {
+      q: "ライラックの花が終わったら、花がらは切ったほうがよいですか？",
+      a: "アイオワ州立大学の解説では、花がらを早めに取ると翌年の花が多くなることが多いとしています。花房の付け根、いちばん上の葉のすぐ上で切ります。取り切れなくても、翌年以降も花は咲くとしています。",
     },
     {
       q: "ライラックはどのくらいの大きさになりますか？",

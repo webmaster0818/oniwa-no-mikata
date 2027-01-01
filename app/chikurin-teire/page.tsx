@@ -65,7 +65,7 @@ const table = (
 const data: KnowArticleData = {
   slug: "chikurin-teire",
   published: "2026-11-27",
-  updatedLabel: "2026年11月27日",
+  updatedLabel: "2027年1月1日",
   h1: "竹林の手入れ｜伐る時期は10〜12月。古い竹から伐り、立てておく本数を保つ",
   breadcrumbLabel: "竹林の手入れ",
   tagChips: ["竹林", "竹", "伐竹", "放置竹林", "整理伐"],
@@ -78,7 +78,7 @@ const data: KnowArticleData = {
         竹林の手入れは、<Hl>10月〜12月ごろに、古い竹から伐る</Hl>のが基本です。香川県の「竹林の整備指針」は、夏は竹が盛んに同化作用を行い地下茎も伸びている時期で、伐竹後に雑草も茂りやすいため夏の伐竹は避けたいとし、10月上旬〜12月上旬に伐竹するのが望ましいとしています。マダケやモウソウチクのような太竹種では、<Hl>3〜4年生の竹を毎年伐る</Hl>のが望ましいとしています（出典：<a href={KAGAWA} className={A} target="_blank" rel="noopener noreferrer">香川県「竹林の整備指針」（PDF）</a>、2026年11月27日確認）。
       </p>
       <p>
-        環境省の資料も、竹林の管理では<Hl>立竹密度をどう管理するかが重要</Hl>だとしています（出典：<a href={ENV} className={A} target="_blank" rel="noopener noreferrer">環境省「竹林整備における整理伐と目的にそった栽培技術の導入」（PDF）</a>、同日確認）。
+        環境省の資料も、竹林の管理では<Hl>立竹密度をどう管理するかが重要</Hl>だとしています（出典：<a href={ENV} className={A} target="_blank" rel="noopener noreferrer">環境省「竹林整備における整理伐と目的にそった栽培技術の導入」（PDF）</a>、同日確認）。林野庁の資料も、親竹の伐採は、<Hl>たけのこが育つ春から初夏を避けた時期に行うことが望ましい</Hl>としています（出典：<a href="https://www.rinya.maff.go.jp/j/tokuyou/take-riyou/attach/pdf/index-3.pdf" className={A} target="_blank" rel="noopener noreferrer">林野庁「竹の利活用推進に向けて」（平成30年10月・PDF）</a>、2027年1月1日確認）。
       </p>
     </>
   ),
@@ -111,6 +111,56 @@ const data: KnowArticleData = {
     {
       title: "等間隔にこだわらない",
       desc: "香川県は、地下茎は縦横に走っているため等間隔にそろえるのは容易でなく、伐って広い間隔ができる場合は多少古い竹でも残す方がよいとしています。",
+    },
+  ],
+  extraSections: [
+    {
+      heading: "放置した竹林は、伐った後も数年は竹が生えてくる",
+      body: (
+        <>
+        <p className="mt-4">
+          林野庁の資料では、管理されていない竹林には枯れた竹も含めて1haあたり1万本以上が生えていることがあり、<Hl>伐採した後に再生してくる竹は、それより多くなることもある</Hl>としています。竹は地下茎に養分を蓄えているためです。毎年伐り続けても数年間は生え、伐採後6年目でも相当な数の新しい竹が生える場合があるため、数年間は伐採を続けるなどの対応が必要だとしています（出典：<a href="https://www.rinya.maff.go.jp/j/tokuyou/take-riyou/attach/pdf/index-3.pdf" className={A} target="_blank" rel="noopener noreferrer">林野庁「竹の利活用推進に向けて」（平成30年10月・PDF）</a>、2027年1月1日確認）。
+        </p>
+        <div className="overflow-x-auto mt-4">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr className="bg-[#f3f7f1]">
+                <th className="border px-2 py-2 text-left">項目</th>
+                <th className="border px-2 py-2 text-left">林野庁の資料の記載</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td className="border px-2 py-2">伐る竹の年齢と季節</td>
+                <td className="border px-2 py-2">竹材をとるマダケ林では、4〜5年生を秋に伐る。古い竹や枯れた竹も一緒に片付ける</td>
+              </tr>
+              <tr>
+                <td className="border px-2 py-2">管理された竹林の本数</td>
+                <td className="border px-2 py-2">太い竹材をとるマダケ林は6,000本／ha程度。モウソウチク林は、たけのこと竹材の両方なら4,000〜5,000本／ha程度、たけのこ中心なら2,000〜3,000本／ha</td>
+              </tr>
+              <tr>
+                <td className="border px-2 py-2">放置された竹林の本数</td>
+                <td className="border px-2 py-2">枯れた竹も含め、マダケ林で10,000〜20,000本／ha、モウソウチク林で10,000〜12,000本／ha程度</td>
+              </tr>
+              <tr>
+                <td className="border px-2 py-2">地下茎の伸び</td>
+                <td className="border px-2 py-2">1年間で2〜3m程度。最大で7〜8mに達するという報告がある</td>
+              </tr>
+              <tr>
+                <td className="border px-2 py-2">地下茎の寿命</td>
+                <td className="border px-2 py-2">10年程度。たけのこを出す力は3〜4年目が高く、5年目を過ぎると落ちる</td>
+              </tr>
+            </tbody>
+          </table>
+          <p className="text-xs mt-2 text-gray-600">
+            林野庁の資料を加工して作成しました。1haは10,000㎡です。伐る竹の年齢は、香川県の指針では3〜4年生、林野庁の資料では4〜5年生としており、資料によって差があります。
+          </p>
+        </div>
+        <p className="mt-4">
+          竹林をやめて別の木を植える場合も、再び竹林に戻らないように、継続した見回りと管理が欠かせないとしています。
+        </p>
+        </>
+      ),
     },
   ],
   stepsHeading: "放置した竹林を整える6つの手順（整理伐）",
@@ -184,6 +234,10 @@ const data: KnowArticleData = {
     {
       q: "竹は何本くらい残せばよいですか？",
       a: "目的と竹の種類で異なります。環境省の資料では、竹材林のモウソウチク中径林で6,000〜7,000本/ha、マダケ中径竹林で8,000〜10,000本/ha、タケノコ栽培林は成長期に2,100〜3,450本/ha（一坪に1本前後）が目安です。",
+    },
+    {
+      q: "竹を全部伐れば、もう生えてきませんか？",
+      a: "林野庁の資料では、竹は地下茎に養分を蓄えているため、地上の部分を伐った後も新しい竹が生えるとしています。毎年伐り続けても数年間は生え、6年目でも相当な数が生える場合があるため、数年間は伐採を続けるなどの対応が必要です。",
     },
     {
       q: "竹林を毎年手入れできない場合はどうすればよいですか？",
