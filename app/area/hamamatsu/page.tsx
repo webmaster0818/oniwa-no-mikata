@@ -705,7 +705,7 @@ export default function AreaHamamatsuPage() {
             <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
               <li className="leading-loose">太さ5cm未満・長さ60cm未満の剪定枝は、ひもで束ねて「もえるごみ」に出せます（袋不要）。太さ5cm以上または長さ60cm以上は集積所に出せません。</li>
               <li className="leading-loose">量が多いときは、家庭から出る落ち葉・刈り草・枝（太さ15cm、長さ1mまで）を市内10か所の「みどりのリサイクル」に持ち込めます。1回の持ち込みは軽トラック1台程度までで、事業活動で生じたものは持ち込めません。</li>
-              <li className="leading-loose">11月・12月は4会場で通常開催に加えて臨時開催があります（8時30分から16時00分）。</li>
+              <li className="leading-loose">令和8年11月・12月は、4会場で通常開催に加えて臨時開催がありました。令和9年1月以降は通常開催のみです。</li>
             </ul>
             <p className="text-xs md:text-sm leading-relaxed text-[#6b7563] mb-3">
               出典：<a href="https://www.city.hamamatsu.shizuoka.jp/ippai/gomi/dashikata/dashikata/deteil.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">浜松市「分別区分一覧」</a>、<a href="https://www.city.hamamatsu.shizuoka.jp/ippai/gomi/recycle/midori_recycle.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">浜松市「みどりのリサイクル」</a>（いずれも2026年11月1日確認）

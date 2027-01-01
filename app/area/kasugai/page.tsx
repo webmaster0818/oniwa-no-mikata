@@ -704,7 +704,7 @@ export default function AreaKasugaiPage() {
             <h2 className="text-lg md:text-xl font-bold text-[#33402f] mb-4 leading-snug">春日井市の都市緑化推進事業補助金（市の公式情報）</h2>
             <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-[#4a5443] mb-4">
               <li className="leading-loose">民有地の緑化に補助があり、生垣設置は延長15メートル以上の緑化工事が対象です。接道延長の割合50%以上と、1メートルあたり2本以上・地面から0.9メートルの高さが要件です。</li>
-              <li className="leading-loose">補助は対象経費の2分の1以内（上限200万円）で、生垣は延長1メートルあたり5千円の範囲内です。受付は4月1日から12月28日までで、申請の前に公園緑地課への事前相談が必要です。</li>
+              <li className="leading-loose">補助は対象経費の2分の1以内（上限200万円）で、生垣は延長1メートルあたり5千円の範囲内です。受付は年度ごとに4月1日から12月28日までで、令和8年度の受付期間は終わっています。申請の前に公園緑地課への事前相談が必要です。</li>
             </ul>
             <p className="text-xs md:text-sm leading-relaxed text-[#6b7563] mb-3">
               出典：<a href="https://www.city.kasugai.lg.jp/shisei/machi/park/1024026.html" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">都市緑化推進事業補助金｜春日井市公式ホームページ</a>（2026年11月11日確認）
