@@ -106,6 +106,7 @@ const data: KnowArticleData = {
     { q: "鉢植えのジャスミンはどのくらいの大きさになりますか？", a: "1.2〜1.5mほどに収まるのが普通で、剪定で整えられます。" },
   ],
   related: [
+    { href: "/carolina-jasmine-sodatekata/", label: "カロライナジャスミンの育て方", desc: "花後の剪定と毒性の注意" },
     { href: "/mokkoubara-sentei/", label: "モッコウバラの剪定", desc: "花後に切る枝の選び方" },
     { href: "/mandevilla-sodatekata/", label: "マンデビラの育て方", desc: "つるの誘引と冬越し" },
     { href: "/nouzenkazura-sentei/", label: "ノウゼンカズラの剪定", desc: "春に切るつる性の花木" },

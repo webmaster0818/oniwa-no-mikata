@@ -146,6 +146,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/santanka-sodatekata/", label: "サンタンカの育て方", desc: "酸性土と冬の温度" },
     {
       href: "/kaboku-kaika-teire/",
       label: "花木の開花を良くする手入れ",

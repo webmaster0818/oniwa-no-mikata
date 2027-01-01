@@ -149,6 +149,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/guava-sodatekata/", label: "グァバの育て方", desc: "冬の温度と、低く保つ剪定" },
     {
       href: "/yuzu-sentei/",
       label: "柚子（ユズ）の剪定",

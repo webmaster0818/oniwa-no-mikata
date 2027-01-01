@@ -105,6 +105,7 @@ const data: KnowArticleData = {
     { q: "チェッカーベリーはどう増やしますか？", a: "根を切り分けて植えるか、種をまきます。" },
   ],
   related: [
+    { href: "/erica-sodatekata/", label: "エリカの育て方", desc: "花の直後の浅い剪定と夏越し" },
     { href: "/hikage-niwa-shokusai/", label: "日陰の庭の植栽", desc: "日当たり別の植物の選び方" },
     { href: "/tamaryu-uekata/", label: "タマリュウの植え方", desc: "地面を覆う植物の間隔" },
     { href: "/kalmia-sodatekata/", label: "カルミアの育て方", desc: "酸性の土と花後の剪定" },

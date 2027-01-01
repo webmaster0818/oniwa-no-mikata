@@ -106,6 +106,7 @@ const data: KnowArticleData = {
     { q: "鉢植えで育てられますか？", a: "育てられます。寒い地域では、冬に明るく涼しい室内へ移します。" },
   ],
   related: [
+    { href: "/jaboticaba-sodatekata/", label: "ジャボチカバの育て方", desc: "鉢植えの冬越しと、実がなるまでの年数" },
     { href: "/mimosa-sodatekata/", label: "ミモザの育て方", desc: "花後の剪定と秋に切らない理由" },
     { href: "/olive-niwaki-teire/", label: "オリーブの手入れ", desc: "大きくなりすぎる前の剪定" },
     { href: "/hibiscus-sentei/", label: "ハイビスカスの剪定", desc: "室内に取り込むときの切り詰め" },

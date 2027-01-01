@@ -194,6 +194,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/santanka-sodatekata/", label: "サンタンカの育て方", desc: "酸性土と冬の温度" },
     { href: "/pentas-sodatekata/", label: "ペンタスの育て方", desc: "晩春の植え付けと冬越し" },
     { href: "/rurimatsuri-sentei/", label: "ルリマツリの剪定", desc: "冬の終わりの切り戻しと、かぶれを防ぐ手袋" },
     { href: "/duranta-sodatekata/", label: "デュランタの育て方", desc: "5℃以上の冬越しと花後の剪定、実の毒" },

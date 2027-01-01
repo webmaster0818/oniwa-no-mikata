@@ -260,6 +260,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/guava-sodatekata/", label: "グァバの育て方", desc: "冬の温度と、低く保つ剪定" },
     { href: "/lychee-sodatekata/", label: "ライチの育て方", desc: "冬越しの温度と、実がなるまでの年数" },
     { href: "/biwa-sodatekata/", label: "びわの育て方", desc: "植える場所と年間の作業" },
     { href: "/kaju-niwaki-teire/", label: "庭の果樹の手入れの基本", desc: "実がならないときの見方" },

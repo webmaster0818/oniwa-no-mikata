@@ -104,6 +104,7 @@ const data: KnowArticleData = {
     { q: "カルーナは日陰でも育ちますか？", a: "半日陰でも育ちますが、花が最も多くなるのは日なたです。" },
   ],
   related: [
+    { href: "/erica-sodatekata/", label: "エリカの育て方", desc: "花の直後の浅い剪定と夏越し" },
     { href: "/lavender-sentei/", label: "ラベンダーの剪定", desc: "花後の切り戻しと切ってはいけない位置" },
     { href: "/azalea-sodatekata/", label: "アザレアの育て方", desc: "酸性の土を好むツツジ科の花木" },
     { href: "/asebi-sentei/", label: "アセビの剪定", desc: "ツツジ科の常緑低木" },

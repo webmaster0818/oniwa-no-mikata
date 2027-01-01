@@ -105,6 +105,7 @@ const data: KnowArticleData = {
     { q: "春になっても芽が出ません。枯れていますか？", a: "ザクロは芽が出るのが遅い木です。移植した木では、その年に芽が出ないこともあります。枝が生きていれば様子を見ます。" },
   ],
   related: [
+    { href: "/jaboticaba-sodatekata/", label: "ジャボチカバの育て方", desc: "鉢植えの冬越しと、実がなるまでの年数" },
     { href: "/lychee-sodatekata/", label: "ライチの育て方", desc: "冬越しの温度と、実がなるまでの年数" },
     { href: "/kaju-niwaki-teire/", label: "庭の果樹の手入れの基本", desc: "実がならないときの見方" },
     { href: "/sarusuberi-sentei/", label: "サルスベリの剪定", desc: "春に伸びた枝先に咲く花木" },
