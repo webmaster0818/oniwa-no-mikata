@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "zoen-uekiya-chigai",
   published: "2026-08-13",
-  updatedLabel: "2026年10月20日",
+  updatedLabel: "2027年1月2日",
   h1: "造園業者と植木屋の違い｜作業内容ごとの依頼先の選び方を解説",
   breadcrumbLabel: "造園業者と植木屋の違い",
   tagChips: ["造園業者", "植木屋", "庭師", "業者選び", "基礎知識"],
@@ -128,7 +128,7 @@ const data: KnowArticleData = {
       地域の事業者（植木屋・造園業者を含む）をご自身で比較して選びたい場合は、<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>のようなマッチング型が適しています。料金・口コミ・作業内容を一覧で比較できるため、<Hl>近隣で、特定の作業を、予算内で依頼できる事業者を探す</Hl>ことができます。自分で選ばずに紹介を受ける形では、<Link href="/agents/kakaku-oniwa/" className="text-[#2D7F3E] underline">価格.com お庭のお手入れ</Link>が依頼内容と地域から加盟店1社とマッチングする仕組みです。継続的な庭の管理まで見据える場合は、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>のような定期手入れに対応するサービスに、年間の手入れ計画を含めて相談する方法もあります。
     </p>,
     <p key="3">
-      庭のデザイン変更や構造物を含む工事は、造園・外構の実績がある業者への相談が基本です。お庭マスターのように、造園デザインの相談に対応するとされるサービスもあります。いずれの場合も、<Hl>複数の見積もりを取り、内訳と説明の丁寧さで比較する</Hl>という原則は共通です。各サービスの詳しい比較は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>を、神戸市での依頼は<Link href="/area/kobe/" className="text-[#2D7F3E] underline">神戸の庭業者まとめ</Link>をご参照ください。
+      庭のデザイン変更や構造物を含む工事は、造園・外構の実績がある業者への相談が基本です。どの業者に依頼する場合も、<Hl>複数の見積もりを取り、内訳と説明の丁寧さで比較する</Hl>という原則は共通です。各サービスの詳しい比較は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>を、神戸市での依頼は<Link href="/area/kobe/" className="text-[#2D7F3E] underline">神戸の庭業者まとめ</Link>をご参照ください。
     </p>,
   ],
   ctaHeading: "依頼先に迷った場合は、作業内容を伝えて比較することから始めてください",

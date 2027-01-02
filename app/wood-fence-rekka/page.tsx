@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "wood-fence-rekka",
   published: "2026-08-16",
-  updatedLabel: "2026年10月17日",
+  updatedLabel: "2027年1月2日",
   h1: "ウッドフェンスの劣化と交換判断｜傷みのサインと修理・交換の考え方",
   breadcrumbLabel: "ウッドフェンスの劣化と交換判断",
   tagChips: ["ウッドフェンス", "劣化のサイン", "修理と交換", "基礎知識"],
@@ -125,7 +125,7 @@ const data: KnowArticleData = {
       次のような状態の場合は、DIYの範囲を超えていると考え、業者にご相談ください。<Hl>（1）フェンス全体がぐらつく・傾いている、（2）柱の根元が腐食している、（3）基礎（コンクリート）の撤去・据え付けが必要、（4）補修箇所が多く部分修理を繰り返している、（5）高さがあり脚立作業が危険</Hl>といったケースです。柱や基礎に手を入れる工事は、水平・強度の確保に施工経験が求められる領域で、仕上がりが安全性に直結します。修理費用が交換費用に近づいている場合は、耐久性の高い素材への交換も含めて比較することが合理的です。
     </p>,
     <p key="2">
-      依頼先は、エクステリア・外構業者のほか、庭まわりをまとめて任せられる造園系サービスも選択肢です。<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>のような庭の困りごと全般に対応するサービスや、地域のフェンス施工・修理の事業者を比較できる<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>で相談できます。<Hl>フェンス全体と傷んだ箇所のアップの写真を添えて見積もりを取り、「修理の場合」と「交換の場合」の両方の提案をもらう</Hl>と判断しやすくなります。
+      依頼先は、エクステリア・外構業者のほか、庭まわりをまとめて任せられる造園系サービスも選択肢です。地域のフェンス施工・修理の事業者を比較したい場合は、<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>で相談できます。<Hl>フェンス全体と傷んだ箇所のアップの写真を添えて見積もりを取り、「修理の場合」と「交換の場合」の両方の提案をもらう</Hl>と判断しやすくなります。
     </p>,
     <p key="3">
       交換を機に、木製にこだわるか、メンテナンスの少ない素材や生垣に切り替えるかを見直す機会にもなります。目隠しや境界の手段ごとの特徴は<Link href="/ikegaki-fence-hikaku/" className="text-[#2D7F3E] underline">生垣とフェンスの比較</Link>で解説しています。フェンス沿いの植栽が絡んで施工の妨げになっている場合は、剪定・伐採とあわせて<Link href="/agents/sentei-110ban/" className="text-[#2D7F3E] underline">剪定110番</Link>のようなサービスに相談する方法もあります。福岡市周辺で依頼先を探す場合は<Link href="/area/fukuoka/" className="text-[#2D7F3E] underline">福岡の庭業者まとめ</Link>も参考にしてください。

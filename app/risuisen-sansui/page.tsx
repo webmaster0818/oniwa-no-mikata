@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "risuisen-sansui",
   published: "2026-08-19",
-  updatedLabel: "2026年10月17日",
+  updatedLabel: "2027年1月2日",
   h1: "立水栓・散水まわりの基礎知識｜構成・水はねと凍結への備え・相談先",
   breadcrumbLabel: "立水栓・散水まわりの基礎知識",
   tagChips: ["立水栓", "散水栓", "水やり", "基礎知識"],
@@ -125,7 +125,7 @@ const data: KnowArticleData = {
       相談先は作業内容で分かれます。<Hl>立水栓の新設・移設、給水管の分岐、水漏れの修理は水道の専門業者（指定給水装置工事事業者）に依頼します</Hl>。一方、水受けまわりの土間やタイル、砂利敷き、動線の舗装といった部分は外構・造園の業者が担当します。両方にまたがる工事では、外構業者が水道業者を手配する形になることが多く、計画段階で水まわりも含めて相談したい旨を伝えておくと、円滑に進みます。工事区分の考え方は<Link href="/niwa-reform-gaiko-chigai/" className="text-[#2D7F3E] underline">庭のリフォームと外構工事の違い</Link>で整理しています。
     </p>,
     <p key="2">
-      水栓まわりの足元がぬかるむ、庭全体の水はけが悪いといった相談は、造園業者が対応します。<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>や<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>のような庭全般を扱うサービスに相談すると、水はけの改善と合わせた提案を受けやすくなります。作業単位で近隣の事業者を比較したい場合は<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>が使えます。掲載各社の特徴は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の比較一覧</Link>にまとめています。
+      水栓まわりの足元がぬかるむ、庭全体の水はけが悪いといった相談は、造園業者が対応します。水栓の工事とあわせて水はけの改善も見てもらえるかを、見積もりの際に確かめてください。作業単位で近隣の事業者を比較したい場合は<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>が使えます。掲載各社の特徴は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の比較一覧</Link>にまとめています。
     </p>,
     <p key="3">
       水まわりは、庭全体に手を入れる時期にあわせて整えるのがもっとも効率的です。新築で庭を作るなら<Link href="/shinchiku-niwazukuri-junbi/" className="text-[#2D7F3E] underline">新築の庭づくりを業者に依頼する前の整理</Link>、中古住宅の既存設備を確認するなら<Link href="/chuko-jutaku-niwa-kakunin/" className="text-[#2D7F3E] underline">中古住宅購入時の庭の現状確認</Link>をあわせてご覧ください。地域の依頼先を探す場合は<Link href="/area/sendai/" className="text-[#2D7F3E] underline">仙台の庭業者まとめ</Link>などのエリアページが役立ちます。

@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "semai-niwa-layout",
   published: "2026-08-16",
-  updatedLabel: "2026年10月20日",
+  updatedLabel: "2027年1月2日",
   h1: "狭い庭のレイアウトの考え方｜限られたスペースを活かす庭づくりの基本",
   breadcrumbLabel: "狭い庭のレイアウトの考え方",
   tagChips: ["狭い庭", "レイアウト", "庭づくり", "基礎知識"],
@@ -128,7 +128,7 @@ const data: KnowArticleData = {
       木の整理から始める場合は、<Link href="/agents/sentei-110ban/" className="text-[#2D7F3E] underline">剪定110番</Link>（1本4,000円〜・税込の掲載料金）や<Link href="/agents/bassai-110ban/" className="text-[#2D7F3E] underline">伐採110番</Link>のような専門サービスに相談できます。<Hl>庭全体の写真を添えて「狭い庭を使いやすくしたい」という目的ごと伝える</Hl>と、単発の剪定にとどまらない提案を受けやすくなります。総額は木の本数・大きさで変わるため、無料見積もりでご確認ください。
     </p>,
     <p key="3">
-      植栽計画や床面の仕上げまで含めて相談したい場合は、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>や<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>のような庭全般に対応するサービス、地域の造園業者を比較できる<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>が選択肢になります。業者選びの基本は<Link href="/zoen-uekiya-chigai/" className="text-[#2D7F3E] underline">造園業者と植木屋の違い</Link>の記事も参考にしてください。横浜市周辺で依頼先を探す場合は<Link href="/area/yokohama/" className="text-[#2D7F3E] underline">横浜の庭業者まとめ</Link>もご覧ください。
+      植栽計画や床面の仕上げまで含めて相談したい場合は、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>のような庭全般に対応するサービス、地域の造園業者を比較できる<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>が選択肢になります。業者選びの基本は<Link href="/zoen-uekiya-chigai/" className="text-[#2D7F3E] underline">造園業者と植木屋の違い</Link>の記事も参考にしてください。横浜市周辺で依頼先を探す場合は<Link href="/area/yokohama/" className="text-[#2D7F3E] underline">横浜の庭業者まとめ</Link>もご覧ください。
     </p>,
   ],
   ctaHeading: "狭い庭の仕切り直しは専門業者への相談がおすすめです",

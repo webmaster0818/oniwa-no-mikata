@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/yamagata/";
-const UPDATED = "2026年12月25日";
-const UPDATED_ISO = "2026-12-25";
+const UPDATED = "2027年1月2日";
+const UPDATED_ISO = "2027-01-02";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -271,7 +271,7 @@ const compareRows: {
     name: "お庭マスター",
     type: "マッチング型",
     price: "剪定1本550円〜・伐採1本3,300円〜",
-    point: "経験10年以上の職人・施工後の保証あり",
+    point: "経験豊富な職人・施工後の保証あり",
   },
 ];
 

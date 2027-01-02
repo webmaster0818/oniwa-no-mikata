@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "niwa-reform-gaiko-chigai",
   published: "2026-08-16",
-  updatedLabel: "2026年10月19日",
+  updatedLabel: "2027年1月2日",
   h1: "庭のリフォームと外構工事の違い｜どの業者に何を依頼すべきか",
   breadcrumbLabel: "庭のリフォームと外構工事の違い",
   tagChips: ["庭リフォーム", "外構・エクステリア", "業者の選び方", "基礎知識"],
@@ -125,7 +125,7 @@ const data: KnowArticleData = {
       整理すると、<Hl>植栽・剪定・伐採・芝生・庭の手入れと再設計は造園・植木屋系、駐車場・門扉・フェンス・舗装など構造物の新設改修は外構・エクステリア系</Hl>が相談の中心になります。両方にまたがる場合は、中心となる工事を得意とする会社を軸に、もう一方の対応可否を確認すると進めやすくなります。造園業者と植木屋の違いと依頼先の選び方は<Link href="/zoen-uekiya-chigai/" className="text-[#2D7F3E] underline">造園業者と植木屋の違い</Link>で詳しく解説しています。
     </p>,
     <p key="2">
-      当サイトが主に扱っているのは「植物系」の領域です。庭木の剪定は<Link href="/agents/sentei-110ban/" className="text-[#2D7F3E] underline">剪定110番</Link>、伐採・抜根は<Link href="/agents/bassai-110ban/" className="text-[#2D7F3E] underline">伐採110番</Link>、庭全体の手入れや作り直しの相談は<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>や<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>が選択肢です。<Hl>庭のリフォームで「木を減らして管理を楽にしたい」という要望は、造園系サービスの得意分野</Hl>です。
+      当サイトが主に扱っているのは「植物系」の領域です。庭木の剪定は<Link href="/agents/sentei-110ban/" className="text-[#2D7F3E] underline">剪定110番</Link>、伐採・抜根は<Link href="/agents/bassai-110ban/" className="text-[#2D7F3E] underline">伐採110番</Link>、庭全体の手入れの相談は<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>や<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>が選択肢です。<Hl>庭のリフォームで「木を減らして管理を楽にしたい」という要望は、造園系サービスの得意分野</Hl>です。
     </p>,
     <p key="3">
       ウッドデッキ設置や砂利敷きなど作業単位の依頼は、地域の事業者を比較できる<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>で探す方法もあります。庭をコンクリートにする判断は<Link href="/niwa-doma-concrete/" className="text-[#2D7F3E] underline">庭をコンクリート・土間打ちにする判断</Link>、照明まわりの注意は<Link href="/garden-light-chui/" className="text-[#2D7F3E] underline">ガーデンライトと配線の注意点</Link>で解説しています。札幌市周辺で庭の手入れの依頼先を探す場合は<Link href="/area/sapporo/" className="text-[#2D7F3E] underline">札幌の庭業者まとめ</Link>も参考にしてください。

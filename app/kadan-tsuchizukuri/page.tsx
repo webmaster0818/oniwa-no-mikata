@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "kadan-tsuchizukuri",
   published: "2026-08-13",
-  updatedLabel: "2027年1月1日",
+  updatedLabel: "2027年1月2日",
   h1: "花壇の土づくりの基本｜土壌改良と植え付け前の準備をわかりやすく解説",
   breadcrumbLabel: "花壇の土づくりの基本",
   tagChips: ["花壇", "土づくり", "土壌改良", "ガーデニング", "基礎知識"],
@@ -237,7 +237,7 @@ const data: KnowArticleData = {
       業者に相談する際は、「何を植えたいか」「どのくらいの広さか」「現在の土の状態（写真）」を伝えると、打ち合わせが円滑に進みます。花壇の新設や土壌改良の料金は、広さ・土の状態・資材や残土処分の量によって大きく変わるため、<Hl>必ず複数の業者から現地調査を含む総額見積もりを取り、作業内容の内訳を比較する</Hl>ことをおすすめします。見積もりの見方の基本は、当サイトの見積もり解説記事も参考にしてください。
     </p>,
     <p key="3">
-      依頼先としては、<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>のように地域の事業者を料金や口コミで比較して選べるサービス、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>や<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>のように庭の手入れから造園の相談まで受けるサービスが選択肢になります。庭木の手入れとあわせて依頼すると効率的です。業者選びの全体像は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>を、名古屋市での依頼は<Link href="/area/nagoya/" className="text-[#2D7F3E] underline">名古屋の庭業者まとめ</Link>を参考にしてください。
+      依頼先としては、<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>のように地域の事業者を料金や口コミで比較して選べるサービス、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>のような庭の手入れのサービスが選択肢になります。庭木の手入れとあわせて依頼すると効率的です。業者選びの全体像は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>を、名古屋市での依頼は<Link href="/area/nagoya/" className="text-[#2D7F3E] underline">名古屋の庭業者まとめ</Link>を参考にしてください。
     </p>,
   ],
   ctaHeading: "土から整える花壇づくりは、専門業者への相談も選択肢です",

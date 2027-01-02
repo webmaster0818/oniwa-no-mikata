@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/hachioji/";
-const UPDATED = "2026年12月25日";
-const UPDATED_ISO = "2026-12-25";
+const UPDATED = "2027年1月2日";
+const UPDATED_ISO = "2027-01-02";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -190,22 +190,22 @@ const companies: AreaCompany[] = [
     catch: "剪定1本550円〜",
     name: "お庭マスター",
     officialUrl: "https://oniwa-master.info/",
-    image: "/images/oniwa-master-features.png",
+    image: "/images/oniwa-master-features-v2.png",
     intro: (
       <>
         お庭マスターは、職人品質のマッチング型サービスです。
-        <Hl>経験10年以上の職人が対応</Hl>
-        し、中間マージンをカットすることで
+        <Hl>経験豊富な職人が対応</Hl>
+        し、料金は
         <Hl>剪定1本550円〜・伐採1本3,300円〜</Hl>
-        という手頃な価格を実現しています。見積もり・出張は無料で、
+        です。公式サイトは価格を抑えられる理由として、加盟拠点を多く置いて現場までの移動コストを減らしていることを挙げています。見積もり・出張は無料で、
         <Hl>施工後の保証</Hl>
-        がある点も安心材料です。造園デザインの相談にも対応します。
+        がある点も安心材料です。庭木の植え替えや消毒、年間管理の相談にも対応します。
       </>
     ),
     recommend: [
       "経験豊富な職人に手頃な価格で依頼したい方",
       "施工後の保証があるサービスを選びたい方",
-      "剪定だけでなく庭のデザインまで相談したい方",
+      "剪定とあわせて消毒や庭掃除、年間管理も相談したい方",
     ],
     table: [
       { k: "剪定（1本あたり）", v: "550円〜", note: "樹種・高さで変動" },
@@ -259,7 +259,7 @@ const compareRows: {
     name: "お庭マスター",
     type: "マッチング型",
     price: "剪定1本550円〜・伐採1本3,300円〜",
-    point: "経験10年以上の職人・施工後の保証あり",
+    point: "経験豊富な職人・施工後の保証あり",
   },
   {
     slug: "kurashi-no-market",
@@ -675,7 +675,7 @@ export default function AreaHachiojiPage() {
             こうした庭では、木を切る前に、<Hl>一日のうちどの時間帯にどこへ日が当たるかを確認する</Hl>ことから始めます。日が当たる一角には残したい木や花を集め、日が当たらない場所には日陰に向く木や下草を置く、という配置の見直しです。日陰に向く植物の選び方は<Link href="/hikage-niwa-shokusai/" className="text-[#2D7F3E] underline">北向き・日陰の庭の植栽の考え方</Link>、地面を覆う下草の選び方は<Link href="/groundcover-erabikata/" className="text-[#2D7F3E] underline">グランドカバープランツの選び方</Link>にまとめています。日陰で湿りやすい場所は苔が広がりやすく、活かすか対策するかの判断は<Link href="/niwa-koke-taisaku/" className="text-[#2D7F3E] underline">庭の苔対策の基本</Link>を参考にしてください。今ある木を別の場所に動かせるかは<Link href="/niwaki-ishoku/" className="text-[#2D7F3E] underline">庭木の移植の解説記事</Link>で考え方をご確認いただけます。
           </p>
           <p className="leading-loose mb-4 text-[#4a5443]">
-            弱った木を枯れたと判断して切る前に、<Link href="/niwaki-kareta/" className="text-[#2D7F3E] underline">庭木が枯れたかどうかの見分け方</Link>を参考に、春の芽吹きまで様子を見てから判断することが基本です。それでも育たない木は、<Hl>無理に残すより、その場所の日当たりに合う木へ入れ替える</Hl>ほうが、その後の手入れの負担が軽くなります。入れ替えは伐採と抜根、処分、植え直しがひと続きの作業になるため、<Link href="/bassai-bakkon-chigai/" className="text-[#2D7F3E] underline">伐採と抜根の違い</Link>を理解したうえで、伐採110番のように処分まで一括で依頼できるサービスや、お庭マスターのように造園デザインの相談まで受け付けるサービスに、植え直しを含めて相談すると段取りが組みやすくなります。日陰に強く手入れの軽い木の候補は<Link href="/teire-raku-niwaki/" className="text-[#2D7F3E] underline">手入れが楽な庭木の選び方</Link>にまとめています。
+            弱った木を枯れたと判断して切る前に、<Link href="/niwaki-kareta/" className="text-[#2D7F3E] underline">庭木が枯れたかどうかの見分け方</Link>を参考に、春の芽吹きまで様子を見てから判断することが基本です。それでも育たない木は、<Hl>無理に残すより、その場所の日当たりに合う木へ入れ替える</Hl>ほうが、その後の手入れの負担が軽くなります。入れ替えは伐採と抜根、処分、植え直しがひと続きの作業になるため、<Link href="/bassai-bakkon-chigai/" className="text-[#2D7F3E] underline">伐採と抜根の違い</Link>を理解したうえで、伐採110番のように処分まで一括で依頼できるサービスや、お庭マスターのように庭木の植え替えの相談を受け付けるサービスに、植え直しを含めて相談すると段取りが組みやすくなります。日陰に強く手入れの軽い木の候補は<Link href="/teire-raku-niwaki/" className="text-[#2D7F3E] underline">手入れが楽な庭木の選び方</Link>にまとめています。
           </p>
 
           {/* 4 */}

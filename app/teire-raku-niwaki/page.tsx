@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 
 const data: KnowArticleData = {
   slug: "teire-raku-niwaki",
-  updatedLabel: "2026年10月20日",
+  updatedLabel: "2027年1月2日",
   h1: "手入れが楽な庭木の選び方｜植える前に考えたい5つのポイント",
   breadcrumbLabel: "手入れが楽な庭木の選び方",
   tagChips: ["庭木", "庭づくり", "シンボルツリー", "基礎知識"],
@@ -127,7 +127,7 @@ const data: KnowArticleData = {
       サイズの作り直しは剪定業者の領域で、当サイトの各社紹介ページ作成時の調査では、<Link href="/agents/sentei-110ban/" className="text-[#2D7F3E] underline">剪定110番</Link>（剪定1本4,000円〜・税込、出張費は地域により別途の場合ありとの掲載値）や<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>（剪定1本550円〜の掲載値）が庭木1本から対応しています。整理する場合は<Link href="/agents/bassai-110ban/" className="text-[#2D7F3E] underline">伐採110番</Link>のような伐採・抜根専門サービスが候補です。いずれも実際の総額は木の大きさ・状態で変わるため、見積もりで確認してください。
     </p>,
     <p key="3">
-      また、これから庭木を植える・植え替える場合も、樹種選びと配置の段階から造園に対応する業者（<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>は造園・デザインの相談にも対応）に相談すると、「植えた後の手入れまで見据えた庭」を最初から設計できます。業者ごとの特徴は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>で、東京都内での相談は<Link href="/area/tokyo/" className="text-[#2D7F3E] underline">東京の庭業者まとめ</Link>で確認できます。
+      また、これから庭木を植える・植え替える場合も、樹種選びと配置の段階から造園に対応する業者に相談すると、「植えた後の手入れまで見据えた庭」を最初から設計できます。業者ごとの特徴は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>で、東京都内での相談は<Link href="/area/tokyo/" className="text-[#2D7F3E] underline">東京の庭業者まとめ</Link>で確認できます。
     </p>,
   ],
   ctaHeading: "庭木の選び直し・作り直しは業者への相談を",
@@ -166,7 +166,7 @@ const data: KnowArticleData = {
     {
       href: "/agents/oniwa-master/",
       label: "お庭マスターの料金・対応",
-      desc: "剪定から造園・デザインの相談まで対応",
+      desc: "剪定・伐採から植え替え・年間管理まで対応",
     },
     {
       href: "/agents/",

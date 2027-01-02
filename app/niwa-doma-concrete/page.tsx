@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "niwa-doma-concrete",
   published: "2026-08-16",
-  updatedLabel: "2026年10月20日",
+  updatedLabel: "2027年1月2日",
   h1: "庭をコンクリート・土間打ちにする判断｜メリット・デメリットと検討の考え方",
   breadcrumbLabel: "庭をコンクリートにする判断",
   tagChips: ["庭のコンクリート化", "土間打ち", "雑草対策", "外構の基礎知識"],
@@ -122,7 +122,7 @@ const data: KnowArticleData = {
   proHeading: "業者への依頼の進め方",
   proParas: [
     <p key="1">
-      庭のコンクリート化は、<Hl>整地・残土処分・下地・打設まで含めて外構（エクステリア）業者や土間工事の専門業者に依頼する工事</Hl>です。あわせて発生しやすい庭木の伐採・抜根や庭石の撤去は、造園系のサービスでも対応しています。<Link href="/agents/bassai-110ban/" className="text-[#2D7F3E] underline">伐採110番</Link>のような伐採・抜根の専門サービスや、庭の困りごと全般に対応する<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>に、舗装前の庭の整理を相談する形が考えられます。
+      庭のコンクリート化は、<Hl>整地・残土処分・下地・打設まで含めて外構（エクステリア）業者や土間工事の専門業者に依頼する工事</Hl>です。あわせて発生しやすい庭木の伐採・抜根や庭石の撤去は、造園系のサービスでも対応しています。<Link href="/agents/bassai-110ban/" className="text-[#2D7F3E] underline">伐採110番</Link>のような伐採・抜根の専門サービスや、庭木の伐採や雑草の除去に対応する<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>に、舗装前の庭の整理を相談する形が考えられます。
     </p>,
     <p key="2">
       費用は面積・厚さ・下地の状態・重機の入りやすさなど条件によって大きく変わるため、<Hl>庭の写真と希望範囲を伝え、複数の見積もりで総額と内訳を比較する</Hl>ことをおすすめします。地域の外構・土間工事の事業者を比較したい場合は、<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>のようなマッチング型サービスも使えます。見積もりの見方の基本は<Link href="/niwa-mitsumori-mikata/" className="text-[#2D7F3E] underline">剪定・伐採の見積もりの見方</Link>の記事も参考になります。

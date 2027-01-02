@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/maebashi/";
-const UPDATED = "2026年12月25日";
-const UPDATED_ISO = "2026-12-25";
+const UPDATED = "2027年1月2日";
+const UPDATED_ISO = "2027-01-02";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -191,16 +191,16 @@ const companies: AreaCompany[] = [
     catch: "剪定1本550円〜",
     name: "お庭マスター",
     officialUrl: "https://oniwa-master.info/",
-    image: "/images/oniwa-master-features.png",
+    image: "/images/oniwa-master-features-v2.png",
     intro: (
       <>
         お庭マスターは、職人品質のマッチング型サービスです。
-        <Hl>経験10年以上の職人が対応</Hl>
-        し、中間マージンをカットすることで
+        <Hl>経験豊富な職人が対応</Hl>
+        し、料金は
         <Hl>剪定1本550円〜・伐採1本3,300円〜</Hl>
-        という手頃な価格を実現しています。見積もり・出張は無料で、
+        です。公式サイトは価格を抑えられる理由として、加盟拠点を多く置いて現場までの移動コストを減らしていることを挙げています。見積もり・出張は無料で、
         <Hl>施工後の保証</Hl>
-        がある点も安心材料です。木の状態に合わせた手入れの相談から、造園デザインまで対応します。
+        がある点も安心材料です。庭木の植え替えや消毒、年間管理の相談にも対応します。
       </>
     ),
     recommend: [
@@ -260,7 +260,7 @@ const compareRows: {
     name: "お庭マスター",
     type: "マッチング型",
     price: "剪定1本550円〜・伐採1本3,300円〜",
-    point: "経験10年以上の職人・施工後の保証あり",
+    point: "経験豊富な職人・施工後の保証あり",
   },
   {
     slug: "kurashi-no-market",

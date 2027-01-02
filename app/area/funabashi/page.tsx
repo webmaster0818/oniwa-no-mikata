@@ -4,8 +4,8 @@ import type { Metadata } from "next";
 
 const SITE = "https://oniwa-no-mikata.com";
 const PATH = "/area/funabashi/";
-const UPDATED = "2026年12月25日";
-const UPDATED_ISO = "2026-12-25";
+const UPDATED = "2027年1月2日";
+const UPDATED_ISO = "2027-01-02";
 
 // 後日ASP広告コードに差し替えるためのリンク枠。nullの間は公式サイトへ。
 const AFF: Record<string, string | null> = {
@@ -190,22 +190,22 @@ const companies: AreaCompany[] = [
     catch: "剪定1本550円〜",
     name: "お庭マスター",
     officialUrl: "https://oniwa-master.info/",
-    image: "/images/oniwa-master-features.png",
+    image: "/images/oniwa-master-features-v2.png",
     intro: (
       <>
         お庭マスターは、職人品質のマッチング型サービスです。
-        <Hl>経験10年以上の職人が対応</Hl>
-        し、中間マージンをカットすることで
+        <Hl>経験豊富な職人が対応</Hl>
+        し、料金は
         <Hl>剪定1本550円〜・伐採1本3,300円〜</Hl>
-        という手頃な価格を実現しています。見積もり・出張は無料で、
+        です。公式サイトは価格を抑えられる理由として、加盟拠点を多く置いて現場までの移動コストを減らしていることを挙げています。見積もり・出張は無料で、
         <Hl>施工後の保証</Hl>
-        がある点も安心材料です。造園デザインの相談にも対応します。
+        がある点も安心材料です。庭木の植え替えや消毒、年間管理の相談にも対応します。
       </>
     ),
     recommend: [
       "経験豊富な職人に手頃な価格で依頼したい方",
       "施工後の保証があるサービスを選びたい方",
-      "剪定だけでなく庭のデザインまで相談したい方",
+      "剪定とあわせて消毒や庭掃除、年間管理も相談したい方",
     ],
     table: [
       { k: "剪定（1本あたり）", v: "550円〜", note: "樹種・高さで変動" },
@@ -259,7 +259,7 @@ const compareRows: {
     name: "お庭マスター",
     type: "マッチング型",
     price: "剪定1本550円〜・伐採1本3,300円〜",
-    point: "経験10年以上の職人・施工後の保証あり",
+    point: "経験豊富な職人・施工後の保証あり",
   },
   {
     slug: "kurashi-no-market",
@@ -699,7 +699,7 @@ export default function AreaFunabashiPage() {
             残す場合は、<Hl>家の大きさに対してどこまで大きくするかを早めに決める</Hl>ことが基本です。植えて数年の木は骨格になる枝を選ぶ時期で、この時期に方向を決めておくと後の手入れが軽くなります。考え方は<Link href="/symboltree-teire/" className="text-[#2D7F3E] underline">シンボルツリーの手入れの基本</Link>と<Link href="/sentei-jiki/" className="text-[#2D7F3E] underline">庭木の剪定時期の基本</Link>、支柱の外し時は<Link href="/niwaki-shichu/" className="text-[#2D7F3E] underline">庭木の支柱の立て方の基本</Link>、肥料の与え方は<Link href="/niwaki-hiryo/" className="text-[#2D7F3E] underline">庭木の肥料の基本</Link>にまとめています。替える場合は、伐採と抜根、処分、植え直しがひと続きの作業になるため、<Link href="/kirikabu-hochi/" className="text-[#2D7F3E] underline">切り株の放置リスクの解説記事</Link>を参考に根まで取るかどうかを決め、伐採110番のように抜根と処分まで一括で依頼できるサービスに相談すると段取りを組みやすくなります。落ち葉の出方や手入れの負担で選び直す場合は<Link href="/ochiba-sukunai-niwaki/" className="text-[#2D7F3E] underline">落ち葉が少ない庭木の選び方</Link>が参考になります。
           </p>
           <p className="leading-loose mb-4 text-[#4a5443]">
-            増やす場合は、<Hl>隣家や道路、カーポートとの距離を含めた配置を先に決める</Hl>ことが、将来の手入れを左右します。分譲地は隣家との距離が近く、車を停める場所も決まっているため、<Link href="/shokusai-haichi-keikaku/" className="text-[#2D7F3E] underline">植栽の配置計画の立て方</Link>と<Link href="/carport-mawari-shokusai/" className="text-[#2D7F3E] underline">カーポートまわりの植栽の考え方</Link>、室外機の近くに植えるときの注意は<Link href="/shitsugaiki-shokusai/" className="text-[#2D7F3E] underline">室外機まわりの植栽の注意点</Link>を参考にしてください。造園デザインの相談まで受けるお庭マスターのようなサービスに、植え足しと手入れをまとめて相談する方法もあります。なお、分譲地の入口や区画の間にある共用の緑地は管理組合や自治会の管轄で、外構の保証が残っている間は建築会社や売主に確認してから手を入れると安心です。中古で購入した家の場合は、前の持ち主の手入れの跡を読み解くところから始める考え方を<Link href="/chuko-jutaku-niwa-kakunin/" className="text-[#2D7F3E] underline">中古住宅の庭の確認ポイント</Link>にまとめています。
+            増やす場合は、<Hl>隣家や道路、カーポートとの距離を含めた配置を先に決める</Hl>ことが、将来の手入れを左右します。分譲地は隣家との距離が近く、車を停める場所も決まっているため、<Link href="/shokusai-haichi-keikaku/" className="text-[#2D7F3E] underline">植栽の配置計画の立て方</Link>と<Link href="/carport-mawari-shokusai/" className="text-[#2D7F3E] underline">カーポートまわりの植栽の考え方</Link>、室外機の近くに植えるときの注意は<Link href="/shitsugaiki-shokusai/" className="text-[#2D7F3E] underline">室外機まわりの植栽の注意点</Link>を参考にしてください。庭木の植え替えや年間管理の相談を受けるお庭マスターのようなサービスに、植えた後の手入れまで含めて相談する方法もあります。なお、分譲地の入口や区画の間にある共用の緑地は管理組合や自治会の管轄で、外構の保証が残っている間は建築会社や売主に確認してから手を入れると安心です。中古で購入した家の場合は、前の持ち主の手入れの跡を読み解くところから始める考え方を<Link href="/chuko-jutaku-niwa-kakunin/" className="text-[#2D7F3E] underline">中古住宅の庭の確認ポイント</Link>にまとめています。
           </p>
 
           {/* 地域固有の公式情報（2026-11-04 確認） */}
