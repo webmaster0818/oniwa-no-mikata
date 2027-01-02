@@ -191,6 +191,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shibafu-sabibyo/", label: "芝生のさび病", desc: "オレンジ色の粉の見分け方と直し方" },
     { href: "/shibafu-iro/", label: "芝生の色で状態を見る", desc: "色が薄いときの確認" },
     {
       href: "/clover-zasso-taisaku/",

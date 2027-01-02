@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/dogrun-shibafu/", label: "ドッグランの芝生", desc: "傷みに強い芝と尿の跡の直し方" },
     { href: "/koganemushi-yochu-kujo/", label: "コガネムシの幼虫の駆除", desc: "根を食べる幼虫の取り方と予防" },
     {
       href: "/large-patch/",

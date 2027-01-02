@@ -175,6 +175,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shibafu-sabibyo/", label: "芝生のさび病", desc: "オレンジ色の粉の見分け方と直し方" },
     { href: "/shibafu-byoki/", label: "芝生の病気の見分け方", desc: "変色・枯れの原因の切り分け" },
     { href: "/large-patch/", label: "ラージパッチとは", desc: "春と秋に丸く茶色になる病気" },
     { href: "/shibafu-hiryo/", label: "芝生の肥料", desc: "量と時期の目安" },

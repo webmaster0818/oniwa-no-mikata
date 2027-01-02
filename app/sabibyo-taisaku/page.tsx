@@ -171,6 +171,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shibafu-sabibyo/", label: "芝生のさび病", desc: "オレンジ色の粉の見分け方と直し方" },
     { href: "/kaizukaibuki-sentei/", label: "カイヅカイブキの剪定", desc: "強く切らずに芽摘みで保つ針葉樹" },
     { href: "/niwaki-byogaichu/", label: "庭木の病害虫対策の基本", desc: "異変のサインの見つけ方" },
     { href: "/shibafu-byoki/", label: "芝生の病気", desc: "芝に出る病気の見分け方" },

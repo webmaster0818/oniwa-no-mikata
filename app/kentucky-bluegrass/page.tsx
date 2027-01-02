@@ -187,6 +187,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/dogrun-shibafu/", label: "ドッグランの芝生", desc: "傷みに強い芝と尿の跡の直し方" },
     {
       href: "/shibafu-towa/",
       label: "芝生とは",

@@ -185,6 +185,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/bakkon-jibunde/", label: "自分でする抜根", desc: "掘って抜ける太さと手順" },
     {
       href: "/chainsaw-mochikata/",
       label: "チェーンソーの持ち方",

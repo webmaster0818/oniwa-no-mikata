@@ -158,6 +158,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shibafu-sprinkler/", label: "芝生のスプリンクラー", desc: "種類の違いと水量の測り方" },
     { href: "/mehishiba-kujo/", label: "メヒシバの駆除", desc: "種を付ける前に抜く時期と芝生の予防" },
     {
       href: "/kentucky-bluegrass/",

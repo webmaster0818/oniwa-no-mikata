@@ -179,6 +179,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shibafu-sabibyo/", label: "芝生のさび病", desc: "オレンジ色の粉の見分け方と直し方" },
     { href: "/shibafu-iro/", label: "芝生の色で状態を見る", desc: "黄色・黒っぽいときの見分け" },
     { href: "/shibafu-byoki/", label: "芝生の病気の見分け方", desc: "変色・枯れの切り分け" },
     { href: "/shibafu-bubun-gare/", label: "芝生が部分的に枯れる・はげる", desc: "まだらな枯れの原因" },

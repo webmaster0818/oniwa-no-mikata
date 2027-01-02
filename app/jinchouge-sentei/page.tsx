@@ -146,6 +146,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/jinchouge-doku/", label: "沈丁花の毒", desc: "毒のある部分と触ったときの注意" },
     { href: "/tokiwamansaku-sentei/", label: "トキワマンサクの剪定", desc: "花後に切る手順と生垣の整え方" },
     {
       href: "/asebi-sentei/",

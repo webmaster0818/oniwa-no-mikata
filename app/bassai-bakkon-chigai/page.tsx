@@ -153,6 +153,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/bakkon-jibunde/", label: "自分でする抜根", desc: "掘って抜ける太さと手順" },
     { href: "/take-seicho-sokudo/", label: "竹の成長速度", desc: "竹が伸びる時期と地下茎" },
     {
       href: "/tamagiri/",

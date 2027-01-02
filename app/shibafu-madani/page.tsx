@@ -178,6 +178,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/dogrun-shibafu/", label: "ドッグランの芝生", desc: "傷みに強い芝と尿の跡の直し方" },
     { href: "/kusakari-jiki/", label: "草刈りの時期", desc: "春から秋の作業の目安" },
     { href: "/pet-to-niwa/", label: "ペットと庭の安全の基礎知識", desc: "ペットを庭で遊ばせるときの注意" },
     { href: "/kemushi-chui/", label: "毛虫に触れたときの注意", desc: "庭で気をつけたいほかの虫" },

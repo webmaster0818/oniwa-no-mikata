@@ -213,6 +213,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shibafu-sprinkler/", label: "芝生のスプリンクラー", desc: "種類の違いと水量の測り方" },
     { href: "/hamasuge-kujo/", label: "ハマスゲの駆除", desc: "塊茎ごと掘り取る手順" },
     { href: "/shibafu-teire/", label: "芝生の手入れの基本", desc: "芝刈り・水やり・年間管理" },
     { href: "/shibafu-towa/", label: "芝生とは", desc: "夏芝と冬芝の違い" },

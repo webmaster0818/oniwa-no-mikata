@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/jinchouge-doku/", label: "沈丁花の毒", desc: "毒のある部分と触ったときの注意" },
     { href: "/angel-trumpet-sodatekata/", label: "エンジェルストランペットの育て方", desc: "子どもが触れないよう管理したい有毒植物" },
     {
       href: "/kyochikuto-doku/",

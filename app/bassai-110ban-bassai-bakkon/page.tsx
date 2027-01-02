@@ -153,6 +153,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/bakkon-jibunde/", label: "自分でする抜根", desc: "掘って抜ける太さと手順" },
     {
       href: "/sentei-110ban-kusakari-bassai-tsukaiwake/",
       label: "剪定110番・草刈り110番・伐採110番の使い分け",
