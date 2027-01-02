@@ -16,7 +16,7 @@ const PUBLISHED_ISO = "2026-06-10";
 // 2027-01-02：お庭マスターの「中間マージンの削減」「造園デザイン・外構工事」を公式の記載に合わせて訂正し、今の表示名（お庭レスキュープロ）と加盟店の説明を追加。
 const UPDATED_ISO: Record<string, string> = {
   "sentei-110ban": "2026-12-23",
-  "bassai-110ban": "2026-12-23",
+  "bassai-110ban": "2027-01-03",
   "kusakari-110ban": "2026-12-24",
   "kurashi-no-market": "2026-12-25",
   "duskin": "2026-12-28",
@@ -64,6 +64,7 @@ export default async function AgentPage({ params }: Props) {
     ["service", "対応している作業の種類"],
     ["price", `${a.name}の料金体系と相場`],
     ...(a.officialFacts?.length ? [["flow", `${a.name}の依頼の流れ・支払い・キャンセル`] as [string, string]] : []),
+    ...(a.troubleGuide ? [["trouble", `${a.name}でトラブルになったときの相談先と手順`] as [string, string]] : []),
     ["merit", "メリットと注意点"],
     ["recommend", `${a.name}をおすすめする方`],
     ["compare", "他社と比較する際の確認事項"],
@@ -239,6 +240,21 @@ export default async function AgentPage({ params }: Props) {
                   <div key={i} className="grid md:grid-cols-[10rem_1fr] gap-1 md:gap-4 p-4">
                     <dt className="font-bold text-[#33402f]">{m.k}</dt>
                     <dd className="text-sm leading-relaxed text-[#4a5443]">{m.v}<span className="block text-xs text-[#6b7563] mt-1">出典：<a href={m.src.url} target="_blank" rel="noopener noreferrer" className="underline">{m.src.label}</a>（{m.src.checked}確認）</span></dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          )}
+
+          {a.troubleGuide && (
+            <section id="trouble" className="scroll-mt-20 mb-14">
+              <h2 className="text-2xl md:text-3xl font-bold border-l-4 border-[#FF8C00] pl-4 mb-5">{a.name}でトラブルになったときの相談先と手順</h2>
+              <p className="leading-loose mb-5 text-[#4a5443]">{a.troubleGuide.lead}</p>
+              <dl className="divide-y divide-[#e3eede] rounded-2xl border border-[#d6e4d0]">
+                {a.troubleGuide.rows.map((m) => (
+                  <div key={m.k} className="grid md:grid-cols-[10rem_1fr] gap-1 md:gap-4 p-4">
+                    <dt className="font-bold text-[#33402f]">{m.k}</dt>
+                    <dd className="text-sm leading-relaxed text-[#4a5443]">{m.v}{m.src && (<span className="block text-xs text-[#6b7563] mt-1">出典：<a href={m.src.url} target="_blank" rel="noopener noreferrer" className="underline">{m.src.label}</a>（{m.src.checked}確認・要約）</span>)}</dd>
                   </div>
                 ))}
               </dl>
