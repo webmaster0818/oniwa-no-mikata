@@ -187,6 +187,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shibafu-ho/", label: "芝生の穂", desc: "穂が出る原因と刈り方" },
     { href: "/dogrun-shibafu/", label: "ドッグランの芝生", desc: "傷みに強い芝と尿の跡の直し方" },
     {
       href: "/shibafu-towa/",

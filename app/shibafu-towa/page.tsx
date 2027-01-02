@@ -185,6 +185,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shibafu-tekkyo/", label: "芝生の撤去", desc: "芝生をやめるときの方法の比較" },
     { href: "/dogrun-shibafu/", label: "ドッグランの芝生", desc: "傷みに強い芝と尿の跡の直し方" },
     { href: "/shibafu-teire/", label: "芝生の手入れの基本", desc: "芝刈り・水やり・年間管理" },
     { href: "/bermudagrass/", label: "バミューダグラス", desc: "夏芝の代表的な種類" },

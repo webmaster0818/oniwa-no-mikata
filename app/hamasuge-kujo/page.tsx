@@ -106,6 +106,7 @@ const data: KnowArticleData = {
     { q: "ハマスゲが増える原因は何ですか？", a: "水はけの悪さや水のやりすぎで湿った状態が続くこと、土が踏み固められることが挙げられています。" },
   ],
   related: [
+    { href: "/chigaya-kujo/", label: "チガヤの駆除", desc: "地下茎を掘り取る手順" },
     { href: "/shibafu-zasso/", label: "芝生の雑草", desc: "種類ごとの取り方" },
     { href: "/mehishiba-kujo/", label: "メヒシバの駆除", desc: "芝生に多いイネ科の一年草" },
     { href: "/zasso-taisaku/", label: "庭の雑草対策", desc: "方法ごとの比較" },

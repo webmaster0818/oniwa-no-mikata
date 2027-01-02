@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shibafu-mushi/", label: "芝生の虫", desc: "枯れ方での見分け方と確かめ方" },
     { href: "/dogrun-shibafu/", label: "ドッグランの芝生", desc: "傷みに強い芝と尿の跡の直し方" },
     { href: "/koganemushi-yochu-kujo/", label: "コガネムシの幼虫の駆除", desc: "根を食べる幼虫の取り方と予防" },
     {

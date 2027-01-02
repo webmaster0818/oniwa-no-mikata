@@ -188,6 +188,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/chigaya-kujo/", label: "チガヤの駆除", desc: "地下茎を掘り取る手順" },
     {
       href: "/akichi-zasso-taisaku/",
       label: "空き地の雑草対策",

@@ -201,6 +201,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/tokusa-sodatekata/", label: "トクサの育て方", desc: "増えすぎを防ぐ鉢植え" },
     { href: "/yaburan-sodatekata/", label: "ヤブランの育て方", desc: "2月の葉刈りと、植えた年の水やり" },
     { href: "/fukkiso-sodatekata/", label: "フッキソウの育て方", desc: "日陰に15〜30cm間隔で植える下草" },
     { href: "/checkerberry-sodatekata/", label: "チェッカーベリーの育て方", desc: "酸性の土と日陰に向く、背の低い常緑の低木" },

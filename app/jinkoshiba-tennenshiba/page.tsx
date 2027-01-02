@@ -154,6 +154,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shibafu-tekkyo/", label: "芝生の撤去", desc: "芝生をやめるときの方法の比較" },
     {
       href: "/bermudagrass/",
       label: "バミューダグラスの特徴と管理",

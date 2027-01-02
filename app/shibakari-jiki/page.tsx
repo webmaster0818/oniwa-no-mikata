@@ -202,6 +202,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shibafu-ho/", label: "芝生の穂", desc: "穂が出る原因と刈り方" },
     {
       href: "/bermudagrass/",
       label: "バミューダグラスの特徴と管理",

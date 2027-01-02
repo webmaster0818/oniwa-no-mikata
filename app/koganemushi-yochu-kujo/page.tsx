@@ -192,6 +192,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shibafu-mushi/", label: "芝生の虫", desc: "枯れ方での見分け方と確かめ方" },
     { href: "/shibafu-bubun-gare/", label: "芝生の部分的な枯れ・はげ", desc: "めくれるように枯れる原因" },
     { href: "/niwaki-kareta/", label: "庭木が枯れたかの見分け方", desc: "枯れの原因の切り分け" },
     { href: "/niwaki-shodoku/", label: "庭木の消毒の時期と考え方", desc: "薬剤散布の目的と時期" },

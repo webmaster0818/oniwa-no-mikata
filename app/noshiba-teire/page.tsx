@@ -213,6 +213,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shibafu-ho/", label: "芝生の穂", desc: "穂が出る原因と刈り方" },
     { href: "/shibafu-sprinkler/", label: "芝生のスプリンクラー", desc: "種類の違いと水量の測り方" },
     { href: "/hamasuge-kujo/", label: "ハマスゲの駆除", desc: "塊茎ごと掘り取る手順" },
     { href: "/shibafu-teire/", label: "芝生の手入れの基本", desc: "芝刈り・水やり・年間管理" },

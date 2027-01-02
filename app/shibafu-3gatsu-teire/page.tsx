@@ -178,6 +178,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shibafu-ho/", label: "芝生の穂", desc: "穂が出る原因と刈り方" },
     { href: "/shibafu-4gatsu-teire/", label: "芝生の4月の手入れ", desc: "芝刈り・肥料・除草の始まり" },
     { href: "/shibafu-teire/", label: "芝生の手入れの基本", desc: "1年の流れ" },
     { href: "/shibafu-aki-fuyu-teire/", label: "芝生の秋冬の手入れ", desc: "冬の踏圧と落ち葉" },

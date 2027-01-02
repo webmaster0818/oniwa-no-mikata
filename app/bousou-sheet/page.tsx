@@ -153,6 +153,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/chigaya-kujo/", label: "チガヤの駆除", desc: "地下茎を掘り取る手順" },
     {
       href: "/josozai-anzen/",
       label: "庭で除草剤を安全に使うには",

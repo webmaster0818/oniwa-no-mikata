@@ -105,6 +105,7 @@ const data: KnowArticleData = {
     { q: "ヤブランの上を歩いても大丈夫ですか？", a: "ときどき軽く踏む程度なら耐えるとされ、芝生の代わりに使われることもあります。" },
   ],
   related: [
+    { href: "/tokusa-sodatekata/", label: "トクサの育て方", desc: "増えすぎを防ぐ鉢植え" },
     { href: "/fukkiso-sodatekata/", label: "フッキソウの育て方", desc: "日陰を覆う常緑の草花" },
     { href: "/tamaryu-uekata/", label: "タマリュウの植え方", desc: "間隔と必要な本数" },
     { href: "/tsuwabuki-sodatekata/", label: "ツワブキの育て方", desc: "日陰で育つ大きな葉" },

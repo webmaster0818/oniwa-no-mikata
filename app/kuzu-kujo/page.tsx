@@ -196,6 +196,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/chigaya-kujo/", label: "チガヤの駆除", desc: "地下茎を掘り取る手順" },
     { href: "/yabugarashi-kujo/", label: "ヤブガラシの駆除", desc: "地下茎で再生するつる草の減らし方" },
     {
       href: "/tsuru-shokubutsu-kanri/",

@@ -153,6 +153,7 @@ const data: KnowArticleData = {
     },
   ],
   related: [
+    { href: "/shibafu-tekkyo/", label: "芝生の撤去", desc: "芝生をやめるときの方法の比較" },
     {
       href: "/bassai-bakkon-chigai/",
       label: "伐採と抜根の違い",
