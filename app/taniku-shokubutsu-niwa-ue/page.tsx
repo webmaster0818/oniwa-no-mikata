@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "taniku-shokubutsu-niwa-ue",
   published: "2026-09-08",
-  updatedLabel: "2026年10月17日",
+  updatedLabel: "2027年1月2日",
   h1: "多肉植物を庭に植えるときの注意｜地植えに向く条件・水はけ・冬越しの考え方",
   breadcrumbLabel: "多肉植物を庭に植えるときの注意",
   tagChips: ["多肉植物", "地植え", "植栽の選び方", "基礎知識"],
@@ -125,7 +125,7 @@ const data: KnowArticleData = {
       多肉植物の地植えそのものは、小さな区画なら自分で十分にできます。ただし、<Hl>（1）庭全体に水たまりができやすく、盛り土程度では水はけが改善しない、（2）石組みや高低差を伴う植栽帯を新しく作りたい、（3）既存の植栽を撤去して多肉植物中心の区画に作り替えたい、（4）斜面や擁壁の上など、足場の悪い場所に植えたい</Hl>。こうした場合は、土の入れ替えや排水の工事、石の据え付けなど、自分では扱いにくい作業が絡むため、業者に相談したほうが結果的に確実です。地面の水はけを工事で改善する考え方は<Link href="/niwa-mizuhake/" className="text-[#2D7F3E] underline">庭の水はけ改善の考え方</Link>、植栽の作り替えを依頼するときの整理は<Link href="/niwa-reform-gaiko-chigai/" className="text-[#2D7F3E] underline">庭のリフォームと外構工事の違い</Link>にまとめています。
     </p>,
     <p key="2">
-      作業を依頼する場合は、多肉植物を植えたい範囲と、水はけの現状が分かる雨上がりの写真を添えると、相談が具体的になります。植栽や花壇の作り替えを含めて庭全体を見てもらうなら<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>、既存の木や植え込みの撤去が先に必要な場合は<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>や<Link href="/agents/bassai-110ban/" className="text-[#2D7F3E] underline">伐採110番</Link>、作業単位で近隣の事業者を比べたいなら<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>が候補です。見積もりは複数社に同じ条件で依頼し、土の入れ替えや残土の処分が含まれるかを確認してから決めてください。見積もりの見方は<Link href="/niwa-mitsumori-mikata/" className="text-[#2D7F3E] underline">剪定・伐採の見積もりの見方</Link>で扱っています。
+      作業を依頼する場合は、多肉植物を植えたい範囲と、水はけの現状が分かる雨上がりの写真を添えると、相談が具体的になります。まわりの庭木の剪定や消毒を年間で任せるなら<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>、既存の木や植え込みの撤去が先に必要な場合は<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>や<Link href="/agents/bassai-110ban/" className="text-[#2D7F3E] underline">伐採110番</Link>、作業単位で近隣の事業者を比べたいなら<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>が候補です。見積もりは複数社に同じ条件で依頼し、土の入れ替えや残土の処分が含まれるかを確認してから決めてください。見積もりの見方は<Link href="/niwa-mitsumori-mikata/" className="text-[#2D7F3E] underline">剪定・伐採の見積もりの見方</Link>で扱っています。
     </p>,
     <p key="3">
       なお、<Hl>多肉植物の地植えで迷いやすいのは「この種類は庭で冬を越せるか」という点</Hl>ですが、これは種類と地域の組み合わせで決まるため、苗のラベルと園芸店の案内、地域の実例で確かめるのが基本です。あわせて、雑草を抑える目的で使うなら<Link href="/groundcover-erabikata/" className="text-[#2D7F3E] underline">グランドカバープランツの選び方</Link>、鉢から庭に下ろす一般的な手順は<Link href="/hachiue-jiue-uekae/" className="text-[#2D7F3E] underline">鉢植えから地植えへの植え替え</Link>、夏の暑さへの備えは<Link href="/natsu-niwa-mosho/" className="text-[#2D7F3E] underline">夏の庭の水やりと猛暑対策</Link>、砂利で株元を覆う考え方は<Link href="/jarishiki/" className="text-[#2D7F3E] underline">庭の砂利敷きの基礎知識</Link>もあわせてご覧ください。地域から探す場合は<Link href="/area/shizuoka/" className="text-[#2D7F3E] underline">静岡の庭業者まとめ</Link>や<Link href="/area/okayama/" className="text-[#2D7F3E] underline">岡山の庭業者まとめ</Link>が便利です。

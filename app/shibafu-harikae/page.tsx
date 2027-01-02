@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 
 const data: KnowArticleData = {
   slug: "shibafu-harikae",
-  updatedLabel: "2026年10月17日",
+  updatedLabel: "2027年1月2日",
   h1: "芝生の張り替えの基礎知識｜時期・手順・下地作りの考え方をわかりやすく解説",
   breadcrumbLabel: "芝生の張り替えの基礎知識",
   tagChips: ["芝生", "張り替え", "庭", "基礎知識"],
@@ -124,7 +124,7 @@ const data: KnowArticleData = {
       <Hl>面積が広い（目安として数十平米以上）、水はけの改善など下地の工事が必要、地面の凸凹が大きい、古い芝の処分先に困る、適期に作業時間を確保できない</Hl>。このような場合は、業者への依頼をご検討ください。芝の張り替えは、古い芝のはがし・処分、土壌改良、整地、芝張り、目土までの一連の工程があり、特に下地の質は経験の差が出やすい部分とされています。業者に依頼すれば、はげた原因の見立てから、庭の条件に合った芝の種類の提案まで含めて相談できます。
     </p>,
     <p key="2">
-      張り替えの料金は、面積・下地の状態・古い芝の処分量・選ぶ芝の種類によって大きく変わるため、本記事では具体額には触れません。必ず現地調査のうえで総額の見積もりを確認し、見積もりに含まれる範囲（はがし・処分・土壌改良・芝代・目土・養生の説明）を比較してください。比較の考え方は<Link href="/niwa-mitsumori-mikata/" className="text-[#2D7F3E] underline">見積もりの見方の記事</Link>で解説しています。<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>のように地域の事業者を比較して選べるサービスや、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>のような造園サービスへの相談が選択肢になります。
+      張り替えの料金は、面積・下地の状態・古い芝の処分量・選ぶ芝の種類によって大きく変わるため、本記事では具体額には触れません。必ず現地調査のうえで総額の見積もりを確認し、見積もりに含まれる範囲（はがし・処分・土壌改良・芝代・目土・養生の説明）を比較してください。比較の考え方は<Link href="/niwa-mitsumori-mikata/" className="text-[#2D7F3E] underline">見積もりの見方の記事</Link>で解説しています。<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>のように、地域の事業者を比較して選べるサービスへの相談が選択肢になります。庭木の剪定・消毒・施肥を年間で任せる場合は、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>の年間管理プランもあります。
     </p>,
     <p key="3">
       また、張り替えても管理を続けることが難しい場合は、芝生をやめて砂利や防草シートに切り替えるという選択肢もあります。<Link href="/bousou-sheet/" className="text-[#2D7F3E] underline">防草シートの記事</Link>や<Link href="/zasso-taisaku/" className="text-[#2D7F3E] underline">雑草対策の記事</Link>もあわせて検討材料にしてください。業者選びの全体像は<Link href="/agents/" className="text-[#2D7F3E] underline">庭業者の一覧・比較</Link>を、東京都内での依頼は<Link href="/area/tokyo/" className="text-[#2D7F3E] underline">東京の庭業者まとめ</Link>をご覧ください。

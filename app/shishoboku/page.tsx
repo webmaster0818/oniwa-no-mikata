@@ -6,6 +6,11 @@ const PATH = "/shishoboku/";
 const A = "text-[#2D7F3E] underline";
 const KUMAMOTO = "https://www.city.kumamoto.jp/kiji00350660/5_50660_362740_up_KSOTQ8RX.pdf";
 const KUMAMOTO_ROAD = "https://www.city.kumamoto.jp/kiji00317386/index.html";
+const SAKATA = "https://www.thr.mlit.go.jp/sakata/office/pdf/200908_bassai.pdf";
+const KTR = "https://www.ktr.mlit.go.jp/ktr_content/content/000821452.pdf";
+const RINYA = "https://www.rinya.maff.go.jp/j/gyoumu/sinrin_doboku/attach/pdf/sinrin_doboku-2.pdf";
+const ROAD_LAW = "https://laws.e-gov.go.jp/law/327AC1000000180";
+const CIVIL_LAW = "https://laws.e-gov.go.jp/law/129AC0000000089";
 const KUMAMOTO_PREF = "https://www.pref.kumamoto.jp/soshiki/102/277871.html";
 
 export const metadata: Metadata = {
@@ -64,7 +69,7 @@ const table = (
 const data: KnowArticleData = {
   slug: "shishoboku",
   published: "2026-11-26",
-  updatedLabel: "2026年11月26日",
+  updatedLabel: "2027年1月2日",
   h1: "支障木とは｜景観・管理・利用のうえで不要または危険な木。道路にはみ出した庭木は所有者が管理する",
   breadcrumbLabel: "支障木とは",
   tagChips: ["支障木", "枯損木", "伐採", "道路", "建築限界"],
@@ -110,6 +115,109 @@ const data: KnowArticleData = {
     {
       title: "事故が起きると所有者の責任が問われることがある",
       desc: "熊本県は、倒木や枝葉が原因で事故が発生した場合、被害者から樹木所有者に対して管理責任を問われることがある（民法第717条）としています。",
+    },
+  ],
+  extraSections: [
+    {
+      heading: "道路にはみ出した木の連絡先は、市役所・県・国のどこか",
+      body: (
+        <>
+          <p>
+            市道なら市役所ですが、県道や国道は管理する役所が違います。道路法は、道路の種類ごとに管理する者を定めています。
+          </p>
+          <div className="overflow-x-auto mt-4">
+            <table className="w-full text-sm border-collapse">
+              <thead>
+                <tr className="bg-[#f3f7f1]">
+                  <th className="border px-2 py-2 text-left">道路の種類</th>
+                  <th className="border px-2 py-2 text-left">管理する者</th>
+                  <th className="border px-2 py-2 text-left">道路法の条文</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td className="border px-2 py-2">市町村道</td>
+                  <td className="border px-2 py-2">その市町村</td>
+                  <td className="border px-2 py-2">第16条</td>
+                </tr>
+                <tr>
+                  <td className="border px-2 py-2">都道府県道</td>
+                  <td className="border px-2 py-2">その都道府県</td>
+                  <td className="border px-2 py-2">第15条</td>
+                </tr>
+                <tr>
+                  <td className="border px-2 py-2">国道（政令で指定する区間）</td>
+                  <td className="border px-2 py-2">国土交通大臣</td>
+                  <td className="border px-2 py-2">第13条</td>
+                </tr>
+                <tr>
+                  <td className="border px-2 py-2">国道（それ以外の区間）</td>
+                  <td className="border px-2 py-2">都道府県</td>
+                  <td className="border px-2 py-2">第13条</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-4">
+            国が管理する国道では、区間ごとに担当の出張所が分かれています。山形県の酒田河川国道事務所は、国道7号・47号・112号の区間別に出張所の電話番号を示し、<Hl>伐採や剪定の作業をする前に出張所へ連絡する</Hl>よう求めています。民有地からはみ出した樹木や倒木で被害が出た場合は、樹木の所有者が損害賠償などの責任を問われる場合があるとも案内しています（出典：<a href={SAKATA} className={A} target="_blank" rel="noopener noreferrer">酒田河川国道事務所「道路にはみ出している樹木、枯れている木等の剪定・伐採のお願い」（PDF）</a>、2027年1月2日確認）。
+          </p>
+          <p className="mt-4">
+            木の所有者に対応を求める仕組みも、法律にあります。
+          </p>
+          <ul className="list-disc pl-5 space-y-2 mt-2">
+            <li>道路法第43条は、みだりに道路に土石や竹木などをたい積することや、そのほか道路の構造や交通に支障を及ぼすおそれのある行為を禁止しています。</li>
+            <li>道路法第44条では、道路管理者が沿道区域を指定して公示した場合、対象となる竹木の管理者は、交通への危険を防ぐために必要な措置を講じなければなりません。特に必要があるときは、道路管理者が措置を命じることができます。</li>
+            <li>民法第717条は、竹木の植え方や支え方に不備があって他人に損害が生じた場合、まず占有者が、占有者が必要な注意をしていたときは所有者が、賠償の責任を負うと定めています。</li>
+          </ul>
+          <p className="text-xs mt-3 text-gray-600">
+            条文は、e-Gov法令検索の<a href={ROAD_LAW} className={A} target="_blank" rel="noopener noreferrer">道路法</a>と<a href={CIVIL_LAW} className={A} target="_blank" rel="noopener noreferrer">民法</a>を2027年1月2日に確認し、当サイトで要約しました。隣の家の敷地に越えた枝は、民法第233条の決まりによります。
+          </p>
+        </>
+      ),
+    },
+    {
+      heading: "支障枝・工事の支障木とは｜似た言葉の使われ方",
+      body: (
+        <>
+          <p>
+            支障木に近い言葉は、国の資料でも場面ごとに使い分けられています。
+          </p>
+          <div className="overflow-x-auto mt-4">
+            <table className="w-full text-sm border-collapse">
+              <thead>
+                <tr className="bg-[#f3f7f1]">
+                  <th className="border px-2 py-2 text-left">言葉</th>
+                  <th className="border px-2 py-2 text-left">使われる場面</th>
+                  <th className="border px-2 py-2 text-left">資料の扱い</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td className="border px-2 py-2 whitespace-nowrap">支障枝</td>
+                  <td className="border px-2 py-2">街路樹の枝が標識や信号を見えにくくしているとき</td>
+                  <td className="border px-2 py-2">支障枝の撤去などで対応する。剪定で改善できない場合や、頻繁な剪定が必要な場合は、樹木の撤去や施設の移設も含めて検討する（関東地方整備局）</td>
+                </tr>
+                <tr>
+                  <td className="border px-2 py-2 whitespace-nowrap">工事支障木</td>
+                  <td className="border px-2 py-2">道路の工事や、水道・ガスなどの地下工事のとき</td>
+                  <td className="border px-2 py-2">街路樹周辺の工事の留意事項に沿った対応が難しい場合に、撤去か移植を行う。生育がよく、移植先でも健全に育つと判断でき、根鉢の大きさや運搬などの条件に合う木は移植する（関東地方整備局）</td>
+                </tr>
+                <tr>
+                  <td className="border px-2 py-2 whitespace-nowrap">工事の支障木</td>
+                  <td className="border px-2 py-2">国有林の森林整備保全事業の工事のとき</td>
+                  <td className="border px-2 py-2">原則として、工事の入札手続きの前に、立木のまま販売して処分することを検討する（林野庁）</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-4">
+            道路の上の空間にも、数字の理由があります。関東地方整備局のマニュアルによると、車道の4.5mは、普通自動車やセミトレーラー連結車の規定上の高さ3.8mに、走行中の揺れなどに対応する余裕を加えた高さです。<Hl>重要物流道路では4.8m、小型道路では3m</Hl>とされています。
+          </p>
+          <p className="text-xs mt-3 text-gray-600">
+            <a href={KTR} className={A} target="_blank" rel="noopener noreferrer">関東地方整備局 東京国道事務所「街路樹管理マニュアル」（令和4年2月・PDF）</a>の4章・12章、<a href={RINYA} className={A} target="_blank" rel="noopener noreferrer">林野庁「森林整備保全事業における支障木の取扱いについて」（令和3年2月4日・PDF）</a>をもとに当サイトで要約しました（いずれも2027年1月2日確認）。街路樹管理マニュアルは、道路に植えられた街路樹を対象にした資料です。
+          </p>
+        </>
+      ),
     },
   ],
   stepsHeading: "庭の木が支障木になっていないか確かめる4つの手順",
@@ -167,6 +275,14 @@ const data: KnowArticleData = {
     {
       q: "道路にはみ出した庭木を市が切ってくれますか？",
       a: "熊本市は、私有地から道路上へ越境している樹木は土地の所有者に所有権があるため、原則として市では伐採や剪定ができないとしています。熊本県は、緊急の場合は道路管理者が予告なく伐採・撤去することがあるとしています。",
+    },
+    {
+      q: "道路にはみ出した木は市役所に連絡すればよいですか？",
+      a: "市町村道であれば、その市町村が道路を管理しています（道路法第16条）。都道府県道は都道府県、国道は区間により国土交通大臣か都道府県が管理します。国が管理する国道では、区間ごとに担当の出張所があります。",
+    },
+    {
+      q: "支障枝とは何ですか？",
+      a: "関東地方整備局の街路樹管理マニュアルでは、標識や信号を見えにくくしている街路樹への対応として「支障枝の撤去等」を挙げています。木全体ではなく、妨げになっている枝だけを取り除く場面で使われています。",
     },
     {
       q: "道路側の枝はどの高さまで切ればよいですか？",

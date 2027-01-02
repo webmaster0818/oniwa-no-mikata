@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "hikage-niwa-shokusai",
   published: "2026-08-16",
-  updatedLabel: "2026年10月20日",
+  updatedLabel: "2027年1月2日",
   h1: "北向き・日陰の庭の植栽の考え方｜日当たりが悪くても楽しめる庭づくり",
   breadcrumbLabel: "北向き・日陰の庭の植栽の考え方",
   tagChips: ["日陰の庭", "北向きの庭", "耐陰性", "植栽の基礎知識"],
@@ -128,7 +128,7 @@ const data: KnowArticleData = {
       剪定で庭に光を入れたい場合は、<Link href="/agents/sentei-110ban/" className="text-[#2D7F3E] underline">剪定110番</Link>や<Link href="/agents/oniwa-master/" className="text-[#2D7F3E] underline">お庭マスター</Link>のような全国対応の剪定サービスに相談できます。剪定110番は1本4,000円〜（税込）という掲載料金がありますが、木の高さや本数で総額は変わるため、<Hl>庭の写真を添えて無料見積もりで確認する</Hl>ことをおすすめします。「庭を明るくしたい」という目的を伝えると、切るべき枝の提案も受けやすくなります。
     </p>,
     <p key="3">
-      日陰を前提とした植栽計画や土壌改良まで含めて相談したい場合は、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>のような植栽・管理に対応するサービスや、地域の造園業者を比較できる<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>も選択肢です。地域の気候を知る事業者ほど、その土地の日陰で実績のある植物を提案しやすくなります。仙台市周辺で依頼先を探す場合は<Link href="/area/sendai/" className="text-[#2D7F3E] underline">仙台の庭業者まとめ</Link>も参考にしてください。
+      日陰を前提とした植栽計画や土壌改良まで含めて相談したい場合は、地域の造園業者を比較できる<Link href="/agents/kurashi-no-market/" className="text-[#2D7F3E] underline">くらしのマーケット</Link>が選択肢です。植えた後の剪定・施肥・消毒を定期的に任せる場合は、<Link href="/agents/smile-garden/" className="text-[#2D7F3E] underline">smileガーデン</Link>の年間管理プランもあります。地域の気候を知る事業者ほど、その土地の日陰で実績のある植物を提案しやすくなります。仙台市周辺で依頼先を探す場合は<Link href="/area/sendai/" className="text-[#2D7F3E] underline">仙台の庭業者まとめ</Link>も参考にしてください。
     </p>,
   ],
   ctaHeading: "日陰の庭の悩みは専門の業者への相談も選択肢です",

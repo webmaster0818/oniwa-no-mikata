@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "niwaki-juhi-hagare",
   published: "2026-10-12",
-  updatedLabel: "2026年12月17日",
+  updatedLabel: "2027年1月2日",
   h1: "木の皮が剥がれる理由は？自然なはがれと、日焼け・傷・凍裂など異常の見分け方",
   breadcrumbLabel: "樹皮のはがれ・幹の割れ",
   tagChips: ["樹皮", "幹の割れ", "日焼け", "幹の異変"],
@@ -86,6 +86,78 @@ const data: KnowArticleData = {
     {
       title: "冬に幹が縦に割れる現象は「凍裂」と呼ばれます",
       desc: "凍裂は、冬に樹幹が縦方向に割れる現象です。林業試験場の研究報告は、トドマツの幹の中心部に水分が集まる「水食い」が、凍裂の原因ともされていると紹介しています。割れに沿って変色や樹液、キノコが見られる場合は、幹の内部が傷んでいる可能性があるため、早めに業者に相談してください。",
+    },
+  ],
+  extraSections: [
+    {
+      heading: "樹皮がはがれる木の種類と、はがれ方の目安",
+      body: (
+        <>
+          <p>
+            樹皮がはがれること自体が特徴の木は、サルスベリやプラタナスのほかにもあります。アイオワ州立大学の普及部は、カバノキの仲間、ハナズオウの仲間、ヨーロッパアカマツなどを挙げ、<Hl>多くの種類では木が成熟するにつれてはがれるようになる</Hl>と説明しています。
+          </p>
+          <div className="overflow-x-auto mt-4">
+            <table className="w-full text-sm border-collapse">
+              <thead>
+                <tr className="bg-[#f3f7f1]">
+                  <th className="border px-2 py-2 text-left">木の種類</th>
+                  <th className="border px-2 py-2 text-left">資料の記載</th>
+                  <th className="border px-2 py-2 text-left">資料</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td className="border px-2 py-2">サルスベリ</td>
+                  <td className="border px-2 py-2">古い樹皮が毎年少しずつはがれ、まだら模様になる</td>
+                  <td className="border px-2 py-2">環境省</td>
+                </tr>
+                <tr>
+                  <td className="border px-2 py-2">ナツツバキ</td>
+                  <td className="border px-2 py-2">樹皮が斑模様にはがれる</td>
+                  <td className="border px-2 py-2">林業試験場</td>
+                </tr>
+                <tr>
+                  <td className="border px-2 py-2">プラタナス（スズカケノキの仲間）</td>
+                  <td className="border px-2 py-2">樹皮が大きくはがれ、淡緑白色のまだらになる</td>
+                  <td className="border px-2 py-2">北九州市</td>
+                </tr>
+                <tr>
+                  <td className="border px-2 py-2">カバノキの仲間・ハナズオウの仲間・ギンカエデ・ヨーロッパアカマツ</td>
+                  <td className="border px-2 py-2">樹皮がはがれる、または落ちるのが特徴の木。内側の樹皮は、種類によりクリーム色・白・灰色・だいだい色など</td>
+                  <td className="border px-2 py-2">アイオワ州立大学</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-4">
+            年によって、いつもより多くはがれることもあります。夏から秋の乾燥や冬の寒さで、多くの樹皮がゆるむことがあるためです。同大学は、<Hl>下に健全な樹皮があり、中の木の部分が見えていなければ、手当ては必要ない</Hl>としています。木が育って幹が太るときに、外側の古い樹皮がひび割れるのも、通常の成長とされています。
+          </p>
+        </>
+      ),
+    },
+    {
+      heading: "樹皮がはがれたときの処置｜塗らない・貼り直さない・水を切らさない",
+      body: (
+        <>
+          <p>
+            はがれた樹皮が元どおりに付くことは、ほとんどありません。アイオワ州立大学の普及部は、木の状態を整えて経過を見ることを基本にしています。
+          </p>
+          <ul className="list-disc pl-5 space-y-2 mt-3">
+            <li><strong>ぶら下がった樹皮だけを外す：</strong>ゆるんで垂れた樹皮は、清潔でよく切れる道具で注意して取り除きます。まわりの健全な樹皮は傷つけないようにします。</li>
+            <li><strong>薬剤を塗らず、覆わない：</strong>むき出しの木の部分に、傷口用の塗り薬や塗料を塗ったり、布やビニールで覆ったりしても回復は早まらず、妨げになる場合があります。</li>
+            <li><strong>貼り直さない：</strong>はがれた樹皮をテープや釘で留めても、ほとんどの場合は付きません。</li>
+            <li><strong>乾燥する時期に水を与える：</strong>樹皮が傷んだ若い木では、特に水やりが大切とされています。</li>
+            <li><strong>次の傷を防ぐ：</strong>株元のまわりをマルチで覆い、草刈り機が幹に当たらないようにします。</li>
+            <li><strong>葉と枝を見続ける：</strong>葉が少ない、枝先が枯れる、伸びが悪いといった変化を確かめます。腐りや枝枯れが目立つ木は、専門家に見てもらいます。</li>
+          </ul>
+          <p className="mt-4">
+            傷が幹を一周している場合、そこから上はいずれ枯れるとされています。一部だけの傷であれば回復することもありますが、傷んだ側の枝が薄くなったり、腐りが進んだりすることがあります。
+          </p>
+          <p className="text-xs mt-3 text-gray-600">
+            <a href="https://yardandgarden.extension.iastate.edu/how-to/shedding-peeling-and-splitting-bark-shade-trees" className="text-[#2D7F3E] underline" target="_blank" rel="noopener noreferrer">アイオワ州立大学 普及部「Shedding, Peeling, and Splitting Bark on Shade Trees」</a>（英語・2026年9月見直し）を2027年1月2日に確認し、当サイトで要約しました。アメリカ中西部の庭木を対象にした資料で、日本とは気候や木の種類が異なります。上の表のサルスベリ・ナツツバキ・プラタナスは、冒頭に挙げた資料によります。
+          </p>
+        </>
+      ),
     },
   ],
   stepsHeading: "樹皮のはがれや幹の割れに気づいたときの手順（4つの手順）",
@@ -155,6 +227,10 @@ const data: KnowArticleData = {
     {
       q: "サルスベリの樹皮がはがれてきました。病気ですか？",
       a: "サルスベリは、古い樹皮が毎年少しずつはがれて、まだら模様の幹肌になる木です。はがれた下に新しい樹皮が見えていて、ほかに異常がなければ様子を見てください。下の木がむき出しになっている、黒く変色している、穴や木くずがあるといった場合は、写真を撮って業者に相談してください。",
+    },
+    {
+      q: "樹皮がはがれた木は、どう手当てすればよいですか？",
+      a: "下に健全な樹皮があれば、手当ては必要ありません。傷んで木の部分が見えている場合、アイオワ州立大学の普及部は、垂れた樹皮だけを清潔な道具で外し、塗り薬や覆いは使わず、乾燥する時期の水やりと経過の確認を続けるよう勧めています。",
     },
     {
       q: "西日の当たる側だけ樹皮がはがれています。原因は何でしょうか？",
