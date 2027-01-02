@@ -8,10 +8,10 @@ const SRC = "https://www.city.maebashi.gunma.jp/kurashi_tetsuzuki/1/3/3/10362.ht
 
 export const metadata: Metadata = {
   title: {
-    absolute: "前橋市の剪定枝の持ち込み先｜六供・荻窪清掃工場へ、長さ50cm・太さ4cmまで｜お庭のミカタ",
+    absolute: "荻窪清掃工場・六供清掃工場への持ち込み｜前橋市の剪定枝は長さ50cm・太さ4cmまで｜お庭のミカタ",
   },
   description:
-    "前橋市の剪定枝等の自己搬入先は六供清掃工場と荻窪清掃工場で、富士見クリーンステーションでは処分していません。長さ50cm・太さ4cmを超えるものは工場で処理できないため一般廃棄物処理業者に有料で依頼します。受付時間・休業日も市の公式ページ（2026年11月1日確認）をもとに整理しました。",
+    "荻窪清掃工場（電話027-269-0621）と六供清掃工場には、前橋市内で出た剪定枝等を持ち込めます。受付は8時30分～11時45分と13時～16時30分で、富士見クリーンステーションでは剪定枝を処分していません。長さ50cm・太さ4cmを超えるものは工場で処理できないため一般廃棄物処理業者に有料で依頼します。",
   alternates: { canonical: `${SITE}${PATH}` },
   openGraph: {
     title: "前橋市の剪定枝の持ち込み先｜清掃工場2か所と受付時間、処理できない大きさ",
@@ -26,10 +26,10 @@ export const metadata: Metadata = {
 const data: KnowArticleData = {
   slug: "area/maebashi/senteieda",
   published: "2026-11-01",
-  updatedLabel: "2026年11月25日",
+  updatedLabel: "2027年1月2日",
   parent: { href: "/area/maebashi/", label: "前橋の庭業者" },
   badge: "前橋市の地域情報",
-  h1: "前橋市の剪定枝の持ち込み先｜六供・荻窪清掃工場へ、長さ50cm・太さ4cmまで",
+  h1: "荻窪清掃工場・六供清掃工場への剪定枝の持ち込み｜前橋市の受付時間と大きさの決まり",
   breadcrumbLabel: "前橋市の剪定枝の持ち込み先",
   tagChips: ["前橋市", "剪定枝", "自己搬入", "六供清掃工場", "荻窪清掃工場"],
   ldHeadline: "前橋市の剪定枝の持ち込み先｜清掃工場2か所と受付時間、処理できない大きさ",
@@ -38,14 +38,41 @@ const data: KnowArticleData = {
   lead: (
     <>
       <p className="mb-4">
-        前橋市で剪定枝などを自分で持ち込む場合、搬入先は<Hl>六供清掃工場と荻窪清掃工場の2か所</Hl>です。<Hl>富士見クリーンステーションでは剪定枝の処分を行っていません</Hl>。搬入する前に、予定する清掃工場へ電話で確認するよう案内されています（出典：<a href={SRC} className={A} target="_blank" rel="noopener noreferrer">前橋市「剪定枝等の搬入先について」</a>、2026年11月1日確認）。
+        荻窪清掃工場（前橋市荻窪町677番地）と六供清掃工場には、<Hl>前橋市内から発生した剪定枝（枝木）・竹・草・葉・幹・根株</Hl>を持ち込めます。<Hl>長さ50センチメートル、太さ4センチを超えるものは工場で処理できません</Hl>。<Hl>富士見クリーンステーションでは剪定枝の処分を行っていません</Hl>。搬入する前に、予定する清掃工場へ電話で確認するよう案内されています（出典：<a href={SRC} className={A} target="_blank" rel="noopener noreferrer">前橋市「剪定枝等の搬入先について」</a>、2026年11月1日・11月25日確認）。
       </p>
-      <p className="mb-4">
-        六供清掃工場（前橋市六供町三丁目1番地14、電話027-224-0130）へ持ち込む場合、<Hl>搬入受付時間は午前8時30分～11時45分と午後1時00分～4時30分</Hl>で、<Hl>休業日は土曜・日曜、祝日（月曜・火曜を除く）、年末年始</Hl>です。
-        持ち込めるのは前橋市内から発生した剪定枝（枝木）・竹・草・葉・幹・根株で、<Hl>長さ50センチメートル、太さ4センチを超えるものは工場で処理できません</Hl>。荻窪清掃工場（前橋市荻窪町677番地、電話027-269-0621）も受付時間・休業日は同じです（出典：<a href={SRC} className={A} target="_blank" rel="noopener noreferrer">前橋市「剪定枝等の搬入先について」</a>、2026年11月25日確認）。
-      </p>
+      <div className="mb-4 overflow-x-auto">
+        <table className="w-full border-collapse text-sm">
+          <thead>
+            <tr className="bg-[#F3F8F3]">
+              <th className="border border-gray-200 p-2 text-left">項目</th>
+              <th className="border border-gray-200 p-2 text-left">荻窪清掃工場</th>
+              <th className="border border-gray-200 p-2 text-left">六供清掃工場</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th className="border border-gray-200 p-2 text-left">所在地</th>
+              <td className="border border-gray-200 p-2">前橋市荻窪町677番地</td>
+              <td className="border border-gray-200 p-2">前橋市六供町三丁目1番地14</td>
+            </tr>
+            <tr>
+              <th className="border border-gray-200 p-2 text-left">電話</th>
+              <td className="border border-gray-200 p-2">027-269-0621</td>
+              <td className="border border-gray-200 p-2">027-224-0130</td>
+            </tr>
+            <tr>
+              <th className="border border-gray-200 p-2 text-left">受付時間</th>
+              <td className="border border-gray-200 p-2" colSpan={2}>午前8時30分～11時45分、午後1時00分～4時30分</td>
+            </tr>
+            <tr>
+              <th className="border border-gray-200 p-2 text-left">休業日</th>
+              <td className="border border-gray-200 p-2" colSpan={2}>土曜・日曜、祝日（月曜・火曜を除く）、年末年始</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
       <p>
-        本記事では、持ち込める剪定枝等の範囲、工場で処理できない大きさ、受付時間と休業日を、市の公式ページの記載に沿って整理します。ごみ集積場所への出し方は変更がないとされているため、集積所に出す場合は市の分別ルールで確認してください。
+        このページで扱うのは剪定枝等の搬入です。<Hl>剪定枝以外の家庭ごみや粗大ごみを荻窪清掃工場・六供清掃工場・富士見クリーンステーションへ持ち込む場合</Hl>は、受け入れるごみの種類と手数料を、前橋市ホームページの<a href="https://www.city.maebashi.gunma.jp/kurashi_tetsuzuki/1/3/3/10367.html" className={A} target="_blank" rel="noopener noreferrer">「家庭ごみの自己搬入方法についてお知らせします」</a>か、各施設への電話で確認してください。ごみ集積場所への出し方は変更がないとされているため、集積所に出す場合は市の分別ルールで確認してください。
       </p>
     </>
   ),
@@ -126,6 +153,10 @@ const data: KnowArticleData = {
     {
       q: "前橋市で剪定枝を持ち込める場所はどこですか？",
       a: "六供清掃工場と荻窪清掃工場です。富士見クリーンステーションでは剪定枝の処分を行っていません。",
+    },
+    {
+      q: "荻窪清掃工場の電話番号と受付時間は？",
+      a: "荻窪清掃工場は前橋市荻窪町677番地、電話027-269-0621です。剪定枝等の搬入受付時間は午前8時30分から11時45分、午後1時00分から4時30分で、土曜・日曜、祝日（月曜・火曜を除く）と年末年始は休業日です（2026年11月25日確認）。",
     },
     {
       q: "どのくらいの太さまで持ち込めますか？",
